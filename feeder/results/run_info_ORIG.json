@@ -1,0 +1,13 @@
+{
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "pandapower": "3.5.6",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "matplotlib": "3.11.2",
+  "runs": 790,
+  "workers": 8,
+  "wall_time_s": 705.2,
+  "finished": "2026-11-30 11:33:36"
+}

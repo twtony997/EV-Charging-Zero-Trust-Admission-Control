@@ -1,0 +1,8 @@
+n_evse,component,mean,sd,share_of_mean_pct,share_of_variance_pct
+50,mTLS compute,2.035944,0.132339,1.802661,88.457386
+50,mTLS network round trips,100.0,0.0,88.54176,0.0
+50,PE decision,0.274314,0.040718,0.242883,8.373933
+50,OCSP wait,0.0,0.0,0.0,0.0
+50,OCSP service,0.138988,0.018449,0.123063,1.719129
+50,status stage (all),10.630799,0.024871,9.412697,3.124329
+50,total,112.941058,0.140708,100.0,100.0

@@ -1,0 +1,89 @@
+{
+ "mode": "full",
+ "started": "2026-11-30T02:42:56+0900",
+ "finished": "2026-11-30T03:30:11+0900",
+ "duration_s": 2835.0,
+ "experiments": [
+  {
+   "experiment": "e1",
+   "title": "A1 security cases",
+   "status": "ok",
+   "duration_s": 33.1,
+   "started": "2026-11-30T02:42:59+0900"
+  },
+  {
+   "experiment": "e2",
+   "title": "A2 security cases",
+   "status": "ok",
+   "duration_s": 34.0,
+   "started": "2026-11-30T02:43:32+0900"
+  },
+  {
+   "experiment": "e3",
+   "title": "fan-out binding",
+   "status": "ok",
+   "duration_s": 79.4,
+   "started": "2026-11-30T02:44:06+0900"
+  },
+  {
+   "experiment": "e4",
+   "title": "composer state trace",
+   "status": "ok",
+   "duration_s": 10.8,
+   "started": "2026-11-30T02:45:26+0900"
+  },
+  {
+   "experiment": "e6",
+   "title": "failure and availability",
+   "status": "ok",
+   "duration_s": 2674.3,
+   "started": "2026-11-30T02:45:36+0900"
+  },
+  {
+   "experiment": "e5",
+   "title": "latency and components",
+   "status": "ok",
+   "duration_s": 5249.4,
+   "started": "2026-11-26T18:54:48+0900"
+  }
+ ],
+ "host_cpu": [
+  {
+   "experiment": "e1",
+   "samples": 7,
+   "cpu_mean_percent": 19.8,
+   "cpu_max_percent": 27.7
+  },
+  {
+   "experiment": "e2",
+   "samples": 7,
+   "cpu_mean_percent": 18.6,
+   "cpu_max_percent": 23.9
+  },
+  {
+   "experiment": "e3",
+   "samples": 15,
+   "cpu_mean_percent": 12.6,
+   "cpu_max_percent": 22.6
+  },
+  {
+   "experiment": "e4",
+   "samples": 3,
+   "cpu_mean_percent": 15.4,
+   "cpu_max_percent": 23.0
+  },
+  {
+   "experiment": "e6",
+   "samples": 534,
+   "cpu_mean_percent": 5.0,
+   "cpu_max_percent": 22.7
+  },
+  {
+   "experiment": "e5",
+   "samples": 1048,
+   "cpu_mean_percent": 12.9,
+   "cpu_max_percent": 35.3
+  }
+ ],
+ "note": "Combined set: E1 to E4 and E6 from the run started and finished as given above; the latency experiment E5 from the run of 2026-11-26 (its entries under experiments and host_cpu are those of that run). The run given above did not include E5."
+}

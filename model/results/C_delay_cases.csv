@@ -1,0 +1,15 @@
+case,description,rows,mean_ms,p50_ms,p95_ms,p99_ms
+session_distributed,"session establishment, distributed starts, 50 stations, reference network",20000,112.941058,112.936703,113.179536,113.286345
+session_burst_1000,"session establishment, synchronized start of half of 1000 stations",20000,116.892427,116.890497,120.802565,121.149966
+command_per_command_k1000,"authorization latency per command, one instruction to 1000 stations, design per_command, one PE process",20000,138.378093,138.476963,261.751912,272.759621
+command_grant_bound_k1000,"authorization latency per command, one instruction to 1000 stations, design grant_bound, one PE process",20000,34.634604,34.632289,64.612557,67.277469
+pe_outage_F1_10s,"delay to admission of a load-reducing command issued during a 10 s PE outage, policy F1, requested limit 0.5 of rating",2000,6250.418859,6251.277778,10751.311151,11751.265657
+pe_outage_F1_60s,"delay to admission of a load-reducing command issued during a 60 s PE outage, policy F1, requested limit 0.5 of rating",2000,31299.418859,31001.368668,58501.217166,60501.265885
+pe_outage_F1_300s,"delay to admission of a load-reducing command issued during a 300 s PE outage, policy F1, requested limit 0.5 of rating",2000,151954.168859,151126.280219,288001.216826,298001.273078
+pe_outage_F1_1800s,"delay to admission of a load-reducing command issued during a 1800 s PE outage, policy F1, requested limit 0.5 of rating",2000,906393.918859,900251.313769,1723751.220573,1785251.273721
+pe_outage_F1_3600s,"delay to admission of a load-reducing command issued during a 3600 s PE outage, policy F1, requested limit 0.5 of rating",2000,1811746.918859,1799876.313769,3445101.220573,3569253.738784
+pe_outage_F2b_10s,"delay to admission of a load-reducing command issued during a 10 s PE outage, policy F2b with pre-authorizations valid for 1800 s, requested limit 0.5 of rating",2000,111.0,0.0,250.0,250.0
+pe_outage_F2b_60s,"delay to admission of a load-reducing command issued during a 60 s PE outage, policy F2b with pre-authorizations valid for 1800 s, requested limit 0.5 of rating",2000,193.75,250.0,250.0,250.0
+pe_outage_F2b_300s,"delay to admission of a load-reducing command issued during a 300 s PE outage, policy F2b with pre-authorizations valid for 1800 s, requested limit 0.5 of rating",2000,234.5,250.0,250.0,250.0
+pe_outage_F2b_1800s,"delay to admission of a load-reducing command issued during a 1800 s PE outage, policy F2b with pre-authorizations valid for 1800 s, requested limit 0.5 of rating",2000,250.376899,250.0,250.0,250.0
+pe_outage_F2b_3600s,"delay to admission of a load-reducing command issued during a 3600 s PE outage, policy F2b with pre-authorizations valid for 1800 s, requested limit 0.5 of rating",2000,451325.397592,2501.249208,1618763.824347,1774753.800719

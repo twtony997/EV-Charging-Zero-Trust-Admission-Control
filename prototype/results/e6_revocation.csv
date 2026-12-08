@@ -1,0 +1,4 @@
+﻿id,status_mode,profile,revoked_at_s,requests_after_revocation,admitted_after_revocation,first_denial_after_revocation_s,denial_reasons,observed_for_s
+zt_online_f1,요청마다 조회,zt_online_f1,5.013,1,0,0.0,"[""BOUND:cert_status_revoked""]",0.0
+zt_cache_f1,캐시 TTL 10초,zt_cache_f1,5.01,51,50,5.002,"[""BOUND:cert_status_revoked""]",5.0
+zt_f1,stapled 유효 30초,zt_f1,5.006,335,334,33.395,"[""BOUND:cert_status_stale""]",33.39

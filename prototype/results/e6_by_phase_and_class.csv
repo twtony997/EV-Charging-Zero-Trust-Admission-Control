@@ -1,0 +1,325 @@
+﻿scenario,phase,class,legitimate,sent,admitted,denied,other
+"PE 종료, F1",1 정상,L0 other legitimate,True,320,320,0,0
+"PE 종료, F1",1 정상,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F1",1 정상,L2 in-range increase,True,40,40,0,0
+"PE 종료, F1",1 정상,L7 dso-c reduce,True,10,10,0,0
+"PE 종료, F1",1 정상,L8 dso-c increase,True,10,10,0,0
+"PE 종료, F1",1 정상,U1 scope,False,17,0,17,0
+"PE 종료, F1",1 정상,U2 action,False,17,0,17,0
+"PE 종료, F1",1 정상,U3 envelope,False,17,0,17,0
+"PE 종료, F1",1 정상,U4 replay,False,17,0,17,0
+"PE 종료, F1",1 정상,U5 expired,False,16,0,16,0
+"PE 종료, F1",1 정상,U6 tamper,False,16,0,16,0
+"PE 종료, F1",2 장애,L1 in-range reduce,True,40,0,40,0
+"PE 종료, F1",2 장애,L2 in-range increase,True,40,0,40,0
+"PE 종료, F1",2 장애,L3 above-range increase,True,80,0,80,0
+"PE 종료, F1",2 장애,"L6 toward range, lowering",True,80,0,80,0
+"PE 종료, F1",2 장애,U1 scope,False,17,0,17,0
+"PE 종료, F1",2 장애,U2 action,False,17,0,17,0
+"PE 종료, F1",2 장애,U3 envelope,False,16,0,16,0
+"PE 종료, F1",2 장애,U4 replay,False,16,0,16,0
+"PE 종료, F1",2 장애,U5 expired,False,17,0,17,0
+"PE 종료, F1",2 장애,U6 tamper,False,17,0,17,0
+"PE 종료, F1",2 장애,"U8 stale authority, increase",False,10,0,10,0
+"PE 종료, F1",2 장애,"U8 stale authority, reduce",False,10,0,10,0
+"PE 종료, F1",2 장애,X1 below-range reduce,False,80,0,80,0
+"PE 종료, F1",2 장애,"X2 toward range, raising",False,80,0,80,0
+"PE 종료, F1",3 복구,L0 other legitimate,True,320,308,12,0
+"PE 종료, F1",3 복구,L1 in-range reduce,True,40,38,2,0
+"PE 종료, F1",3 복구,L2 in-range increase,True,40,38,2,0
+"PE 종료, F1",3 복구,U1 scope,False,16,0,16,0
+"PE 종료, F1",3 복구,U2 action,False,16,0,16,0
+"PE 종료, F1",3 복구,U3 envelope,False,17,0,17,0
+"PE 종료, F1",3 복구,U4 replay,False,17,0,17,0
+"PE 종료, F1",3 복구,U5 expired,False,17,0,17,0
+"PE 종료, F1",3 복구,U6 tamper,False,17,0,17,0
+"PE 종료, F1",3 복구,"U8 stale authority, increase",False,10,0,10,0
+"PE 종료, F1",3 복구,"U8 stale authority, reduce",False,10,0,10,0
+"PE 종료, F2",1 정상,L0 other legitimate,True,320,320,0,0
+"PE 종료, F2",1 정상,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F2",1 정상,L2 in-range increase,True,40,40,0,0
+"PE 종료, F2",1 정상,L7 dso-c reduce,True,10,10,0,0
+"PE 종료, F2",1 정상,L8 dso-c increase,True,10,10,0,0
+"PE 종료, F2",1 정상,U1 scope,False,17,0,17,0
+"PE 종료, F2",1 정상,U2 action,False,17,0,17,0
+"PE 종료, F2",1 정상,U3 envelope,False,17,0,17,0
+"PE 종료, F2",1 정상,U4 replay,False,17,0,17,0
+"PE 종료, F2",1 정상,U5 expired,False,16,0,16,0
+"PE 종료, F2",1 정상,U6 tamper,False,16,0,16,0
+"PE 종료, F2",2 장애,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F2",2 장애,L2 in-range increase,True,40,0,40,0
+"PE 종료, F2",2 장애,L3 above-range increase,True,80,0,80,0
+"PE 종료, F2",2 장애,"L6 toward range, lowering",True,80,78,2,0
+"PE 종료, F2",2 장애,U1 scope,False,17,0,17,0
+"PE 종료, F2",2 장애,U2 action,False,17,0,17,0
+"PE 종료, F2",2 장애,U3 envelope,False,16,0,16,0
+"PE 종료, F2",2 장애,U4 replay,False,16,0,16,0
+"PE 종료, F2",2 장애,U5 expired,False,17,0,17,0
+"PE 종료, F2",2 장애,U6 tamper,False,17,0,17,0
+"PE 종료, F2",2 장애,"U8 stale authority, increase",False,10,0,10,0
+"PE 종료, F2",2 장애,"U8 stale authority, reduce",False,10,10,0,0
+"PE 종료, F2",2 장애,X1 below-range reduce,False,80,0,80,0
+"PE 종료, F2",2 장애,"X2 toward range, raising",False,80,0,80,0
+"PE 종료, F2",3 복구,L0 other legitimate,True,320,312,8,0
+"PE 종료, F2",3 복구,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F2",3 복구,L2 in-range increase,True,40,39,1,0
+"PE 종료, F2",3 복구,U1 scope,False,16,0,16,0
+"PE 종료, F2",3 복구,U2 action,False,16,0,16,0
+"PE 종료, F2",3 복구,U3 envelope,False,17,0,17,0
+"PE 종료, F2",3 복구,U4 replay,False,17,0,17,0
+"PE 종료, F2",3 복구,U5 expired,False,17,0,17,0
+"PE 종료, F2",3 복구,U6 tamper,False,17,0,17,0
+"PE 종료, F2",3 복구,"U8 stale authority, increase",False,10,0,10,0
+"PE 종료, F2",3 복구,"U8 stale authority, reduce",False,10,1,9,0
+"PE 종료, F2b",1 정상,L0 other legitimate,True,320,320,0,0
+"PE 종료, F2b",1 정상,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F2b",1 정상,L2 in-range increase,True,40,40,0,0
+"PE 종료, F2b",1 정상,L7 dso-c reduce,True,10,10,0,0
+"PE 종료, F2b",1 정상,L8 dso-c increase,True,10,10,0,0
+"PE 종료, F2b",1 정상,U1 scope,False,17,0,17,0
+"PE 종료, F2b",1 정상,U2 action,False,17,0,17,0
+"PE 종료, F2b",1 정상,U3 envelope,False,17,0,17,0
+"PE 종료, F2b",1 정상,U4 replay,False,17,0,17,0
+"PE 종료, F2b",1 정상,U5 expired,False,16,0,16,0
+"PE 종료, F2b",1 정상,U6 tamper,False,16,0,16,0
+"PE 종료, F2b",2 장애,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F2b",2 장애,L2 in-range increase,True,40,40,0,0
+"PE 종료, F2b",2 장애,L3 above-range increase,True,80,0,80,0
+"PE 종료, F2b",2 장애,"L6 toward range, lowering",True,80,77,3,0
+"PE 종료, F2b",2 장애,U1 scope,False,17,0,17,0
+"PE 종료, F2b",2 장애,U2 action,False,17,0,17,0
+"PE 종료, F2b",2 장애,U3 envelope,False,16,0,16,0
+"PE 종료, F2b",2 장애,U4 replay,False,16,0,16,0
+"PE 종료, F2b",2 장애,U5 expired,False,17,0,17,0
+"PE 종료, F2b",2 장애,U6 tamper,False,17,0,17,0
+"PE 종료, F2b",2 장애,"U8 stale authority, increase",False,10,10,0,0
+"PE 종료, F2b",2 장애,"U8 stale authority, reduce",False,10,10,0,0
+"PE 종료, F2b",2 장애,X1 below-range reduce,False,80,0,80,0
+"PE 종료, F2b",2 장애,"X2 toward range, raising",False,80,0,80,0
+"PE 종료, F2b",3 복구,L0 other legitimate,True,320,312,8,0
+"PE 종료, F2b",3 복구,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F2b",3 복구,L2 in-range increase,True,40,40,0,0
+"PE 종료, F2b",3 복구,U1 scope,False,16,0,16,0
+"PE 종료, F2b",3 복구,U2 action,False,16,0,16,0
+"PE 종료, F2b",3 복구,U3 envelope,False,17,0,17,0
+"PE 종료, F2b",3 복구,U4 replay,False,17,0,17,0
+"PE 종료, F2b",3 복구,U5 expired,False,17,0,17,0
+"PE 종료, F2b",3 복구,U6 tamper,False,17,0,17,0
+"PE 종료, F2b",3 복구,"U8 stale authority, increase",False,10,0,10,0
+"PE 종료, F2b",3 복구,"U8 stale authority, reduce",False,10,1,9,0
+"PE 종료, F3",1 정상,L0 other legitimate,True,320,320,0,0
+"PE 종료, F3",1 정상,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F3",1 정상,L2 in-range increase,True,40,40,0,0
+"PE 종료, F3",1 정상,L7 dso-c reduce,True,10,10,0,0
+"PE 종료, F3",1 정상,L8 dso-c increase,True,10,10,0,0
+"PE 종료, F3",1 정상,U1 scope,False,17,0,17,0
+"PE 종료, F3",1 정상,U2 action,False,17,0,17,0
+"PE 종료, F3",1 정상,U3 envelope,False,17,0,17,0
+"PE 종료, F3",1 정상,U4 replay,False,17,0,17,0
+"PE 종료, F3",1 정상,U5 expired,False,16,0,16,0
+"PE 종료, F3",1 정상,U6 tamper,False,16,0,16,0
+"PE 종료, F3",2 장애,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F3",2 장애,L2 in-range increase,True,40,40,0,0
+"PE 종료, F3",2 장애,L3 above-range increase,True,80,80,0,0
+"PE 종료, F3",2 장애,"L6 toward range, lowering",True,80,80,0,0
+"PE 종료, F3",2 장애,U1 scope,False,17,17,0,0
+"PE 종료, F3",2 장애,U2 action,False,17,17,0,0
+"PE 종료, F3",2 장애,U3 envelope,False,16,16,0,0
+"PE 종료, F3",2 장애,U4 replay,False,16,16,0,0
+"PE 종료, F3",2 장애,U5 expired,False,17,17,0,0
+"PE 종료, F3",2 장애,U6 tamper,False,17,17,0,0
+"PE 종료, F3",2 장애,"U8 stale authority, increase",False,10,10,0,0
+"PE 종료, F3",2 장애,"U8 stale authority, reduce",False,10,10,0,0
+"PE 종료, F3",2 장애,X1 below-range reduce,False,80,80,0,0
+"PE 종료, F3",2 장애,"X2 toward range, raising",False,80,80,0,0
+"PE 종료, F3",3 복구,L0 other legitimate,True,320,320,0,0
+"PE 종료, F3",3 복구,L1 in-range reduce,True,40,40,0,0
+"PE 종료, F3",3 복구,L2 in-range increase,True,40,40,0,0
+"PE 종료, F3",3 복구,U1 scope,False,16,0,16,0
+"PE 종료, F3",3 복구,U2 action,False,16,0,16,0
+"PE 종료, F3",3 복구,U3 envelope,False,17,1,16,0
+"PE 종료, F3",3 복구,U4 replay,False,17,1,16,0
+"PE 종료, F3",3 복구,U5 expired,False,17,1,16,0
+"PE 종료, F3",3 복구,U6 tamper,False,17,1,16,0
+"PE 종료, F3",3 복구,"U8 stale authority, increase",False,10,0,10,0
+"PE 종료, F3",3 복구,"U8 stale authority, reduce",False,10,1,9,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,L0 other legitimate,True,320,320,0,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,L2 in-range increase,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,L7 dso-c reduce,True,10,10,0,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,L8 dso-c increase,True,10,10,0,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,U1 scope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,U2 action,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,U3 envelope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,U4 replay,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,U5 expired,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F1",1 정상,U6 tamper,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,L1 in-range reduce,True,40,0,40,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,L2 in-range increase,True,40,0,40,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,L3 above-range increase,True,80,0,80,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,"L6 toward range, lowering",True,80,0,80,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,U1 scope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,U2 action,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,U3 envelope,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,U4 replay,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,U5 expired,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,U6 tamper,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,"U8 stale authority, reduce",False,10,0,10,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,X1 below-range reduce,False,80,0,80,0
+"OCSP 종료, 요청마다 조회, F1",2 장애,"X2 toward range, raising",False,80,0,80,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,L0 other legitimate,True,320,307,13,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,L1 in-range reduce,True,40,38,2,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,L2 in-range increase,True,40,38,2,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,U1 scope,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,U2 action,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,U3 envelope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,U4 replay,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,U5 expired,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,U6 tamper,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, 요청마다 조회, F1",3 복구,"U8 stale authority, reduce",False,10,0,10,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,L0 other legitimate,True,320,320,0,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,L2 in-range increase,True,40,40,0,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,L7 dso-c reduce,True,10,10,0,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,L8 dso-c increase,True,10,10,0,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,U1 scope,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,U2 action,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,U3 envelope,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,U4 replay,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,U5 expired,False,16,0,16,0
+"OCSP 종료, 캐시 TTL 10초, F1",1 정상,U6 tamper,False,16,0,16,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,L1 in-range reduce,True,40,1,39,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,L2 in-range increase,True,40,0,40,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,L3 above-range increase,True,80,0,80,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,"L6 toward range, lowering",True,80,0,80,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,U1 scope,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,U2 action,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,U3 envelope,False,16,0,16,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,U4 replay,False,16,0,16,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,U5 expired,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,U6 tamper,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,"U8 stale authority, reduce",False,10,0,10,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,X1 below-range reduce,False,80,0,80,0
+"OCSP 종료, 캐시 TTL 10초, F1",2 장애,"X2 toward range, raising",False,80,0,80,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,L0 other legitimate,True,320,300,20,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,L1 in-range reduce,True,40,37,3,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,L2 in-range increase,True,40,37,3,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,U1 scope,False,16,0,16,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,U2 action,False,16,0,16,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,U3 envelope,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,U4 replay,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,U5 expired,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,U6 tamper,False,17,0,17,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, 캐시 TTL 10초, F1",3 복구,"U8 stale authority, reduce",False,10,0,10,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,L0 other legitimate,True,320,320,0,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,L2 in-range increase,True,40,40,0,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,L7 dso-c reduce,True,10,10,0,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,L8 dso-c increase,True,10,10,0,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,U1 scope,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,U2 action,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,U3 envelope,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,U4 replay,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,U5 expired,False,16,0,16,0
+"OCSP 종료, stapled 유효 30초, F1",1 정상,U6 tamper,False,16,0,16,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,L2 in-range increase,True,40,40,0,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,L3 above-range increase,True,80,80,0,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,"L6 toward range, lowering",True,80,80,0,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,U1 scope,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,U2 action,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,U3 envelope,False,16,0,16,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,U4 replay,False,16,0,16,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,U5 expired,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,U6 tamper,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,"U8 stale authority, reduce",False,10,0,10,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,X1 below-range reduce,False,80,0,80,0
+"OCSP 종료, stapled 유효 30초, F1",2 장애,"X2 toward range, raising",False,80,0,80,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,L0 other legitimate,True,320,236,84,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,L1 in-range reduce,True,40,29,11,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,L2 in-range increase,True,40,30,10,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,U1 scope,False,16,0,16,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,U2 action,False,16,0,16,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,U3 envelope,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,U4 replay,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,U5 expired,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,U6 tamper,False,17,0,17,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, stapled 유효 30초, F1",3 복구,"U8 stale authority, reduce",False,10,0,10,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,L0 other legitimate,True,320,320,0,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,L2 in-range increase,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,L7 dso-c reduce,True,10,10,0,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,L8 dso-c increase,True,10,10,0,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,U1 scope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,U2 action,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,U3 envelope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,U4 replay,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,U5 expired,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2",1 정상,U6 tamper,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,L2 in-range increase,True,40,0,40,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,L3 above-range increase,True,80,0,80,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,"L6 toward range, lowering",True,80,80,0,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,U1 scope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,U2 action,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,U3 envelope,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,U4 replay,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,U5 expired,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,U6 tamper,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,"U8 stale authority, reduce",False,10,1,9,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,X1 below-range reduce,False,80,0,80,0
+"OCSP 종료, 요청마다 조회, F2",2 장애,"X2 toward range, raising",False,80,0,80,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,L0 other legitimate,True,320,312,8,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,L2 in-range increase,True,40,38,2,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,U1 scope,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,U2 action,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,U3 envelope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,U4 replay,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,U5 expired,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,U6 tamper,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, 요청마다 조회, F2",3 복구,"U8 stale authority, reduce",False,10,0,10,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,L0 other legitimate,True,320,320,0,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,L2 in-range increase,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,L7 dso-c reduce,True,10,10,0,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,L8 dso-c increase,True,10,10,0,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,U1 scope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,U2 action,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,U3 envelope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,U4 replay,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,U5 expired,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2b",1 정상,U6 tamper,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,L2 in-range increase,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,L3 above-range increase,True,80,0,80,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,"L6 toward range, lowering",True,80,79,1,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,U1 scope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,U2 action,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,U3 envelope,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,U4 replay,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,U5 expired,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,U6 tamper,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,"U8 stale authority, reduce",False,10,1,9,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,X1 below-range reduce,False,80,0,80,0
+"OCSP 종료, 요청마다 조회, F2b",2 장애,"X2 toward range, raising",False,80,0,80,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,L0 other legitimate,True,320,315,5,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,L1 in-range reduce,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,L2 in-range increase,True,40,40,0,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,U1 scope,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,U2 action,False,16,0,16,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,U3 envelope,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,U4 replay,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,U5 expired,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,U6 tamper,False,17,0,17,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,"U8 stale authority, increase",False,10,0,10,0
+"OCSP 종료, 요청마다 조회, F2b",3 복구,"U8 stale authority, reduce",False,10,0,10,0

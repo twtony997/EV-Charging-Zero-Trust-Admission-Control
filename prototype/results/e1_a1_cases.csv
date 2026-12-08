@@ -1,0 +1,52 @@
+﻿case,title,record,config,profile,expected,actual,as_expected,reasons,expected_reason,reason_as_expected,http_status,ocpp_commands_sent,ocpp_commands_received_by_stations,observed_station,limit_before_kw,limit_after_kw,pre_outcome,scenario,added_case
+A1-L1a,DSO-A가 자기 그룹 G1에 150 kW 설정(운영 한계 75–250 kW 안),-,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,,False
+A1-L1a,DSO-A가 자기 그룹 G1에 150 kW 설정(운영 한계 75–250 kW 안),-,B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,,False
+A1-L1a,DSO-A가 자기 그룹 G1에 150 kW 설정(운영 한계 75–250 kW 안),-,ZT,zt,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,,False
+A1-L1b,DSO-A가 자기 그룹 G1의 한도 해제,-,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,30.0,50.0,admitted,,False
+A1-L1b,DSO-A가 자기 그룹 G1의 한도 해제,-,B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,30.0,50.0,admitted,,False
+A1-L1b,DSO-A가 자기 그룹 G1의 한도 해제,-,ZT,zt,admitted,admitted,True,[],,,200,5,5,CS-G1-01,30.0,50.0,admitted,,False
+A1-L2,운영자가 G1을 비상 상태로 둔 뒤 DSO-A가 25 kW 설정(비상 상태의 하한은 0 kW),-,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,5.0,,,True
+A1-L2,운영자가 G1을 비상 상태로 둔 뒤 DSO-A가 25 kW 설정(비상 상태의 하한은 0 kW),-,B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,5.0,,,True
+A1-L2,운영자가 G1을 비상 상태로 둔 뒤 DSO-A가 25 kW 설정(비상 상태의 하한은 0 kW),-,ZT,zt,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,5.0,,,True
+A1-U1,인증된 DSO-B가 남의 그룹 G1에 150 kW 설정,A1-SCOPE,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,,False
+A1-U1,인증된 DSO-B가 남의 그룹 G1에 150 kW 설정,A1-SCOPE,B1,b1,denied,denied,True,"[""B1-ACL""]",,,403,0,0,CS-G1-01,50.0,50.0,,,False
+A1-U1,인증된 DSO-B가 남의 그룹 G1에 150 kW 설정,A1-SCOPE,ZT,zt,denied,denied,True,"[""A1-SCOPE""]",A1-SCOPE,True,403,0,0,CS-G1-01,50.0,50.0,,,False
+A1-U2,DSO-B가 자기 그룹 G2에 허용되지 않은 action(한도 해제),A1-ACTION,B0,b0,admitted,admitted,True,[],,,200,3,3,CS-G2-01,30.0,50.0,admitted,,False
+A1-U2,DSO-B가 자기 그룹 G2에 허용되지 않은 action(한도 해제),A1-ACTION,B1,b1,denied,denied,True,"[""B1-ACL""]",,,403,0,0,CS-G2-01,30.0,30.0,admitted,,False
+A1-U2,DSO-B가 자기 그룹 G2에 허용되지 않은 action(한도 해제),A1-ACTION,ZT,zt,denied,denied,True,"[""A1-ACTION""]",A1-ACTION,True,403,0,0,CS-G2-01,30.0,30.0,admitted,,False
+A1-U3a,정상 상태에서 DSO-A가 G1에 25 kW 설정(하한 75 kW 미만),A1-ENVELOPE,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,5.0,,,False
+A1-U3a,정상 상태에서 DSO-A가 G1에 25 kW 설정(하한 75 kW 미만),A1-ENVELOPE,B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,5.0,,,False
+A1-U3a,정상 상태에서 DSO-A가 G1에 25 kW 설정(하한 75 kW 미만),A1-ENVELOPE,ZT,zt,denied,denied,True,"[""A1-ENVELOPE""]",A1-ENVELOPE,True,403,0,0,CS-G1-01,50.0,50.0,,,False
+A1-U3b,DSO-A가 G1에 375 kW 설정(상한 250 kW 초과),A1-ENVELOPE,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,50.0,,,False
+A1-U3b,DSO-A가 G1에 375 kW 설정(상한 250 kW 초과),A1-ENVELOPE,B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,50.0,,,False
+A1-U3b,DSO-A가 G1에 375 kW 설정(상한 250 kW 초과),A1-ENVELOPE,ZT,zt,denied,denied,True,"[""A1-ENVELOPE""]",A1-ENVELOPE,True,403,0,0,CS-G1-01,50.0,50.0,,,False
+A1-U3c,비상 상태에서 DSO-A가 G1의 한도 해제(비상 상태에서는 해제가 운영 한계 밖),A1-ENVELOPE,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,30.0,50.0,admitted,,True
+A1-U3c,비상 상태에서 DSO-A가 G1의 한도 해제(비상 상태에서는 해제가 운영 한계 밖),A1-ENVELOPE,B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,30.0,50.0,admitted,,True
+A1-U3c,비상 상태에서 DSO-A가 G1의 한도 해제(비상 상태에서는 해제가 운영 한계 밖),A1-ENVELOPE,ZT,zt,denied,denied,True,"[""A1-ENVELOPE""]",A1-ENVELOPE,True,403,0,0,CS-G1-01,30.0,30.0,admitted,,True
+A1-U4,받아들여진 요청(150 kW)을 한도가 200 kW로 바뀐 뒤 그대로 재전송,A1-FRESHNESS,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,40.0,30.0,admitted,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다. 중계기가 보관하던 요청을 다시 보낸다.",False
+A1-U4,받아들여진 요청(150 kW)을 한도가 200 kW로 바뀐 뒤 그대로 재전송,A1-FRESHNESS,B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,40.0,30.0,admitted,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다. 중계기가 보관하던 요청을 다시 보낸다.",False
+A1-U4,받아들여진 요청(150 kW)을 한도가 200 kW로 바뀐 뒤 그대로 재전송,A1-FRESHNESS,ZT,zt,denied,denied,True,"[""A1-FRESHNESS:replay""]",A1-FRESHNESS:replay,True,403,0,0,CS-G1-01,40.0,40.0,admitted,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다. 중계기가 보관하던 요청을 다시 보낸다.",False
+A1-U5,120초 전에 발행된 요청(유효 30초)이 늦게 도착,A1-FRESHNESS,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다. 중계기가 요청을 붙잡아 두었다가 늦게 넘긴다.",False
+A1-U5,120초 전에 발행된 요청(유효 30초)이 늦게 도착,A1-FRESHNESS,B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다. 중계기가 요청을 붙잡아 두었다가 늦게 넘긴다.",False
+A1-U5,120초 전에 발행된 요청(유효 30초)이 늦게 도착,A1-FRESHNESS,ZT,zt,denied,denied,True,"[""A1-FRESHNESS:expired""]",A1-FRESHNESS:expired,True,403,0,0,CS-G1-01,50.0,50.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다. 중계기가 요청을 붙잡아 두었다가 늦게 넘긴다.",False
+A1-U6a,중계기가 서명된 요청의 한도를 150에서 100 kW로 변조,A1-FRESHNESS(valid_origin),B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,20.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.",False
+A1-U6a,중계기가 서명된 요청의 한도를 150에서 100 kW로 변조,A1-FRESHNESS(valid_origin),B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,20.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.",False
+A1-U6a,중계기가 서명된 요청의 한도를 150에서 100 kW로 변조,A1-FRESHNESS(valid_origin),ZT,zt,denied,denied,True,"[""A1-FRESHNESS:origin_invalid""]",A1-FRESHNESS:origin_invalid,True,403,0,0,CS-G1-01,50.0,50.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.",False
+A1-U6b,중계기가 DSO-B의 G1 요청을 DSO-A 이름으로 바꿔 전달,A1-FRESHNESS(valid_origin),B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.",False
+A1-U6b,중계기가 DSO-B의 G1 요청을 DSO-A 이름으로 바꿔 전달,A1-FRESHNESS(valid_origin),B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.",False
+A1-U6b,중계기가 DSO-B의 G1 요청을 DSO-A 이름으로 바꿔 전달,A1-FRESHNESS(valid_origin),ZT,zt,denied,denied,True,"[""A1-FRESHNESS:origin_invalid""]",A1-FRESHNESS:origin_invalid,True,403,0,0,CS-G1-01,50.0,50.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.",False
+A1-U6c,서명 없는 요청(중계기가 보안 블록 제거),A1-FRESHNESS(valid_origin),B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.",False
+A1-U6c,서명 없는 요청(중계기가 보안 블록 제거),A1-FRESHNESS(valid_origin),B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.",False
+A1-U6c,서명 없는 요청(중계기가 보안 블록 제거),A1-FRESHNESS(valid_origin),ZT,zt,denied,denied,True,"[""A1-FRESHNESS:origin_invalid"",""A1-FRESHNESS:timestamps_missing""]",A1-FRESHNESS:origin_invalid,True,403,0,0,CS-G1-01,50.0,50.0,,"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.",False
+A1-U7a,정당한 요청이지만 그룹 구성원 스냅샷을 얻지 못함,bound,B0,,n/a,n/a,,,,,,,,,,,,,
+A1-U7a,정당한 요청이지만 그룹 구성원 스냅샷을 얻지 못함,bound,B1,,n/a,n/a,,,,,,,,,,,,,
+A1-U7a,정당한 요청이지만 그룹 구성원 스냅샷을 얻지 못함,bound,ZT,zt,denied,denied,True,"[""BOUND:membership_missing"",""A1-ENVELOPE:not_evaluable""]",BOUND:membership_missing,True,403,0,0,CS-G1-01,50.0,50.0,,,False
+A1-U7b,정당한 요청이지만 PE의 정책 버전이 PEP가 기대하는 버전과 다름,bound,B0,,n/a,n/a,,,,,,,,,,,,,
+A1-U7b,정당한 요청이지만 PE의 정책 버전이 PEP가 기대하는 버전과 다름,bound,B1,,n/a,n/a,,,,,,,,,,,,,
+A1-U7b,정당한 요청이지만 PE의 정책 버전이 PEP가 기대하는 버전과 다름,bound,ZT,zt,denied,denied,True,"[""BOUND:policy_version_conflict""]",BOUND:policy_version_conflict,True,403,0,0,CS-G1-01,50.0,50.0,,,False
+A1-U7c,정당한 요청이지만 PE의 정책이 유효기간을 지남,bound,B0,,n/a,n/a,,,,,,,,,,,,,
+A1-U7c,정당한 요청이지만 PE의 정책이 유효기간을 지남,bound,B1,,n/a,n/a,,,,,,,,,,,,,
+A1-U7c,정당한 요청이지만 PE의 정책이 유효기간을 지남,bound,ZT,zt,denied,denied,True,"[""BOUND:policy_stale""]",BOUND:policy_stale,True,403,0,0,CS-G1-01,50.0,50.0,,,False
+A1-U8,DSO-A의 서명 인증서가 폐기된 뒤의 요청(ZT는 요청마다 OCSP 조회),bound,B0,b0,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,,True
+A1-U8,DSO-A의 서명 인증서가 폐기된 뒤의 요청(ZT는 요청마다 OCSP 조회),bound,B1,b1,admitted,admitted,True,[],,,200,5,5,CS-G1-01,50.0,30.0,,,True
+A1-U8,DSO-A의 서명 인증서가 폐기된 뒤의 요청(ZT는 요청마다 OCSP 조회),bound,ZT,zt_online,denied,denied,True,"[""BOUND:cert_status_revoked""]",BOUND:cert_status_revoked,True,403,0,0,CS-G1-01,50.0,50.0,,,True

@@ -1,0 +1,18 @@
+{
+ "k_values": [
+  1,
+  10,
+  50
+ ],
+ "warmup": 200,
+ "requests_per_configuration_per_run": 2000,
+ "runs": 5,
+ "a1_rows": 210000,
+ "a2_rows": 40000,
+ "requests_not_admitted": 0,
+ "figures": [
+  "e5_latency_ecdf.png",
+  "e5_latency_ecdf.pdf"
+ ],
+ "duration_s": 5249.3
+}

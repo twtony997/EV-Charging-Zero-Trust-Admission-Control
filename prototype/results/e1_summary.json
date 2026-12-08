@@ -1,0 +1,35 @@
+{
+ "cases": 17,
+ "random_per_class": 100,
+ "seed": 20261126,
+ "totals": [
+  {
+   "config": "B0",
+   "unauthorized_requests": 600,
+   "unauthorized_admitted": 600,
+   "unauthorized_denied": 0,
+   "legitimate_requests": 200,
+   "legitimate_admitted": 200,
+   "legitimate_denied": 0
+  },
+  {
+   "config": "B1",
+   "unauthorized_requests": 600,
+   "unauthorized_admitted": 400,
+   "unauthorized_denied": 200,
+   "legitimate_requests": 200,
+   "legitimate_admitted": 200,
+   "legitimate_denied": 0
+  },
+  {
+   "config": "ZT",
+   "unauthorized_requests": 600,
+   "unauthorized_admitted": 0,
+   "unauthorized_denied": 600,
+   "legitimate_requests": 200,
+   "legitimate_admitted": 200,
+   "legitimate_denied": 0
+  }
+ ],
+ "unexpected": 0
+}

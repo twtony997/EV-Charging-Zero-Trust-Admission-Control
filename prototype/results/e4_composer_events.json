@@ -1,0 +1,366 @@
+{
+ "E4a": [
+  {
+   "seq": 2,
+   "t": "2026-11-29T17:45:31.186Z",
+   "t_wall": 1795974331.1862698,
+   "station_id": "CS-S1-01",
+   "cause": "csms_profile_set",
+   "detail": "stack level 0: 100000 W",
+   "version": 2,
+   "effective_w": 100000.0,
+   "binding": "csms:ChargingStationMaxProfile",
+   "external_w": null,
+   "expired": [],
+   "active_constraints": [],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 100000.0,
+     "valid_from": "2026-11-29T17:45:31.183Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:31.186Z"
+    }
+   ]
+  },
+  {
+   "seq": 3,
+   "t": "2026-11-29T17:45:31.417Z",
+   "t_wall": 1795974331.4177341,
+   "station_id": "CS-S1-01",
+   "cause": "constraint_admitted",
+   "detail": "c1 by ems-a: 60000 W",
+   "version": 3,
+   "effective_w": 60000.0,
+   "binding": "external:c1",
+   "external_w": 60000.0,
+   "expired": [],
+   "active_constraints": [
+    {
+     "constraint_id": "c1",
+     "owner": "ems-a",
+     "purpose": "ChargingStationExternalConstraints",
+     "limit_w": 60000.0,
+     "direction": "import",
+     "valid_from": null,
+     "valid_to": null,
+     "grant": "3cae39b8-5868-4acd-9b0d-d8fe920132b1",
+     "admitted_at": "2026-11-29T17:45:31.417Z"
+    }
+   ],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 100000.0,
+     "valid_from": "2026-11-29T17:45:31.183Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:31.186Z"
+    }
+   ]
+  },
+  {
+   "seq": 4,
+   "t": "2026-11-29T17:45:32.075Z",
+   "t_wall": 1795974332.0750904,
+   "station_id": "CS-S1-01",
+   "cause": "constraint_withdrawn",
+   "detail": "c1 by ems-a",
+   "version": 4,
+   "effective_w": 100000.0,
+   "binding": "csms:ChargingStationMaxProfile",
+   "external_w": null,
+   "expired": [],
+   "active_constraints": [],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 100000.0,
+     "valid_from": "2026-11-29T17:45:31.183Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:31.186Z"
+    }
+   ]
+  }
+ ],
+ "E4b": [
+  {
+   "seq": 6,
+   "t": "2026-11-29T17:45:32.301Z",
+   "t_wall": 1795974332.301955,
+   "station_id": "CS-S1-01",
+   "cause": "csms_profile_set",
+   "detail": "stack level 0: 100000 W",
+   "version": 6,
+   "effective_w": 100000.0,
+   "binding": "csms:ChargingStationMaxProfile",
+   "external_w": null,
+   "expired": [],
+   "active_constraints": [],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 100000.0,
+     "valid_from": "2026-11-29T17:45:32.300Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:32.301Z"
+    }
+   ]
+  },
+  {
+   "seq": 7,
+   "t": "2026-11-29T17:45:32.522Z",
+   "t_wall": 1795974332.522788,
+   "station_id": "CS-S1-01",
+   "cause": "constraint_admitted",
+   "detail": "c1 by ems-a: 60000 W",
+   "version": 7,
+   "effective_w": 60000.0,
+   "binding": "external:c1",
+   "external_w": 60000.0,
+   "expired": [],
+   "active_constraints": [
+    {
+     "constraint_id": "c1",
+     "owner": "ems-a",
+     "purpose": "ChargingStationExternalConstraints",
+     "limit_w": 60000.0,
+     "direction": "import",
+     "valid_from": null,
+     "valid_to": null,
+     "grant": "b5e20b5b-2d0a-4f5a-8ee0-d24a23bdebd2",
+     "admitted_at": "2026-11-29T17:45:32.522Z"
+    }
+   ],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 100000.0,
+     "valid_from": "2026-11-29T17:45:32.300Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:32.301Z"
+    }
+   ]
+  },
+  {
+   "seq": 8,
+   "t": "2026-11-29T17:45:32.755Z",
+   "t_wall": 1795974332.7553265,
+   "station_id": "CS-S1-01",
+   "cause": "constraint_admitted",
+   "detail": "c2 by ems-c: 40000 W",
+   "version": 8,
+   "effective_w": 40000.0,
+   "binding": "external:c2",
+   "external_w": 40000.0,
+   "expired": [],
+   "active_constraints": [
+    {
+     "constraint_id": "c1",
+     "owner": "ems-a",
+     "purpose": "ChargingStationExternalConstraints",
+     "limit_w": 60000.0,
+     "direction": "import",
+     "valid_from": null,
+     "valid_to": null,
+     "grant": "b5e20b5b-2d0a-4f5a-8ee0-d24a23bdebd2",
+     "admitted_at": "2026-11-29T17:45:32.522Z"
+    },
+    {
+     "constraint_id": "c2",
+     "owner": "ems-c",
+     "purpose": "ChargingStationExternalConstraints",
+     "limit_w": 40000.0,
+     "direction": "import",
+     "valid_from": "2026-11-29T17:45:32.749Z",
+     "valid_to": "2026-11-29T17:45:35.749Z",
+     "grant": "721e2a27-0458-4576-b563-bd67981aec65",
+     "admitted_at": "2026-11-29T17:45:32.755Z"
+    }
+   ],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 100000.0,
+     "valid_from": "2026-11-29T17:45:32.300Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:32.301Z"
+    }
+   ]
+  },
+  {
+   "seq": 9,
+   "t": "2026-11-29T17:45:35.757Z",
+   "t_wall": 1795974335.7578933,
+   "station_id": "CS-S1-01",
+   "cause": "validity_boundary",
+   "detail": "an entry started or expired",
+   "version": 9,
+   "effective_w": 60000.0,
+   "binding": "external:c1",
+   "external_w": 60000.0,
+   "expired": [
+    "c2"
+   ],
+   "active_constraints": [
+    {
+     "constraint_id": "c1",
+     "owner": "ems-a",
+     "purpose": "ChargingStationExternalConstraints",
+     "limit_w": 60000.0,
+     "direction": "import",
+     "valid_from": null,
+     "valid_to": null,
+     "grant": "b5e20b5b-2d0a-4f5a-8ee0-d24a23bdebd2",
+     "admitted_at": "2026-11-29T17:45:32.522Z"
+    }
+   ],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 100000.0,
+     "valid_from": "2026-11-29T17:45:32.300Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:32.301Z"
+    }
+   ]
+  },
+  {
+   "seq": 10,
+   "t": "2026-11-29T17:45:35.982Z",
+   "t_wall": 1795974335.9825575,
+   "station_id": "CS-S1-01",
+   "cause": "constraint_replaced",
+   "detail": "c1 by ems-a: 80000 W",
+   "version": 10,
+   "effective_w": 80000.0,
+   "binding": "external:c1",
+   "external_w": 80000.0,
+   "expired": [],
+   "active_constraints": [
+    {
+     "constraint_id": "c1",
+     "owner": "ems-a",
+     "purpose": "ChargingStationExternalConstraints",
+     "limit_w": 80000.0,
+     "direction": "import",
+     "valid_from": null,
+     "valid_to": null,
+     "grant": "fcc80ed2-a4c9-470f-94ef-a7dd83e90e3a",
+     "admitted_at": "2026-11-29T17:45:35.982Z"
+    }
+   ],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 100000.0,
+     "valid_from": "2026-11-29T17:45:32.300Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:32.301Z"
+    }
+   ]
+  },
+  {
+   "seq": 11,
+   "t": "2026-11-29T17:45:36.197Z",
+   "t_wall": 1795974336.1970284,
+   "station_id": "CS-S1-01",
+   "cause": "csms_profile_set",
+   "detail": "stack level 0: 70000 W",
+   "version": 11,
+   "effective_w": 70000.0,
+   "binding": "csms:ChargingStationMaxProfile",
+   "external_w": 80000.0,
+   "expired": [],
+   "active_constraints": [
+    {
+     "constraint_id": "c1",
+     "owner": "ems-a",
+     "purpose": "ChargingStationExternalConstraints",
+     "limit_w": 80000.0,
+     "direction": "import",
+     "valid_from": null,
+     "valid_to": null,
+     "grant": "fcc80ed2-a4c9-470f-94ef-a7dd83e90e3a",
+     "admitted_at": "2026-11-29T17:45:35.982Z"
+    }
+   ],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 70000.0,
+     "valid_from": "2026-11-29T17:45:36.195Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:36.197Z"
+    }
+   ]
+  },
+  {
+   "seq": 12,
+   "t": "2026-11-29T17:45:36.410Z",
+   "t_wall": 1795974336.4103684,
+   "station_id": "CS-S1-01",
+   "cause": "constraint_withdrawn",
+   "detail": "c1 by ems-a",
+   "version": 12,
+   "effective_w": 70000.0,
+   "binding": "csms:ChargingStationMaxProfile",
+   "external_w": null,
+   "expired": [],
+   "active_constraints": [],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 70000.0,
+     "valid_from": "2026-11-29T17:45:36.195Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:36.197Z"
+    }
+   ]
+  },
+  {
+   "seq": 13,
+   "t": "2026-11-29T17:45:36.638Z",
+   "t_wall": 1795974336.6388154,
+   "station_id": "CS-S1-01",
+   "cause": "csms_profile_set",
+   "detail": "stack level 0: 100000 W",
+   "version": 13,
+   "effective_w": 100000.0,
+   "binding": "csms:ChargingStationMaxProfile",
+   "external_w": null,
+   "expired": [],
+   "active_constraints": [],
+   "csms_profiles": [
+    {
+     "purpose": "ChargingStationMaxProfile",
+     "stack_level": 0,
+     "limit_w": 100000.0,
+     "valid_from": "2026-11-29T17:45:36.637Z",
+     "valid_to": null,
+     "grant": null,
+     "set_at": "2026-11-29T17:45:36.638Z"
+    }
+   ]
+  }
+ ]
+}

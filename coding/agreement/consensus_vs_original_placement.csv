@@ -1,0 +1,111 @@
+﻿sample_no,stratum,consensus_type,mapping_type,type_match,consensus_r1,consensus_r2,consensus_h,mapping_entity,entity_match
+S001,OCPP,Edge,Edge,1,CS,CSMS,D,EVSE|CSMS,1
+S002,OCPP,Node,Node,1,CS,NONE,S,EVSE,1
+S003,OCPP,Edge,Edge,1,CS,CSMS,D,EVSE|CSMS,1
+S004,OCPP,Edge,Edge,1,CS,CSMS,D,EVSE|CSMS,1
+S005,OCPP,IEC Cross-cutting,Edge,0,GEN,NONE,C,EVSE|CSMS,0
+S006,OCPP,IEC Cross-cutting,Edge,0,GEN,NONE,C,EVSE|CSMS,0
+S007,OCPP,Node,Node,1,CSMS,NONE,S,CSMS,1
+S008,OCPP,Organization Policy,Edge,0,ORG,NONE,C,EVSE|CSMS,0
+S009,OCPP,Organization Policy,Node,0,ORG,PKI,C,EVSE,0
+S010,OCPP,Node,Node,1,CS,NONE,S,EVSE,1
+S011,OCPP,Edge,Node,0,CS,CSMS,D,EVSE,1
+S012,OCPP,Node,Node,1,CS,NONE,S,EVSE,1
+S013,OCPP,Edge,Node,0,CS,CSMS,D,EVSE,1
+S014,OCPP,Edge,Edge,1,CS,CSMS,D,EVSE|CSMS,1
+S015,OCPP,Edge,Edge,1,CS,CSMS,D,EVSE|CSMS,1
+S016,OCPP,Edge,Node,0,CSMS,CS,D,CSMS,1
+S017,OCPP,Edge,Node,0,CS,CSMS,D,EVSE,1
+S018,OCPP,Edge,Node,0,CS,CSMS,D,EVSE,1
+S019,OCPP,Edge,Edge,1,CS,CSMS,D,EVSE|CSMS,1
+S020,OCPP,Node,Node,1,CS,NONE,S,EVSE,1
+S021,OCPP,Node,Edge,0,CSMS,NONE,S,EVSE|CSMS,1
+S022,OCPP,Edge,Edge,1,CSMS,CS,D,EVSE|CSMS,1
+S023,OCPP,Edge,Node,0,CS,CSMS,D,EVSE,1
+S024,OCPP,Edge,Edge,1,CSMS,CSMS,D,EVSE|CSMS,1
+S025,ISO,Edge,Edge,1,EVCC,SECC,D,EVCC|SECC,1
+S026,ISO,IEC Cross-cutting,Edge,0,GEN,NONE,C,EVCC|SECC,0
+S027,ISO,Node,Node,1,SECC,NONE,S,SECC,1
+S028,ISO,Node,Node,1,EVCC,NONE,S,EVCC,1
+S029,ISO,Edge,Edge,1,EVCC,SECC,D,EVCC|SECC,1
+S030,ISO,IEC Cross-cutting,Edge,0,GEN,NONE,C,EVCC|SECC,0
+S031,ISO,IEC Cross-cutting,Edge,0,GEN,NONE,C,EVCC|SECC,0
+S032,ISO,Edge,Node,0,SECC,EVCC,D,SECC,1
+S033,ISO,Edge,Node,0,EVCC,SECC,D,EVCC,1
+S034,ISO,Node,Node,1,EVCC,NONE,S,EVCC,1
+S035,ISO,Edge,Edge,1,EVCC,SECC,D,EVCC|SECC,1
+S036,ISO,Node,Node,1,SECC,NONE,S,SECC,1
+S037,ISO,IEC Cross-cutting,Node,0,GEN,NONE,C,SECC,0
+S038,ISO,Edge,Edge,1,EVCC,SECC,D,EVCC|SECC,1
+S039,ISO,Edge,Node,0,SECC,EVCC,D,SECC,1
+S040,ISO,Node,Node,1,EVCC,NONE,S,EVCC,1
+S041,ISO,Node,Node,1,EVCC,NONE,S,EVCC,1
+S042,ISO,Edge,Node,0,SECC,EVCC,D,SECC,1
+S043,ISO,Edge,Node,0,SECC,EVCC,D,SECC,1
+S044,ISO,Node,Node,1,EVCC,NONE,S,EVCC,1
+S045,ISO,Edge,Node,0,EVCC,WL,D,EVCC,1
+S046,ISO,Node,Node,1,SECC,NONE,S,SECC,1
+S047,ISO,Edge,Node,0,EVCC,SECC,D,EVCC,1
+S048,ISO,Edge,Edge,1,EVCC,SECC,D,EVCC|PKI,1
+S049,ISO,Edge,Edge,1,SECC,EVCC,D,EVCC|SECC,1
+S050,ISO,Edge,Edge,1,EVCC,SECC,D,EVCC|SECC,1
+S051,ISO,Edge,Edge,1,EVCC,SECC,D,EVCC|SECC,1
+S052,ISO,Node,Edge,0,SECC,NONE,S,PKI|SECC,1
+S053,ISO,Node,Node,1,PKI,NONE,S,PKI,1
+S054,ISO,IEC Cross-cutting,Edge,0,GEN,NONE,C,EVCC|SECC,0
+S055,ISO,Node,Node,1,EMSP,NONE,S,eMSP,1
+S056,ISO,Node,Node,1,EVCC,NONE,S,EVCC,1
+S057,ISO,Node,Node,1,PKI,NONE,S,PKI,1
+S058,ISO,Node,Edge,0,PKI,NONE,S,PKI|SECC,1
+S059,ISO,Edge,Node,0,SECC,EVCC,D,SECC,1
+S060,ISO,Edge,Edge,1,EVCC,SECC,D,EVCC|SECC,1
+S061,ISO,Node,Node,1,EVCC,NONE,S,EVCC,1
+S062,ISO,Edge,Node,0,EVCC,SECC,D,EVCC,1
+S063,ISO,Organization Policy,Node,0,ORG,NONE,C,SECC,0
+S064,ISO,Edge,Node,0,EVCC,SECC,D,SECC,0
+S065,ISO,Edge,Node,0,SECC,EVCC,D,SECC,1
+S066,ISO,Edge,Node,0,EVCC,SECC,D,EVCC,1
+S067,ISO,Edge,Node,0,SECC,EVCC,D,SECC,1
+S068,ISO,Node,Node,1,EVCC,NONE,S,EVCC,1
+S069,ISO,Edge,Node,0,SECC,EVCC,D,SECC,1
+S070,ISO,Edge,Edge,1,EVCC,SECC,D,EVCC|PKI,1
+S071,ISO,Node,Node,1,EVCC,NONE,S,EVCC,1
+S072,NIST,Organization Policy,Node,0,ORG,NONE,C,EV-Internal,0
+S073,NIST,Organization Policy,Node,0,ORG,NONE,C,Utility,0
+S074,NIST,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S075,NIST,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S076,NIST,Organization Policy,Node,0,ORG,NONE,C,CSMS,0
+S077,NIST,Node,Node,1,EVI,NONE,S,EV-Internal,1
+S078,NIST,Node,Organization Policy,0,CS,NONE,S,ORG,0
+S079,NIST,Organization Policy,Node,0,ORG,NONE,C,EVSE,0
+S080,NIST,Organization Policy,Node,0,ORG,NONE,C,Utility,0
+S081,NIST,Node,Node,1,CS,NONE,S,EVSE,1
+S082,NIST,Organization Policy,Node,0,ORG,NONE,C,EV-Internal,0
+S083,NIST,Node,Organization Policy,0,UTIL,ANY,D,ORG,0
+S084,ENISA,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S085,ENISA,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S086,ENISA,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S087,ENISA,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S088,ENISA,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S089,ENISA,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S090,ENISA,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S091,ENISA,Organization Policy,Organization Policy,1,ORG,NONE,C,ORG,1
+S092,ENISA,Node,Node,1,EVI,NONE,S,EV-Internal,1
+S093,ENISA,Organization Policy,Node,0,ORG,NONE,C,EV-Internal,0
+S094,ENISA,Node,Edge,0,EVI,NONE,S,EV-Internal|eMSP,1
+S095,ENISA,Node,Edge,0,EVI,NONE,S,EV-Internal|eMSP,1
+S096,ENISA,Node,Edge,0,EVI,ANY,D,EV-Internal|eMSP,1
+S097,ENISA,Node,Node,1,EMSP,NONE,S,EV-Internal,0
+S098,ENISA,Node,Node,1,EVI,NONE,S,EV-Internal,1
+S099,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S100,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S101,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S102,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S103,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S104,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S105,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S106,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S107,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S108,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S109,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0
+S110,IEC,IEC Cross-cutting,IEC Cross-cutting,1,GEN,NONE,C,IEC 62443,0

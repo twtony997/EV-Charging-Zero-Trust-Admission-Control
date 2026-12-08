@@ -1,0 +1,32 @@
+{
+ "validities_s": [
+  30.0,
+  300.0,
+  1800.0
+ ],
+ "pre_s": 20.0,
+ "outage_s": 1860.0,
+ "post_s": 20.0,
+ "rates": {
+  "legit": 5,
+  "unauth": 1,
+  "stale": 1
+ },
+ "ramp_case": {
+  "group": "GA-7",
+  "from_kw": 200.0,
+  "to_kw": 75.0,
+  "delay_after_kill_s": 10.0,
+  "rate_kw_per_interval": 50.0,
+  "interval_s": 60
+ },
+ "requests": 39906,
+ "mode": "full",
+ "type_check": {
+  "checked": 33488,
+  "mismatch": 0
+ },
+ "started": "2026-11-30T02:58:11+0900",
+ "finished": "2026-11-30T03:30:11+0900",
+ "duration_s": 1919.9
+}

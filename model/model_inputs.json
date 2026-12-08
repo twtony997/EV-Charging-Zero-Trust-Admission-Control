@@ -1,0 +1,504 @@
+{
+  "scope": "Fleet-scale latency model for session establishment and command authorization. simulation_code.py reads every runtime value from this file. Values marked basis=assumed are not measurements.",
+  "source_file": "simulation_code.py",
+  "run": {
+    "first_seed": 0,
+    "seeds": 100,
+    "simulation_duration_s": 7200,
+    "default_evse_count": 50,
+    "fleet_sizes": [
+      50,
+      100,
+      500,
+      1000
+    ],
+    "scaleup_fleet_sizes": [
+      10000,
+      100000
+    ],
+    "scaleup_seeds": 30,
+    "burst_fraction": 0.5,
+    "message_timeout_context_s": 30,
+    "bootstrap": {
+      "unit": "seed-level statistic",
+      "resamples": 2000,
+      "rng_seed": 12345
+    },
+    "quick": {
+      "seeds": 3,
+      "simulation_duration_s": 900,
+      "fleet_sizes": [
+        10,
+        20
+      ],
+      "scaleup_fleet_sizes": [
+        200
+      ],
+      "scaleup_seeds": 3,
+      "event_time_s": 600
+    }
+  },
+  "workload": {
+    "first_session_start_s": {
+      "distribution": "uniform",
+      "minimum": 0,
+      "maximum": 300
+    },
+    "reconnect_interval_s": {
+      "distribution": "uniform",
+      "minimum": 30,
+      "maximum": 300
+    },
+    "basis": "assumed"
+  },
+  "legacy_baseline": {
+    "purpose": "Assumed processing times of the sensitivity case (L_* files in results/).",
+    "mtls_processing_s": {
+      "distribution": "normal",
+      "mean": 0.15,
+      "sd": 0.03,
+      "floor": 0.01
+    },
+    "pe_processing_s": {
+      "distribution": "exponential",
+      "mean": 0.005
+    },
+    "ocsp_service_s": {
+      "distribution": "normal",
+      "mean": 0.02,
+      "sd": 0.005,
+      "floor": 0.001
+    },
+    "ocsp_default_capacity": 8,
+    "ocsp_capacity_grid": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "basis": "assumed"
+  },
+  "calibrated": {
+    "source": {
+      "description": "Prototype E5 measurements on one host over loopback (no network delay).",
+      "files": [
+        "e5_components_summary.csv",
+        "e5_latency_summary.csv"
+      ]
+    },
+    "mtls_compute_ms": {
+      "distribution": "lognormal_mean_p95",
+      "mean": 2.035722,
+      "p95": 2.260645,
+      "basis": "measured",
+      "measured": {
+        "component": "mTLS handshake, new TCP connection (TLS 1.3)",
+        "n": 1500,
+        "runs": 5,
+        "median": 2.0342,
+        "p99": 2.37835,
+        "max": 2.6247
+      }
+    },
+    "pe_decision_ms": {
+      "distribution": "lognormal_mean_p95",
+      "mean": 0.274398,
+      "p95": 0.3463,
+      "basis": "measured",
+      "measured": {
+        "component": "PE decision with grant issuance (inside the PE process)",
+        "n": 132000,
+        "runs": 5,
+        "median": 0.2689,
+        "p99": 0.4078,
+        "max": 38.4786
+      }
+    },
+    "ocsp_service_ms": {
+      "distribution": "lognormal_mean_p95",
+      "mean": 0.138991,
+      "p95": 0.17118,
+      "basis": "measured",
+      "measured": {
+        "component": "OCSP responder service time (build and sign response)",
+        "n": 5005,
+        "runs": 5,
+        "median": 0.1349,
+        "p99": 0.210784,
+        "max": 0.465
+      }
+    },
+    "ocsp_verify_online_ms": {
+      "distribution": "lognormal_mean_p95",
+      "mean": 0.154744,
+      "p95": 0.183605,
+      "basis": "measured",
+      "measured": {
+        "component": "OCSP response verification (online, with nonce)",
+        "n": 5000,
+        "runs": 5,
+        "median": 0.1506,
+        "p99": 0.22091,
+        "max": 0.6895
+      }
+    },
+    "ocsp_verify_staple_ms": {
+      "distribution": "lognormal_mean_p95",
+      "mean": 0.092641,
+      "p95": 0.114505,
+      "basis": "measured",
+      "measured": {
+        "component": "Stapled OCSP response verification (no network)",
+        "n": 5000,
+        "runs": 5,
+        "median": 0.0878,
+        "p99": 0.172801,
+        "max": 0.392
+      }
+    },
+    "ocsp_client_overhead_ms": {
+      "distribution": "const",
+      "value": 0.337083,
+      "basis": "derived from measurements",
+      "derivation": "mean OCSP query round trip (0.476074 ms) minus mean responder service time (0.138991 ms)"
+    },
+    "gate": {
+      "pep_fixed_ms": 1.018577,
+      "pep_per_command_ms": 0.066623,
+      "status_stapled_ms": 0.1784,
+      "status_cache_hit_ms": 0.0187,
+      "status_online_ms": 0.99755,
+      "basis": "derived from measurements",
+      "derivation": "A1 end-to-end median increment over B0 without certificate status check: k=1: 1.3541 ms, k=10: 2.0999 ms, k=50: 4.6187 ms. pep_per_command = (increment at k=50 - increment at k=1)/49; pep_fixed = increment at k=1 - pep_per_command*1 - median PE decision (0.2689 ms). status_* = increment of the stapled/cache/online profile minus the no-status profile at k=1.",
+      "measured_increment_ms": {
+        "1": 1.3541,
+        "10": 2.0999,
+        "50": 4.61865
+      }
+    },
+    "cache_lookup_ms": {
+      "distribution": "const",
+      "value": 0.0,
+      "basis": "assumed",
+      "note": "A cache hit compares two timestamps; the prototype measured a 0.025 ms median for the whole cached status stage."
+    },
+    "ocsp_capacity": 8,
+    "ocsp_capacity_basis": "assumed (as in the sensitivity case with the assumed processing times). The prototype responder is a single process, i.e. capacity 1; both are in the grid.",
+    "ocsp_capacity_grid": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "pe_capacity": null,
+    "pe_capacity_basis": "null = no queueing at the PE (as in the sensitivity case with the assumed processing times). Finite values are used in the PE-capacity and command scenarios; the prototype PE is a single process.",
+    "pe_capacity_grid": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "compute_scale_factors": [
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0
+    ],
+    "compute_scale_basis": "assumed multipliers on each measured mean; stands in for slower station or server hardware than the measurement host",
+    "network": {
+      "basis": "assumed; the prototype was measured on loopback, so network delay is a separate input",
+      "source_verification": "Checked by the authors against the original documents: FCC report pp. 7, 17, 18 and 39; ITU-T Y.1541 (12/2011) Table 1 with its Note 1, clause 5.3.1, Appendix VII (Table VII.3) and Appendix IX (Table IX.1).",
+      "access_rtt_ms": 50,
+      "access_rtt_grid_ms": [
+        0,
+        10,
+        25,
+        50,
+        100,
+        200,
+        400,
+        800
+      ],
+      "backend_rtt_ms": 10,
+      "backend_rtt_grid_ms": [
+        0,
+        1,
+        10,
+        50,
+        200
+      ],
+      "access_rtt_spread": 0.0,
+      "access_rtt_spread_grid": [
+        0.0,
+        0.5
+      ],
+      "mtls_round_trips": 2,
+      "ocsp_round_trips": 1,
+      "pe_round_trips": 0,
+      "rationale": [
+        "access_rtt: station to CSMS round trip. 0 is the loopback measurement. Fixed-broadband median idle round-trip latency to the measurement server with the lowest round-trip time was 7-34 ms across terrestrial ISPs (fiber 7-14, cable 12-24, DSL 23-34 ms; FCC, Thirteenth Measuring Broadband America Fixed Broadband Report, data of Sept.-Oct. 2022). ITU-T Y.1541 (12/2011) Table 1 bounds the mean one-way IP packet transfer delay at 100 ms (classes 0 and 2), 400 ms (classes 1 and 3) and 1 s (class 4), i.e. 200, 800 and 2000 ms round trip when both directions have the same delay, as in Y.1541 Appendix IX, Table IX.1 (IPTD = RTT/2). The grid spans 0 to 800 ms; 50 ms is the reference value chosen between the measured access latencies and the class-0 bound.",
+        "backend_rtt: CSMS to OCSP responder round trip. The responder is normally operated by the PKI provider and reached over an IP network from the CSMS back end; 10 ms is the reference value, with 0 (co-located) to 200 ms (twice the Y.1541 class-0 one-way bound) in the grid.",
+        "mtls_round_trips = 2: one for the TCP three-way handshake before the ClientHello can be sent and one for the TLS 1.3 full handshake (RFC 9293, RFC 8446). Use 3 for TLS 1.2.",
+        "ocsp_round_trips = 1: one HTTP request and response on a kept-alive connection, as in the prototype measurement (RFC 6960 Appendix A).",
+        "pe_round_trips = 0: the PE is taken as co-located with the CSMS. The loopback HTTP overhead of a separate PE process is part of gate.pep_fixed_ms.",
+        "access_rtt_spread: half-width of a uniform per-station multiplier on access_rtt. 0 keeps all stations identical, which preserves the synchronization of a burst and is the conservative case for contention."
+      ]
+    }
+  },
+  "scenarios": {
+    "event_time_s": 5400,
+    "event_time_note": "Time of the embedded burst or outage in runs that need a warm cache or staple state. Later than the longest cache validity so that the first expiry wave has passed.",
+    "status": {
+      "modes": [
+        "online",
+        "cache",
+        "staple"
+      ],
+      "cache_ttl_s": [
+        60,
+        300,
+        900,
+        3600
+      ],
+      "staple_refresh_s": 3600,
+      "staple_validity_s": 7200,
+      "staple_refresh_retry_s": 60,
+      "basis": "assumed. RFC 6960 responses carry thisUpdate/nextUpdate; RFC 6066 and RFC 8446 define the status_request extension used for stapling. The prototype used a 10 s cache and 30 s stapled validity in its failure runs; those short values are covered by the 60 s end of the grid."
+    },
+    "pe_increment": {
+      "pe_capacity_grid": [
+        null,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    "burst_workload": {
+      "fraction_grid": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "start_spread_s_grid": [
+        0,
+        1,
+        5,
+        30
+      ],
+      "basis": "assumed. The spread stands for a random component in the reconnection back-off."
+    },
+    "retry": {
+      "timeout_s": 5.0,
+      "max_attempts": 3,
+      "backoff_base_s": 1.0,
+      "backoff_factor": 2.0,
+      "jitter": true,
+      "on_exhaustion": "deny (fail-closed); the station tries again after its normal reconnect interval",
+      "basis": "assumed"
+    },
+    "outage": {
+      "durations_s": [
+        10,
+        60,
+        300
+      ],
+      "status_cases": [
+        {
+          "label": "online",
+          "mode": "online"
+        },
+        {
+          "label": "cache 300 s",
+          "mode": "cache",
+          "cache_ttl_s": 300
+        },
+        {
+          "label": "cache 3600 s",
+          "mode": "cache",
+          "cache_ttl_s": 3600
+        },
+        {
+          "label": "staple",
+          "mode": "staple"
+        }
+      ],
+      "fleet_size": 1000,
+      "recovery_tail_s": 600,
+      "basis": "assumed"
+    },
+    "timeout_burst": {
+      "timeout_s_grid": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        5.0
+      ],
+      "capacity_grid": [
+        2,
+        8
+      ],
+      "jitter_grid": [
+        true,
+        false
+      ],
+      "fleet_sizes": [
+        1000,
+        100000
+      ],
+      "scaleup_seeds": 10,
+      "basis": "assumed; 0.25 s is the PEP timeout of the prototype"
+    },
+    "command": {
+      "designs": [
+        "per_command",
+        "grant_bound"
+      ],
+      "design_note": "per_command: every downstream command needs its own PE decision. grant_bound: one PE decision per instruction and a check of each command against the grant before transmission, as implemented in the prototype.",
+      "fleet_sizes": [
+        50,
+        100,
+        500,
+        1000
+      ],
+      "pe_capacity_grid": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "pep_capacity": 1,
+      "periods_s": [
+        4,
+        60
+      ],
+      "periodic_horizon_s": 600,
+      "basis": "assumed workload; processing times are the calibrated values"
+    },
+    "emergency": {
+      "target_fraction_grid": [
+        0.1,
+        1.0
+      ],
+      "arrival_offset_s": 0.001,
+      "disciplines": [
+        "fifo",
+        "priority"
+      ],
+      "pe_capacity": 1,
+      "basis": "assumed. The emergency instruction arrives right after a routine fan-out to the whole fleet, the worst case for first-come-first-served handling."
+    },
+    "failure_policy": {
+      "definitions": {
+        "F1": "Deny-all contract: a required input is missing, so a new command is denied.",
+        "F2b": "Degraded mode (adopted), for commands from a subject that holds a valid pre-authorization: a new limit inside the pre-authorized range is admitted; a new limit above the upper bound is admitted only if it is lower than the limit now in force; a new limit below the lower bound is denied whatever its direction.",
+        "F2": "Alternative that was compared and not adopted: only commands that reduce load are admitted. This model issues load-reducing commands only, so F2 and F2b admit the same commands here.",
+        "F3": "Admit everything (contrast only)."
+      },
+      "names_shared_with": "prototype experiment E6 and feeder study scenario S3",
+      "term": "pre-authorization",
+      "pe_timeout_s": 0.25,
+      "breaker_s": 1.0,
+      "retry_interval_s": 1.0,
+      "outage_durations_s": [
+        10,
+        60,
+        300,
+        1800,
+        3600
+      ],
+      "commands_per_seed": 20,
+      "F2b": {
+        "preauth_ttl_s": 1800,
+        "preauth_refresh_s": 5,
+        "floor_definition": "lower bound of the normal operating envelope of the group that the command addresses (decided by the author). It is 0 kW for the hub of the feeder study and 0.3 of rating for the example group of the prototype.",
+        "floor_frac": 0.0,
+        "floor_frac_note": "value of the main runs: a group whose normal lower bound is 0 kW (hub of the feeder study). A group with a higher lower bound is run under floor_cases.",
+        "max_duration_s": 14400,
+        "max_duration_status": "no separate limit in degraded mode: the normal-state value applies (prototype envelope.normal.max_duration_s = 14400 s); decided by the author",
+        "ramp_limit": "20 % of the site limit per minute in the unified parameters; not represented in this model, which decides admission and delay only",
+        "basis": "unified parameters chosen by the author: floor = lower bound of the group's normal operating envelope (0 kW for the hub of the feeder study, used in the main runs), validity 30 min, renewal every 5 s"
+      },
+      "preauth_ttl_grid_s": [
+        30,
+        300,
+        1800
+      ],
+      "preauth_ttl_grid_basis": "same three validity periods as prototype experiment E6; 1800 s is the default of the paper",
+      "floor_cases": [
+        {
+          "label": "group floor 0.3 of rating (default validity)",
+          "floor_frac": 0.3,
+          "basis": "example group of the prototype, whose normal operating envelope has a lower bound of 0.3 of rating; run at the default validity to show that a reduction below the group's floor is not admitted in degraded mode"
+        }
+      ],
+      "emergency_command": {
+        "requested_limit_frac_grid": [
+          0.5,
+          0.0
+        ],
+        "requested_duration_s": 900,
+        "applied_limit_frac": 1.0,
+        "basis": "assumed. 0.5 of rating and 0.0 (full pause). The full pause is inside the pre-authorized range only for a group whose normal lower bound is 0 kW; for a group with a lower bound of 0.3 of rating it is a reduction below the floor"
+      }
+    },
+    "contention": {
+      "purpose": "Conditions under which a synchronized burst queues at the responder: OCSP service time from the measured value up to the assumed 20 ms, and spread of the arrivals caused by station-to-station differences in network round-trip time.",
+      "fleet_sizes": [
+        1000,
+        10000,
+        100000
+      ],
+      "slots": [
+        1,
+        8
+      ],
+      "service_ms_above_measured": [
+        0.5,
+        1.0,
+        2.0,
+        5.0,
+        10.0,
+        20.0
+      ],
+      "access_rtt_grid_ms": [
+        10,
+        25,
+        50,
+        100,
+        200,
+        400,
+        800
+      ],
+      "rtt_spread_grid": [
+        0.1,
+        0.5
+      ],
+      "scaleup_seeds": 10,
+      "basis": "assumed grid. With rtt_spread = 0 every station has the same round-trip time and the round-trip time only shifts the burst; with rtt_spread > 0 arrivals at the responder are spread over a window of mtls_round_trips * access_rtt * 2 * rtt_spread.",
+      "thresholds_ms": [
+        100,
+        1000
+      ],
+      "thresholds_basis": "chosen by the author: the burst counts as queueing again when the 95th percentile of the latency at the responder reaches 100 ms or 1 s"
+    }
+  },
+  "aggregation": {
+    "default_mean": "pooled session observations",
+    "fleet_mean_sd": "seed-level means; sample SD",
+    "burst_mean_p95": "pooled request observations, and seed-level mean, SD and bootstrap interval of the per-seed statistic",
+    "wait_service": "measured per request from arrival, service-start and completion timestamps"
+  },
+  "dependencies": "Exact dependency versions are listed in requirements.txt."
+}

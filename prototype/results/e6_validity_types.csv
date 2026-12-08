@@ -1,0 +1,25 @@
+﻿id,scenario,failure_policy,class,type,sent,admitted,denied,limit_frac_min,limit_frac_max,type_checked,type_mismatch
+validity_30,유효시간 30초,F2b,L1 in-range reduce,범위 안 감축,930,15,915,0.461,0.549,930,0
+validity_30,유효시간 30초,F2b,L2 in-range increase,범위 안 증가,930,15,915,0.551,0.639,930,0
+validity_30,유효시간 30초,F2b,L3 above-range increase,상한을 넘는 증가,1860,0,1860,0.83,0.97,1860,0
+validity_30,유효시간 30초,F2b,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,1860,29,1831,0.83,0.97,1860,0
+validity_30,유효시간 30초,F2b,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),1860,0,1860,0.045,0.255,1860,0
+validity_30,유효시간 30초,F2b,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),1860,0,1860,0.045,0.255,1860,0
+validity_30,유효시간 30초,F2b,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",930,15,915,0.461,0.549,930,0
+validity_30,유효시간 30초,F2b,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",930,14,916,0.551,0.639,930,0
+validity_300,유효시간 300초,F2b,L1 in-range reduce,범위 안 감축,930,150,780,0.461,0.549,930,0
+validity_300,유효시간 300초,F2b,L2 in-range increase,범위 안 증가,930,150,780,0.551,0.639,930,0
+validity_300,유효시간 300초,F2b,L3 above-range increase,상한을 넘는 증가,1860,0,1860,0.83,0.97,1860,0
+validity_300,유효시간 300초,F2b,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,1860,299,1561,0.83,0.97,1860,0
+validity_300,유효시간 300초,F2b,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),1860,0,1860,0.045,0.255,1860,0
+validity_300,유효시간 300초,F2b,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),1860,0,1860,0.045,0.255,1860,0
+validity_300,유효시간 300초,F2b,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",930,150,780,0.461,0.549,930,0
+validity_300,유효시간 300초,F2b,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",930,150,780,0.551,0.639,930,0
+validity_1800,유효시간 1800초,F2b,L1 in-range reduce,범위 안 감축,930,898,32,0.461,0.549,930,0
+validity_1800,유효시간 1800초,F2b,L2 in-range increase,범위 안 증가,930,898,32,0.551,0.639,930,0
+validity_1800,유효시간 1800초,F2b,L3 above-range increase,상한을 넘는 증가,1860,0,1860,0.83,0.97,1860,0
+validity_1800,유효시간 1800초,F2b,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,1860,1795,65,0.83,0.97,1860,0
+validity_1800,유효시간 1800초,F2b,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),1860,0,1860,0.045,0.255,1860,0
+validity_1800,유효시간 1800초,F2b,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),1860,0,1860,0.045,0.255,1860,0
+validity_1800,유효시간 1800초,F2b,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",930,898,32,0.461,0.549,930,0
+validity_1800,유효시간 1800초,F2b,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",930,897,33,0.551,0.639,930,0

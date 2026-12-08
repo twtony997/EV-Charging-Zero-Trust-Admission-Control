@@ -1,0 +1,4 @@
+﻿fault,op,bundle_state,setup_outcome,request_during_fault,reasons,limit_before_kw,limit_during_fault_kw,state_version_unchanged,request_after_restore,limit_after_restore_kw
+정책 번들 없음,remove,no bundle provisioned,admitted,denied,"[""BOUND:policy_bundle_missing""]",60.0,60.0,True,admitted,80.0
+서명 뒤 본문이 바뀐 번들,corrupt,operator signature does not verify,admitted,denied,"[""BOUND:policy_bundle_unverifiable""]",60.0,60.0,True,admitted,80.0
+유효기간이 지난 번들,expire,,admitted,denied,"[""BOUND:policy_bundle_stale""]",60.0,60.0,True,admitted,80.0

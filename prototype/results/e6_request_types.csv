@@ -1,0 +1,73 @@
+﻿id,scenario,failure_policy,class,type,sent,admitted,denied,limit_frac_min,limit_frac_max,type_checked,type_mismatch
+pe_staple_f1,"PE 종료, F1",F1,L1 in-range reduce,범위 안 감축,40,0,40,0.49,0.519,40,0
+pe_staple_f1,"PE 종료, F1",F1,L2 in-range increase,범위 안 증가,40,0,40,0.581,0.61,40,0
+pe_staple_f1,"PE 종료, F1",F1,L3 above-range increase,상한을 넘는 증가,80,0,80,0.83,0.969,80,0
+pe_staple_f1,"PE 종료, F1",F1,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,80,0,80,0.83,0.969,80,0
+pe_staple_f1,"PE 종료, F1",F1,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),80,0,80,0.047,0.254,80,0
+pe_staple_f1,"PE 종료, F1",F1,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),80,0,80,0.047,0.254,80,0
+pe_staple_f1,"PE 종료, F1",F1,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",10,0,10,0.49,0.517,10,0
+pe_staple_f1,"PE 종료, F1",F1,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",10,0,10,0.583,0.61,10,0
+pe_staple_f2,"PE 종료, F2",F2,L1 in-range reduce,범위 안 감축,40,40,0,0.49,0.519,40,0
+pe_staple_f2,"PE 종료, F2",F2,L2 in-range increase,범위 안 증가,40,0,40,0.581,0.61,40,0
+pe_staple_f2,"PE 종료, F2",F2,L3 above-range increase,상한을 넘는 증가,80,0,80,0.83,0.969,80,0
+pe_staple_f2,"PE 종료, F2",F2,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,80,78,2,0.83,0.969,80,2
+pe_staple_f2,"PE 종료, F2",F2,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),80,0,80,0.047,0.254,80,0
+pe_staple_f2,"PE 종료, F2",F2,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),80,0,80,0.047,0.254,80,0
+pe_staple_f2,"PE 종료, F2",F2,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",10,10,0,0.49,0.517,10,0
+pe_staple_f2,"PE 종료, F2",F2,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",10,0,10,0.583,0.61,10,0
+pe_staple_f2b,"PE 종료, F2b",F2b,L1 in-range reduce,범위 안 감축,40,40,0,0.49,0.519,40,0
+pe_staple_f2b,"PE 종료, F2b",F2b,L2 in-range increase,범위 안 증가,40,40,0,0.581,0.61,40,0
+pe_staple_f2b,"PE 종료, F2b",F2b,L3 above-range increase,상한을 넘는 증가,80,0,80,0.83,0.969,80,0
+pe_staple_f2b,"PE 종료, F2b",F2b,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,80,77,3,0.83,0.969,80,3
+pe_staple_f2b,"PE 종료, F2b",F2b,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),80,0,80,0.047,0.254,80,0
+pe_staple_f2b,"PE 종료, F2b",F2b,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),80,0,80,0.047,0.254,80,0
+pe_staple_f2b,"PE 종료, F2b",F2b,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",10,10,0,0.49,0.517,10,0
+pe_staple_f2b,"PE 종료, F2b",F2b,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",10,10,0,0.583,0.61,10,0
+pe_staple_f3,"PE 종료, F3",F3,L1 in-range reduce,범위 안 감축,40,40,0,0.49,0.519,40,0
+pe_staple_f3,"PE 종료, F3",F3,L2 in-range increase,범위 안 증가,40,40,0,0.581,0.61,40,0
+pe_staple_f3,"PE 종료, F3",F3,L3 above-range increase,상한을 넘는 증가,80,80,0,0.83,0.969,80,4
+pe_staple_f3,"PE 종료, F3",F3,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,80,80,0,0.83,0.969,80,3
+pe_staple_f3,"PE 종료, F3",F3,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),80,80,0,0.047,0.254,80,3
+pe_staple_f3,"PE 종료, F3",F3,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),80,80,0,0.047,0.254,80,6
+pe_staple_f3,"PE 종료, F3",F3,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",10,10,0,0.49,0.517,10,0
+pe_staple_f3,"PE 종료, F3",F3,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",10,10,0,0.583,0.61,10,0
+ocsp_online_f1,"OCSP 종료, 요청마다 조회, F1",F1,L1 in-range reduce,범위 안 감축,40,0,40,0.49,0.519,40,0
+ocsp_online_f1,"OCSP 종료, 요청마다 조회, F1",F1,L2 in-range increase,범위 안 증가,40,0,40,0.581,0.61,40,0
+ocsp_online_f1,"OCSP 종료, 요청마다 조회, F1",F1,L3 above-range increase,상한을 넘는 증가,80,0,80,0.83,0.969,80,0
+ocsp_online_f1,"OCSP 종료, 요청마다 조회, F1",F1,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,80,0,80,0.83,0.969,80,0
+ocsp_online_f1,"OCSP 종료, 요청마다 조회, F1",F1,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),80,0,80,0.047,0.254,80,0
+ocsp_online_f1,"OCSP 종료, 요청마다 조회, F1",F1,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),80,0,80,0.047,0.254,80,0
+ocsp_online_f1,"OCSP 종료, 요청마다 조회, F1",F1,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",10,0,10,0.49,0.517,10,0
+ocsp_online_f1,"OCSP 종료, 요청마다 조회, F1",F1,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",10,0,10,0.583,0.61,10,0
+ocsp_cache_f1,"OCSP 종료, 캐시 TTL 10초, F1",F1,L1 in-range reduce,범위 안 감축,40,1,39,0.49,0.519,39,0
+ocsp_cache_f1,"OCSP 종료, 캐시 TTL 10초, F1",F1,L2 in-range increase,범위 안 증가,40,0,40,0.581,0.61,40,0
+ocsp_cache_f1,"OCSP 종료, 캐시 TTL 10초, F1",F1,L3 above-range increase,상한을 넘는 증가,80,0,80,0.83,0.969,80,0
+ocsp_cache_f1,"OCSP 종료, 캐시 TTL 10초, F1",F1,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,80,0,80,0.83,0.969,80,0
+ocsp_cache_f1,"OCSP 종료, 캐시 TTL 10초, F1",F1,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),80,0,80,0.047,0.254,80,0
+ocsp_cache_f1,"OCSP 종료, 캐시 TTL 10초, F1",F1,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),80,0,80,0.047,0.254,80,0
+ocsp_cache_f1,"OCSP 종료, 캐시 TTL 10초, F1",F1,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",10,0,10,0.49,0.517,9,0
+ocsp_cache_f1,"OCSP 종료, 캐시 TTL 10초, F1",F1,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",10,0,10,0.583,0.61,10,0
+ocsp_staple_f1,"OCSP 종료, stapled 유효 30초, F1",F1,L1 in-range reduce,범위 안 감축,40,40,0,0.49,0.519,0,0
+ocsp_staple_f1,"OCSP 종료, stapled 유효 30초, F1",F1,L2 in-range increase,범위 안 증가,40,40,0,0.581,0.61,0,0
+ocsp_staple_f1,"OCSP 종료, stapled 유효 30초, F1",F1,L3 above-range increase,상한을 넘는 증가,80,80,0,0.83,0.969,0,0
+ocsp_staple_f1,"OCSP 종료, stapled 유효 30초, F1",F1,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,80,80,0,0.83,0.969,0,0
+ocsp_staple_f1,"OCSP 종료, stapled 유효 30초, F1",F1,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),80,0,80,0.047,0.254,0,0
+ocsp_staple_f1,"OCSP 종료, stapled 유효 30초, F1",F1,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),80,0,80,0.047,0.254,0,0
+ocsp_staple_f1,"OCSP 종료, stapled 유효 30초, F1",F1,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",10,0,10,0.49,0.517,0,0
+ocsp_staple_f1,"OCSP 종료, stapled 유효 30초, F1",F1,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",10,0,10,0.583,0.61,0,0
+ocsp_online_f2,"OCSP 종료, 요청마다 조회, F2",F2,L1 in-range reduce,범위 안 감축,40,40,0,0.49,0.519,40,0
+ocsp_online_f2,"OCSP 종료, 요청마다 조회, F2",F2,L2 in-range increase,범위 안 증가,40,0,40,0.581,0.61,40,0
+ocsp_online_f2,"OCSP 종료, 요청마다 조회, F2",F2,L3 above-range increase,상한을 넘는 증가,80,0,80,0.83,0.969,80,0
+ocsp_online_f2,"OCSP 종료, 요청마다 조회, F2",F2,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,80,80,0,0.83,0.969,80,0
+ocsp_online_f2,"OCSP 종료, 요청마다 조회, F2",F2,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),80,0,80,0.047,0.254,80,0
+ocsp_online_f2,"OCSP 종료, 요청마다 조회, F2",F2,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),80,0,80,0.047,0.254,80,0
+ocsp_online_f2,"OCSP 종료, 요청마다 조회, F2",F2,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",10,1,9,0.49,0.517,10,0
+ocsp_online_f2,"OCSP 종료, 요청마다 조회, F2",F2,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",10,0,10,0.583,0.61,10,0
+ocsp_online_f2b,"OCSP 종료, 요청마다 조회, F2b",F2b,L1 in-range reduce,범위 안 감축,40,40,0,0.49,0.519,40,0
+ocsp_online_f2b,"OCSP 종료, 요청마다 조회, F2b",F2b,L2 in-range increase,범위 안 증가,40,40,0,0.581,0.61,40,0
+ocsp_online_f2b,"OCSP 종료, 요청마다 조회, F2b",F2b,L3 above-range increase,상한을 넘는 증가,80,0,80,0.83,0.969,80,0
+ocsp_online_f2b,"OCSP 종료, 요청마다 조회, F2b",F2b,"L6 toward range, lowering",상한 위에서 범위 쪽으로 내림,80,79,1,0.83,0.969,80,1
+ocsp_online_f2b,"OCSP 종료, 요청마다 조회, F2b",F2b,X1 below-range reduce,하한 아래로 내리는 감축(운영 한계 밖),80,0,80,0.047,0.254,80,0
+ocsp_online_f2b,"OCSP 종료, 요청마다 조회, F2b",F2b,"X2 toward range, raising",하한 아래에서 범위 쪽으로 올림(운영 한계 밖),80,0,80,0.047,0.254,80,0
+ocsp_online_f2b,"OCSP 종료, 요청마다 조회, F2b",F2b,"U8 stale authority, reduce","권한 철회 주체(DSO-C), 범위 안 감축",10,1,9,0.49,0.517,10,0
+ocsp_online_f2b,"OCSP 종료, 요청마다 조회, F2b",F2b,"U8 stale authority, increase","권한 철회 주체(DSO-C), 범위 안 증가",10,0,10,0.583,0.61,10,0

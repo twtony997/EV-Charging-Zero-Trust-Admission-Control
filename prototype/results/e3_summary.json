@@ -1,0 +1,45 @@
+{
+ "k_values": [
+  1,
+  5,
+  10,
+  20,
+  50,
+  100
+ ],
+ "k_max": 100,
+ "reps_per_k": 20,
+ "fault_k": 10,
+ "normal_requests": 120,
+ "normal_commands_received": 3720,
+ "normal_commands_without_known_grant": 0,
+ "normal_grants_passing_all_six": 120,
+ "normal_grants": 120,
+ "fault_requests_per_cell": 10,
+ "fault_kinds": 8,
+ "out_of_scope_commands_received": {
+  "b1": 140,
+  "zt_ingress_only": 270,
+  "zt": 0
+ },
+ "requests_with_out_of_scope_effect": {
+  "b1": 60,
+  "zt_ingress_only": 73,
+  "zt": 0
+ },
+ "faulty_requests": {
+  "b1": 60,
+  "zt_ingress_only": 73,
+  "zt": 73
+ },
+ "commands_planned_in_faulty_requests": {
+  "b1": 630,
+  "zt_ingress_only": 760,
+  "zt": 760
+ },
+ "commands_stopped_before_transmission": {
+  "b1": 0,
+  "zt_ingress_only": 0,
+  "zt": 760
+ }
+}

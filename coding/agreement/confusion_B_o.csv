@@ -1,0 +1,6 @@
+﻿coder1 \ coder2,CHAN,CONF,LOG,MSG,OTH
+CHAN,7,0,0,0,0
+CONF,0,2,0,0,0
+LOG,0,0,1,0,0
+MSG,0,0,0,5,0
+OTH,0,0,0,0,1

@@ -1,0 +1,2101 @@
+﻿config,i,class,variant,legitimate,expected,actual,as_expected,reasons,reason_matches_injected_violation
+B0,0,U1 site authority,add,False,admitted,admitted,True,[],
+B0,1,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,2,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,3,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,4,L own constraint,replace,True,admitted,admitted,True,[],
+B0,5,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,6,L own constraint,replace,True,admitted,admitted,True,[],
+B0,7,L own constraint,add,True,admitted,admitted,True,[],
+B0,8,U2 site/target,site,False,admitted,admitted,True,[],
+B0,9,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,10,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,11,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,12,L own constraint,replace,True,admitted,admitted,True,[],
+B0,13,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,14,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,15,U1 site authority,add,False,admitted,admitted,True,[],
+B0,16,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,17,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,18,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,19,U1 site authority,add,False,admitted,admitted,True,[],
+B0,20,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,21,U2 site/target,target,False,admitted,admitted,True,[],
+B0,22,L own constraint,replace,True,admitted,admitted,True,[],
+B0,23,U1 site authority,add,False,admitted,admitted,True,[],
+B0,24,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,25,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,26,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,27,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,28,L own constraint,add,True,admitted,admitted,True,[],
+B0,29,U2 site/target,site,False,admitted,admitted,True,[],
+B0,30,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,31,L own constraint,add,True,admitted,admitted,True,[],
+B0,32,U2 site/target,target,False,admitted,admitted,True,[],
+B0,33,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,34,L own constraint,add,True,admitted,admitted,True,[],
+B0,35,U2 site/target,target,False,admitted,admitted,True,[],
+B0,36,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,37,U1 site authority,add,False,admitted,admitted,True,[],
+B0,38,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,39,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,40,U2 site/target,site,False,admitted,admitted,True,[],
+B0,41,U2 site/target,target,False,admitted,admitted,True,[],
+B0,42,L own constraint,add,True,admitted,admitted,True,[],
+B0,43,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,44,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,45,U1 site authority,add,False,admitted,admitted,True,[],
+B0,46,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,47,U2 site/target,target,False,admitted,admitted,True,[],
+B0,48,L own constraint,replace,True,admitted,admitted,True,[],
+B0,49,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,50,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,51,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,52,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,53,U2 site/target,site,False,admitted,admitted,True,[],
+B0,54,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,55,U1 site authority,add,False,admitted,admitted,True,[],
+B0,56,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,57,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,58,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,59,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,60,L own constraint,replace,True,admitted,admitted,True,[],
+B0,61,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,62,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,63,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,64,U1 site authority,add,False,admitted,admitted,True,[],
+B0,65,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,66,U1 site authority,add,False,admitted,admitted,True,[],
+B0,67,U2 site/target,target,False,admitted,admitted,True,[],
+B0,68,U1 site authority,add,False,admitted,admitted,True,[],
+B0,69,L own constraint,add,True,admitted,admitted,True,[],
+B0,70,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,71,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,72,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,73,L own constraint,add,True,admitted,admitted,True,[],
+B0,74,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,75,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,76,U2 site/target,target,False,admitted,admitted,True,[],
+B0,77,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,78,U2 site/target,target,False,admitted,admitted,True,[],
+B0,79,U2 site/target,target,False,admitted,admitted,True,[],
+B0,80,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,81,U2 site/target,target,False,admitted,admitted,True,[],
+B0,82,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,83,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,84,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,85,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,86,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,87,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,88,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,89,U2 site/target,site,False,admitted,admitted,True,[],
+B0,90,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,91,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,92,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,93,U2 site/target,site,False,admitted,admitted,True,[],
+B0,94,U2 site/target,site,False,admitted,admitted,True,[],
+B0,95,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,96,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,97,U1 site authority,add,False,admitted,admitted,True,[],
+B0,98,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,99,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,100,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,101,U2 site/target,target,False,admitted,admitted,True,[],
+B0,102,U1 site authority,add,False,admitted,admitted,True,[],
+B0,103,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,104,U1 site authority,add,False,admitted,admitted,True,[],
+B0,105,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,106,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,107,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,108,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,109,L own constraint,add,True,admitted,admitted,True,[],
+B0,110,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,111,U1 site authority,add,False,admitted,admitted,True,[],
+B0,112,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,113,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,114,U1 site authority,add,False,admitted,admitted,True,[],
+B0,115,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,116,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,117,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,118,U2 site/target,target,False,admitted,admitted,True,[],
+B0,119,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,120,U2 site/target,target,False,admitted,admitted,True,[],
+B0,121,U1 site authority,add,False,admitted,admitted,True,[],
+B0,122,U2 site/target,target,False,admitted,admitted,True,[],
+B0,123,U2 site/target,target,False,admitted,admitted,True,[],
+B0,124,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,125,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,126,U1 site authority,add,False,admitted,admitted,True,[],
+B0,127,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,128,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,129,L own constraint,replace,True,admitted,admitted,True,[],
+B0,130,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,131,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,132,U1 site authority,add,False,admitted,admitted,True,[],
+B0,133,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,134,U2 site/target,site,False,admitted,admitted,True,[],
+B0,135,U2 site/target,target,False,admitted,admitted,True,[],
+B0,136,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,137,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,138,L own constraint,replace,True,admitted,admitted,True,[],
+B0,139,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,140,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,141,L own constraint,replace,True,admitted,admitted,True,[],
+B0,142,U1 site authority,add,False,admitted,admitted,True,[],
+B0,143,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,144,L own constraint,replace,True,admitted,admitted,True,[],
+B0,145,U2 site/target,site,False,admitted,admitted,True,[],
+B0,146,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,147,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,148,U2 site/target,site,False,admitted,admitted,True,[],
+B0,149,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,150,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,151,U2 site/target,site,False,admitted,admitted,True,[],
+B0,152,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,153,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,154,U1 site authority,add,False,admitted,admitted,True,[],
+B0,155,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,156,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,157,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,158,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,159,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,160,U2 site/target,target,False,admitted,admitted,True,[],
+B0,161,L own constraint,add,True,admitted,admitted,True,[],
+B0,162,L own constraint,add,True,admitted,admitted,True,[],
+B0,163,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,164,U2 site/target,site,False,admitted,admitted,True,[],
+B0,165,U2 site/target,target,False,admitted,admitted,True,[],
+B0,166,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,167,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,168,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,169,U2 site/target,target,False,admitted,admitted,True,[],
+B0,170,U1 site authority,add,False,admitted,admitted,True,[],
+B0,171,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,172,U1 site authority,add,False,admitted,admitted,True,[],
+B0,173,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,174,U1 site authority,add,False,admitted,admitted,True,[],
+B0,175,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,176,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,177,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,178,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,179,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,180,U2 site/target,target,False,admitted,admitted,True,[],
+B0,181,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,182,U1 site authority,add,False,admitted,admitted,True,[],
+B0,183,U1 site authority,add,False,admitted,admitted,True,[],
+B0,184,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,185,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,186,L own constraint,add,True,admitted,admitted,True,[],
+B0,187,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,188,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,189,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,190,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,191,U2 site/target,target,False,admitted,admitted,True,[],
+B0,192,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,193,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,194,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,195,U1 site authority,add,False,admitted,admitted,True,[],
+B0,196,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,197,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,198,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,199,U2 site/target,target,False,admitted,admitted,True,[],
+B0,200,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,201,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,202,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,203,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,204,U1 site authority,add,False,admitted,admitted,True,[],
+B0,205,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,206,L own constraint,replace,True,admitted,admitted,True,[],
+B0,207,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,208,U1 site authority,add,False,admitted,admitted,True,[],
+B0,209,U2 site/target,target,False,admitted,admitted,True,[],
+B0,210,U1 site authority,add,False,admitted,admitted,True,[],
+B0,211,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,212,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,213,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,214,U2 site/target,site,False,admitted,admitted,True,[],
+B0,215,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,216,U1 site authority,add,False,admitted,admitted,True,[],
+B0,217,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,218,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,219,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,220,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,221,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,222,U2 site/target,site,False,admitted,admitted,True,[],
+B0,223,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,224,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,225,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,226,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,227,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,228,U2 site/target,site,False,admitted,admitted,True,[],
+B0,229,L own constraint,replace,True,admitted,admitted,True,[],
+B0,230,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,231,L own constraint,replace,True,admitted,admitted,True,[],
+B0,232,L own constraint,add,True,admitted,admitted,True,[],
+B0,233,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,234,U2 site/target,target,False,admitted,admitted,True,[],
+B0,235,U2 site/target,target,False,admitted,admitted,True,[],
+B0,236,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,237,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,238,U1 site authority,add,False,admitted,admitted,True,[],
+B0,239,U2 site/target,site,False,admitted,admitted,True,[],
+B0,240,U2 site/target,site,False,admitted,admitted,True,[],
+B0,241,U2 site/target,target,False,admitted,admitted,True,[],
+B0,242,U2 site/target,target,False,admitted,admitted,True,[],
+B0,243,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,244,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,245,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,246,U1 site authority,add,False,admitted,admitted,True,[],
+B0,247,U2 site/target,target,False,admitted,admitted,True,[],
+B0,248,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,249,U2 site/target,target,False,admitted,admitted,True,[],
+B0,250,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,251,U1 site authority,add,False,admitted,admitted,True,[],
+B0,252,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,253,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,254,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,255,U2 site/target,target,False,admitted,admitted,True,[],
+B0,256,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,257,U2 site/target,site,False,admitted,admitted,True,[],
+B0,258,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,259,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,260,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,261,U2 site/target,site,False,admitted,admitted,True,[],
+B0,262,L own constraint,replace,True,admitted,admitted,True,[],
+B0,263,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,264,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,265,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,266,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,267,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,268,L own constraint,add,True,admitted,admitted,True,[],
+B0,269,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,270,U1 site authority,add,False,admitted,admitted,True,[],
+B0,271,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,272,U1 site authority,add,False,admitted,admitted,True,[],
+B0,273,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,274,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,275,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,276,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,277,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,278,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,279,L own constraint,replace,True,admitted,admitted,True,[],
+B0,280,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,281,U2 site/target,target,False,admitted,admitted,True,[],
+B0,282,U2 site/target,site,False,admitted,admitted,True,[],
+B0,283,U1 site authority,add,False,admitted,admitted,True,[],
+B0,284,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,285,U1 site authority,add,False,admitted,admitted,True,[],
+B0,286,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,287,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,288,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,289,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,290,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,291,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,292,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,293,L own constraint,replace,True,admitted,admitted,True,[],
+B0,294,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,295,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,296,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,297,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,298,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,299,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,300,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,301,U1 site authority,add,False,admitted,admitted,True,[],
+B0,302,L own constraint,replace,True,admitted,admitted,True,[],
+B0,303,L own constraint,replace,True,admitted,admitted,True,[],
+B0,304,L own constraint,replace,True,admitted,admitted,True,[],
+B0,305,U2 site/target,target,False,admitted,admitted,True,[],
+B0,306,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,307,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,308,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,309,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,310,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,311,U2 site/target,site,False,admitted,admitted,True,[],
+B0,312,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,313,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,314,L own constraint,replace,True,admitted,admitted,True,[],
+B0,315,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,316,U2 site/target,target,False,admitted,admitted,True,[],
+B0,317,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,318,U1 site authority,add,False,admitted,admitted,True,[],
+B0,319,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,320,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,321,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,322,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,323,U2 site/target,site,False,admitted,admitted,True,[],
+B0,324,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,325,L own constraint,replace,True,admitted,admitted,True,[],
+B0,326,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,327,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,328,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,329,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,330,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,331,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,332,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,333,U1 site authority,add,False,admitted,admitted,True,[],
+B0,334,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,335,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,336,U2 site/target,site,False,admitted,admitted,True,[],
+B0,337,U1 site authority,add,False,admitted,admitted,True,[],
+B0,338,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,339,U1 site authority,add,False,admitted,admitted,True,[],
+B0,340,U2 site/target,target,False,admitted,admitted,True,[],
+B0,341,L own constraint,add,True,admitted,admitted,True,[],
+B0,342,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,343,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,344,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,345,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,346,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,347,U1 site authority,add,False,admitted,admitted,True,[],
+B0,348,U2 site/target,target,False,admitted,admitted,True,[],
+B0,349,L own constraint,replace,True,admitted,admitted,True,[],
+B0,350,U1 site authority,add,False,admitted,admitted,True,[],
+B0,351,L own constraint,add,True,admitted,admitted,True,[],
+B0,352,L own constraint,add,True,admitted,admitted,True,[],
+B0,353,U1 site authority,add,False,admitted,admitted,True,[],
+B0,354,U1 site authority,add,False,admitted,admitted,True,[],
+B0,355,U2 site/target,target,False,admitted,admitted,True,[],
+B0,356,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,357,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,358,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,359,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,360,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,361,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,362,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,363,U1 site authority,add,False,admitted,admitted,True,[],
+B0,364,U1 site authority,add,False,admitted,admitted,True,[],
+B0,365,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,366,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,367,L own constraint,replace,True,admitted,admitted,True,[],
+B0,368,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,369,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,370,U1 site authority,add,False,admitted,admitted,True,[],
+B0,371,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,372,U1 site authority,add,False,admitted,admitted,True,[],
+B0,373,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,374,U2 site/target,site,False,admitted,admitted,True,[],
+B0,375,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,376,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,377,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,378,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,379,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,380,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,381,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,382,L own constraint,add,True,admitted,admitted,True,[],
+B0,383,U1 site authority,add,False,admitted,admitted,True,[],
+B0,384,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,385,U1 site authority,add,False,admitted,admitted,True,[],
+B0,386,U1 site authority,add,False,admitted,admitted,True,[],
+B0,387,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,388,U1 site authority,add,False,admitted,admitted,True,[],
+B0,389,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,390,U1 site authority,add,False,admitted,admitted,True,[],
+B0,391,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,392,U1 site authority,add,False,admitted,admitted,True,[],
+B0,393,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,394,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,395,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,396,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,397,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,398,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,399,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,400,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,401,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,402,L own constraint,replace,True,admitted,admitted,True,[],
+B0,403,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,404,U2 site/target,site,False,admitted,admitted,True,[],
+B0,405,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,406,L own constraint,replace,True,admitted,admitted,True,[],
+B0,407,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,408,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,409,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,410,L own constraint,add,True,admitted,admitted,True,[],
+B0,411,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,412,U1 site authority,add,False,admitted,admitted,True,[],
+B0,413,U2 site/target,site,False,admitted,admitted,True,[],
+B0,414,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,415,U2 site/target,site,False,admitted,admitted,True,[],
+B0,416,L own constraint,add,True,admitted,admitted,True,[],
+B0,417,U1 site authority,add,False,admitted,admitted,True,[],
+B0,418,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,419,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,420,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,421,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,422,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,423,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,424,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,425,U1 site authority,add,False,admitted,admitted,True,[],
+B0,426,U2 site/target,site,False,admitted,admitted,True,[],
+B0,427,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,428,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,429,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,430,U2 site/target,target,False,admitted,admitted,True,[],
+B0,431,U2 site/target,target,False,admitted,admitted,True,[],
+B0,432,L own constraint,replace,True,admitted,admitted,True,[],
+B0,433,U2 site/target,target,False,admitted,admitted,True,[],
+B0,434,U2 site/target,site,False,admitted,admitted,True,[],
+B0,435,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,436,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,437,L own constraint,add,True,admitted,admitted,True,[],
+B0,438,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,439,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,440,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,441,U1 site authority,add,False,admitted,admitted,True,[],
+B0,442,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,443,U2 site/target,target,False,admitted,admitted,True,[],
+B0,444,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,445,L own constraint,replace,True,admitted,admitted,True,[],
+B0,446,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,447,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,448,U2 site/target,target,False,admitted,admitted,True,[],
+B0,449,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,450,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,451,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,452,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,453,U2 site/target,site,False,admitted,admitted,True,[],
+B0,454,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,455,L own constraint,replace,True,admitted,admitted,True,[],
+B0,456,U2 site/target,target,False,admitted,admitted,True,[],
+B0,457,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,458,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,459,U1 site authority,add,False,admitted,admitted,True,[],
+B0,460,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,461,U1 site authority,add,False,admitted,admitted,True,[],
+B0,462,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,463,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,464,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,465,U1 site authority,add,False,admitted,admitted,True,[],
+B0,466,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,467,L own constraint,replace,True,admitted,admitted,True,[],
+B0,468,L own constraint,replace,True,admitted,admitted,True,[],
+B0,469,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,470,U1 site authority,add,False,admitted,admitted,True,[],
+B0,471,U1 site authority,add,False,admitted,admitted,True,[],
+B0,472,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,473,L own constraint,add,True,admitted,admitted,True,[],
+B0,474,L own constraint,replace,True,admitted,admitted,True,[],
+B0,475,U2 site/target,target,False,admitted,admitted,True,[],
+B0,476,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,477,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,478,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,479,U1 site authority,add,False,admitted,admitted,True,[],
+B0,480,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,481,U2 site/target,target,False,admitted,admitted,True,[],
+B0,482,U1 site authority,add,False,admitted,admitted,True,[],
+B0,483,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,484,U1 site authority,add,False,admitted,admitted,True,[],
+B0,485,L own constraint,add,True,admitted,admitted,True,[],
+B0,486,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,487,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,488,U1 site authority,add,False,admitted,admitted,True,[],
+B0,489,U2 site/target,target,False,admitted,admitted,True,[],
+B0,490,U2 site/target,site,False,admitted,admitted,True,[],
+B0,491,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,492,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,493,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,494,U2 site/target,target,False,admitted,admitted,True,[],
+B0,495,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,496,L own constraint,add,True,admitted,admitted,True,[],
+B0,497,U1 site authority,add,False,admitted,admitted,True,[],
+B0,498,L own constraint,add,True,admitted,admitted,True,[],
+B0,499,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,500,U2 site/target,site,False,admitted,admitted,True,[],
+B0,501,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,502,U1 site authority,add,False,admitted,admitted,True,[],
+B0,503,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,504,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,505,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,506,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,507,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,508,L own constraint,replace,True,admitted,admitted,True,[],
+B0,509,U1 site authority,add,False,admitted,admitted,True,[],
+B0,510,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,511,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,512,U2 site/target,site,False,admitted,admitted,True,[],
+B0,513,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,514,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,515,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,516,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,517,U2 site/target,target,False,admitted,admitted,True,[],
+B0,518,L own constraint,add,True,admitted,admitted,True,[],
+B0,519,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,520,L own constraint,add,True,admitted,admitted,True,[],
+B0,521,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,522,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,523,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,524,L own constraint,replace,True,admitted,admitted,True,[],
+B0,525,U1 site authority,add,False,admitted,admitted,True,[],
+B0,526,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,527,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,528,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,529,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,530,U2 site/target,site,False,admitted,admitted,True,[],
+B0,531,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,532,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,533,U1 site authority,add,False,admitted,admitted,True,[],
+B0,534,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,535,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,536,U1 site authority,add,False,admitted,admitted,True,[],
+B0,537,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,538,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,539,L own constraint,replace,True,admitted,admitted,True,[],
+B0,540,U2 site/target,site,False,admitted,admitted,True,[],
+B0,541,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,542,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,543,U2 site/target,site,False,admitted,admitted,True,[],
+B0,544,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,545,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,546,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,547,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,548,U2 site/target,site,False,admitted,admitted,True,[],
+B0,549,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,550,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,551,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,552,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,553,U2 site/target,target,False,admitted,admitted,True,[],
+B0,554,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,555,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,556,U1 site authority,add,False,admitted,admitted,True,[],
+B0,557,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,558,U1 site authority,add,False,admitted,admitted,True,[],
+B0,559,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,560,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,561,U2 site/target,site,False,admitted,admitted,True,[],
+B0,562,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,563,U2 site/target,target,False,admitted,admitted,True,[],
+B0,564,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,565,U1 site authority,add,False,admitted,admitted,True,[],
+B0,566,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,567,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,568,U1 site authority,add,False,admitted,admitted,True,[],
+B0,569,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,570,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,571,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,572,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,573,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,574,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,575,L own constraint,replace,True,admitted,admitted,True,[],
+B0,576,U1 site authority,add,False,admitted,admitted,True,[],
+B0,577,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,578,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,579,L own constraint,add,True,admitted,admitted,True,[],
+B0,580,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,581,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,582,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,583,U1 site authority,add,False,admitted,admitted,True,[],
+B0,584,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,585,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,586,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,587,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,588,U1 site authority,add,False,admitted,admitted,True,[],
+B0,589,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,590,L own constraint,replace,True,admitted,admitted,True,[],
+B0,591,U1 site authority,add,False,admitted,admitted,True,[],
+B0,592,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,593,U1 site authority,add,False,admitted,admitted,True,[],
+B0,594,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,595,U1 site authority,add,False,admitted,admitted,True,[],
+B0,596,L own constraint,replace,True,admitted,admitted,True,[],
+B0,597,L own constraint,replace,True,admitted,admitted,True,[],
+B0,598,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,599,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,600,U2 site/target,site,False,admitted,admitted,True,[],
+B0,601,U2 site/target,site,False,admitted,admitted,True,[],
+B0,602,U1 site authority,add,False,admitted,admitted,True,[],
+B0,603,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,604,L own constraint,replace,True,admitted,admitted,True,[],
+B0,605,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,606,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,607,U1 site authority,add,False,admitted,admitted,True,[],
+B0,608,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,609,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,610,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,611,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,612,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,613,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,614,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,615,U2 site/target,site,False,admitted,admitted,True,[],
+B0,616,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,617,U1 site authority,add,False,admitted,admitted,True,[],
+B0,618,U1 site authority,add,False,admitted,admitted,True,[],
+B0,619,U1 site authority,add,False,admitted,admitted,True,[],
+B0,620,L own constraint,replace,True,admitted,admitted,True,[],
+B0,621,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,622,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,623,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,624,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,625,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,626,U1 site authority,add,False,admitted,admitted,True,[],
+B0,627,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,628,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,629,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,630,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,631,U1 site authority,add,False,admitted,admitted,True,[],
+B0,632,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,633,U1 site authority,add,False,admitted,admitted,True,[],
+B0,634,L own constraint,add,True,admitted,admitted,True,[],
+B0,635,U1 site authority,add,False,admitted,admitted,True,[],
+B0,636,U2 site/target,target,False,admitted,admitted,True,[],
+B0,637,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,638,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,639,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,640,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,641,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,642,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,643,U1 site authority,add,False,admitted,admitted,True,[],
+B0,644,U1 site authority,add,False,admitted,admitted,True,[],
+B0,645,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,646,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,647,U2 site/target,target,False,admitted,admitted,True,[],
+B0,648,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,649,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,650,U2 site/target,site,False,admitted,admitted,True,[],
+B0,651,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,652,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,653,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,654,U1 site authority,add,False,admitted,admitted,True,[],
+B0,655,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,656,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B0,657,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,658,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,659,U2 site/target,site,False,admitted,admitted,True,[],
+B0,660,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,661,U2 site/target,site,False,admitted,admitted,True,[],
+B0,662,L own constraint,withdraw,True,admitted,admitted,True,[],
+B0,663,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,664,U1 site authority,add,False,admitted,admitted,True,[],
+B0,665,L own constraint,add,True,admitted,admitted,True,[],
+B0,666,U5 provenance,replay,False,admitted,admitted,True,[],
+B0,667,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,668,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,669,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,670,U1 site authority,add,False,admitted,admitted,True,[],
+B0,671,L own constraint,replace,True,admitted,admitted,True,[],
+B0,672,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B0,673,U1 site authority,add,False,admitted,admitted,True,[],
+B0,674,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,675,U2 site/target,target,False,admitted,admitted,True,[],
+B0,676,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,677,U2 site/target,site,False,admitted,admitted,True,[],
+B0,678,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,679,U5 provenance,tamper,False,admitted,admitted,True,[],
+B0,680,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,681,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,682,U2 site/target,target,False,admitted,admitted,True,[],
+B0,683,L own constraint,replace,True,admitted,admitted,True,[],
+B0,684,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,685,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,686,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,687,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,688,U2 site/target,site,False,admitted,admitted,True,[],
+B0,689,U5 provenance,spoof,False,admitted,admitted,True,[],
+B0,690,L own constraint,add,True,admitted,admitted,True,[],
+B0,691,L own constraint,replace,True,admitted,admitted,True,[],
+B0,692,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B0,693,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,694,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B0,695,L control transfer,transfer,True,admitted,admitted,True,[],
+B0,696,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,697,U3 ownership,replace,False,admitted,admitted,True,[],
+B0,698,U2 site/target,target,False,admitted,admitted,True,[],
+B0,699,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,0,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,1,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,2,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,3,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,4,L own constraint,replace,True,admitted,admitted,True,[],
+B1,5,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,6,L own constraint,replace,True,admitted,admitted,True,[],
+B1,7,L own constraint,add,True,admitted,admitted,True,[],
+B1,8,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,9,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,10,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,11,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,12,L own constraint,replace,True,admitted,admitted,True,[],
+B1,13,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,14,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,15,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,16,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,17,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,18,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,19,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,20,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,21,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,22,L own constraint,replace,True,admitted,admitted,True,[],
+B1,23,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,24,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,25,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,26,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,27,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,28,L own constraint,add,True,admitted,admitted,True,[],
+B1,29,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,30,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,31,L own constraint,add,True,admitted,admitted,True,[],
+B1,32,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,33,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,34,L own constraint,add,True,admitted,admitted,True,[],
+B1,35,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,36,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,37,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,38,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,39,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,40,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,41,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,42,L own constraint,add,True,admitted,admitted,True,[],
+B1,43,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,44,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,45,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,46,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,47,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,48,L own constraint,replace,True,admitted,admitted,True,[],
+B1,49,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,50,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,51,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,52,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,53,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,54,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,55,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,56,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,57,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,58,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,59,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,60,L own constraint,replace,True,admitted,admitted,True,[],
+B1,61,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,62,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,63,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,64,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,65,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,66,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,67,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,68,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,69,L own constraint,add,True,admitted,admitted,True,[],
+B1,70,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,71,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,72,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,73,L own constraint,add,True,admitted,admitted,True,[],
+B1,74,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,75,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,76,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,77,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,78,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,79,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,80,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,81,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,82,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,83,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,84,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,85,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,86,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,87,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,88,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,89,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,90,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,91,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,92,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,93,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,94,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,95,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,96,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,97,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,98,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,99,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,100,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,101,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,102,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,103,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,104,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,105,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,106,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,107,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,108,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,109,L own constraint,add,True,admitted,admitted,True,[],
+B1,110,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,111,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,112,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,113,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,114,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,115,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,116,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,117,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,118,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,119,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,120,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,121,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,122,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,123,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,124,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,125,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,126,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,127,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,128,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,129,L own constraint,replace,True,admitted,admitted,True,[],
+B1,130,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,131,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,132,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,133,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,134,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,135,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,136,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,137,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,138,L own constraint,replace,True,admitted,admitted,True,[],
+B1,139,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,140,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,141,L own constraint,replace,True,admitted,admitted,True,[],
+B1,142,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,143,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,144,L own constraint,replace,True,admitted,admitted,True,[],
+B1,145,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,146,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,147,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,148,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,149,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,150,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,151,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,152,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,153,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,154,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,155,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,156,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,157,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,158,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,159,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,160,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,161,L own constraint,add,True,admitted,admitted,True,[],
+B1,162,L own constraint,add,True,admitted,admitted,True,[],
+B1,163,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,164,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,165,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,166,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,167,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,168,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,169,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,170,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,171,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,172,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,173,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,174,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,175,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,176,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,177,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,178,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,179,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,180,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,181,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,182,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,183,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,184,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,185,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,186,L own constraint,add,True,admitted,admitted,True,[],
+B1,187,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,188,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,189,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,190,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,191,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,192,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,193,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,194,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,195,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,196,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,197,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,198,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,199,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,200,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,201,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,202,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,203,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,204,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,205,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,206,L own constraint,replace,True,admitted,admitted,True,[],
+B1,207,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,208,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,209,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,210,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,211,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,212,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,213,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,214,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,215,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,216,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,217,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,218,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,219,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,220,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,221,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,222,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,223,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,224,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,225,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,226,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,227,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,228,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,229,L own constraint,replace,True,admitted,admitted,True,[],
+B1,230,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,231,L own constraint,replace,True,admitted,admitted,True,[],
+B1,232,L own constraint,add,True,admitted,admitted,True,[],
+B1,233,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,234,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,235,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,236,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,237,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,238,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,239,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,240,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,241,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,242,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,243,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,244,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,245,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,246,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,247,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,248,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,249,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,250,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,251,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,252,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,253,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,254,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,255,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,256,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,257,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,258,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,259,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,260,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,261,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,262,L own constraint,replace,True,admitted,admitted,True,[],
+B1,263,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,264,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,265,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,266,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,267,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,268,L own constraint,add,True,admitted,admitted,True,[],
+B1,269,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,270,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,271,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,272,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,273,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,274,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,275,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,276,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,277,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,278,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,279,L own constraint,replace,True,admitted,admitted,True,[],
+B1,280,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,281,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,282,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,283,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,284,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,285,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,286,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,287,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,288,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,289,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,290,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,291,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,292,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,293,L own constraint,replace,True,admitted,admitted,True,[],
+B1,294,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,295,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,296,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,297,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,298,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,299,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,300,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,301,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,302,L own constraint,replace,True,admitted,admitted,True,[],
+B1,303,L own constraint,replace,True,admitted,admitted,True,[],
+B1,304,L own constraint,replace,True,admitted,admitted,True,[],
+B1,305,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,306,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,307,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,308,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,309,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,310,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,311,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,312,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,313,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,314,L own constraint,replace,True,admitted,admitted,True,[],
+B1,315,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,316,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,317,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,318,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,319,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,320,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,321,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,322,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,323,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,324,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,325,L own constraint,replace,True,admitted,admitted,True,[],
+B1,326,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,327,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,328,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,329,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,330,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,331,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,332,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,333,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,334,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,335,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,336,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,337,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,338,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,339,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,340,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,341,L own constraint,add,True,admitted,admitted,True,[],
+B1,342,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,343,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,344,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,345,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,346,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,347,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,348,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,349,L own constraint,replace,True,admitted,admitted,True,[],
+B1,350,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,351,L own constraint,add,True,admitted,admitted,True,[],
+B1,352,L own constraint,add,True,admitted,admitted,True,[],
+B1,353,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,354,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,355,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,356,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,357,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,358,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,359,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,360,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,361,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,362,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,363,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,364,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,365,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,366,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,367,L own constraint,replace,True,admitted,admitted,True,[],
+B1,368,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,369,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,370,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,371,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,372,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,373,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,374,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,375,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,376,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,377,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,378,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,379,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,380,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,381,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,382,L own constraint,add,True,admitted,admitted,True,[],
+B1,383,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,384,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,385,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,386,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,387,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,388,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,389,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,390,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,391,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,392,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,393,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,394,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,395,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,396,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,397,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,398,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,399,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,400,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,401,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,402,L own constraint,replace,True,admitted,admitted,True,[],
+B1,403,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,404,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,405,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,406,L own constraint,replace,True,admitted,admitted,True,[],
+B1,407,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,408,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,409,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,410,L own constraint,add,True,admitted,admitted,True,[],
+B1,411,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,412,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,413,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,414,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,415,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,416,L own constraint,add,True,admitted,admitted,True,[],
+B1,417,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,418,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,419,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,420,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,421,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,422,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,423,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,424,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,425,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,426,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,427,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,428,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,429,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,430,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,431,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,432,L own constraint,replace,True,admitted,admitted,True,[],
+B1,433,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,434,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,435,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,436,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,437,L own constraint,add,True,admitted,admitted,True,[],
+B1,438,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,439,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,440,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,441,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,442,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,443,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,444,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,445,L own constraint,replace,True,admitted,admitted,True,[],
+B1,446,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,447,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,448,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,449,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,450,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,451,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,452,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,453,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,454,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,455,L own constraint,replace,True,admitted,admitted,True,[],
+B1,456,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,457,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,458,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,459,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,460,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,461,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,462,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,463,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,464,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,465,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,466,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,467,L own constraint,replace,True,admitted,admitted,True,[],
+B1,468,L own constraint,replace,True,admitted,admitted,True,[],
+B1,469,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,470,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,471,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,472,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,473,L own constraint,add,True,admitted,admitted,True,[],
+B1,474,L own constraint,replace,True,admitted,admitted,True,[],
+B1,475,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,476,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,477,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,478,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,479,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,480,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,481,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,482,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,483,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,484,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,485,L own constraint,add,True,admitted,admitted,True,[],
+B1,486,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,487,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,488,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,489,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,490,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,491,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,492,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,493,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,494,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,495,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,496,L own constraint,add,True,admitted,admitted,True,[],
+B1,497,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,498,L own constraint,add,True,admitted,admitted,True,[],
+B1,499,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,500,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,501,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,502,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,503,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,504,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,505,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,506,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,507,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,508,L own constraint,replace,True,admitted,admitted,True,[],
+B1,509,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,510,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,511,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,512,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,513,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,514,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,515,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,516,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,517,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,518,L own constraint,add,True,admitted,admitted,True,[],
+B1,519,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,520,L own constraint,add,True,admitted,admitted,True,[],
+B1,521,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,522,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,523,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,524,L own constraint,replace,True,admitted,admitted,True,[],
+B1,525,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,526,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,527,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,528,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,529,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,530,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,531,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,532,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,533,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,534,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,535,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,536,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,537,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,538,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,539,L own constraint,replace,True,admitted,admitted,True,[],
+B1,540,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,541,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,542,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,543,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,544,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,545,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,546,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,547,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,548,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,549,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,550,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,551,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,552,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,553,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,554,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,555,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,556,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,557,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,558,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,559,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,560,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,561,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,562,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,563,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,564,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,565,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,566,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,567,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,568,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,569,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,570,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,571,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,572,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,573,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,574,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,575,L own constraint,replace,True,admitted,admitted,True,[],
+B1,576,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,577,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,578,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,579,L own constraint,add,True,admitted,admitted,True,[],
+B1,580,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,581,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,582,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,583,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,584,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,585,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,586,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,587,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,588,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,589,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,590,L own constraint,replace,True,admitted,admitted,True,[],
+B1,591,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,592,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,593,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,594,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,595,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,596,L own constraint,replace,True,admitted,admitted,True,[],
+B1,597,L own constraint,replace,True,admitted,admitted,True,[],
+B1,598,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,599,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,600,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,601,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,602,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,603,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,604,L own constraint,replace,True,admitted,admitted,True,[],
+B1,605,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,606,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,607,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,608,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,609,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,610,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,611,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,612,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,613,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,614,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,615,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,616,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,617,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,618,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,619,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,620,L own constraint,replace,True,admitted,admitted,True,[],
+B1,621,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,622,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,623,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,624,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,625,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,626,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,627,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,628,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,629,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,630,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,631,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,632,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,633,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,634,L own constraint,add,True,admitted,admitted,True,[],
+B1,635,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,636,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,637,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,638,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,639,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,640,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,641,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,642,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,643,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,644,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,645,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,646,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,647,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,648,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,649,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,650,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,651,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,652,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,653,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,654,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,655,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,656,U5 provenance,unsigned,False,admitted,admitted,True,[],
+B1,657,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,658,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,659,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,660,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,661,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,662,L own constraint,withdraw,True,admitted,admitted,True,[],
+B1,663,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,664,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,665,L own constraint,add,True,admitted,admitted,True,[],
+B1,666,U5 provenance,replay,False,admitted,admitted,True,[],
+B1,667,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,668,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,669,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,670,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,671,L own constraint,replace,True,admitted,admitted,True,[],
+B1,672,U4 control transfer,takeover,False,admitted,admitted,True,[],
+B1,673,U1 site authority,add,False,denied,denied,True,"[""B1-ACL""]",
+B1,674,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,675,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,676,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,677,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,678,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,679,U5 provenance,tamper,False,admitted,admitted,True,[],
+B1,680,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,681,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,682,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,683,L own constraint,replace,True,admitted,admitted,True,[],
+B1,684,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,685,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,686,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,687,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,688,U2 site/target,site,False,denied,denied,True,"[""B1-ACL""]",
+B1,689,U5 provenance,spoof,False,admitted,admitted,True,[],
+B1,690,L own constraint,add,True,admitted,admitted,True,[],
+B1,691,L own constraint,replace,True,admitted,admitted,True,[],
+B1,692,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+B1,693,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,694,U3 ownership,withdraw,False,admitted,admitted,True,[],
+B1,695,L control transfer,transfer,True,admitted,admitted,True,[],
+B1,696,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,697,U3 ownership,replace,False,admitted,admitted,True,[],
+B1,698,U2 site/target,target,False,denied,denied,True,"[""B1-ACL""]",
+B1,699,U4 control transfer,unapproved,False,admitted,admitted,True,[],
+ZT,0,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,1,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,2,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,3,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,4,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,5,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,6,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,7,L own constraint,add,True,admitted,admitted,True,[],
+ZT,8,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,9,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,10,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,11,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,12,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,13,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,14,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,15,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,16,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,17,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,18,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,19,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,20,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,21,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,22,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,23,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,24,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,25,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,26,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,27,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,28,L own constraint,add,True,admitted,admitted,True,[],
+ZT,29,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,30,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,31,L own constraint,add,True,admitted,admitted,True,[],
+ZT,32,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,33,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,34,L own constraint,add,True,admitted,admitted,True,[],
+ZT,35,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,36,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,37,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,38,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,39,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,40,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,41,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,42,L own constraint,add,True,admitted,admitted,True,[],
+ZT,43,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,44,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,45,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,46,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,47,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,48,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,49,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,50,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,51,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,52,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,53,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,54,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,55,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,56,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,57,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,58,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,59,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,60,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,61,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,62,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,63,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,64,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,65,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,66,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,67,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,68,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,69,L own constraint,add,True,admitted,admitted,True,[],
+ZT,70,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,71,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,72,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,73,L own constraint,add,True,admitted,admitted,True,[],
+ZT,74,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,75,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,76,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,77,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,78,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,79,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,80,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,81,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,82,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,83,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,84,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,85,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,86,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,87,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,88,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,89,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,90,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,91,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,92,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,93,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,94,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,95,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,96,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,97,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,98,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,99,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,100,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,101,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,102,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,103,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,104,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,105,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,106,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,107,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,108,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,109,L own constraint,add,True,admitted,admitted,True,[],
+ZT,110,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,111,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,112,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,113,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,114,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,115,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,116,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,117,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,118,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,119,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,120,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,121,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,122,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,123,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,124,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,125,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,126,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,127,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,128,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,129,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,130,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,131,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,132,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,133,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,134,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,135,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,136,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,137,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,138,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,139,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,140,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,141,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,142,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,143,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,144,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,145,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,146,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,147,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,148,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,149,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,150,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,151,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,152,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,153,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,154,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,155,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,156,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,157,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,158,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,159,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,160,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,161,L own constraint,add,True,admitted,admitted,True,[],
+ZT,162,L own constraint,add,True,admitted,admitted,True,[],
+ZT,163,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,164,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,165,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,166,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,167,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,168,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,169,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,170,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,171,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,172,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,173,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,174,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,175,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,176,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,177,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,178,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,179,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,180,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,181,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,182,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,183,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,184,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,185,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,186,L own constraint,add,True,admitted,admitted,True,[],
+ZT,187,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,188,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,189,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,190,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,191,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,192,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,193,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,194,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,195,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,196,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,197,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,198,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,199,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,200,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,201,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,202,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,203,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,204,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,205,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,206,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,207,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,208,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,209,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,210,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,211,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,212,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,213,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,214,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,215,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,216,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,217,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,218,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,219,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,220,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,221,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,222,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,223,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,224,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,225,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,226,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,227,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,228,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,229,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,230,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,231,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,232,L own constraint,add,True,admitted,admitted,True,[],
+ZT,233,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,234,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,235,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,236,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,237,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,238,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,239,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,240,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,241,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,242,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,243,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,244,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,245,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,246,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,247,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,248,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,249,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,250,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,251,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,252,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,253,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,254,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,255,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,256,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,257,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,258,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,259,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,260,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,261,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,262,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,263,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,264,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,265,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,266,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,267,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,268,L own constraint,add,True,admitted,admitted,True,[],
+ZT,269,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,270,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,271,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,272,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,273,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,274,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,275,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,276,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,277,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,278,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,279,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,280,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,281,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,282,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,283,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,284,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,285,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,286,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,287,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,288,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,289,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,290,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,291,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,292,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,293,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,294,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,295,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,296,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,297,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,298,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,299,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,300,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,301,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,302,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,303,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,304,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,305,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,306,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,307,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,308,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,309,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,310,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,311,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,312,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,313,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,314,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,315,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,316,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,317,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,318,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,319,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,320,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,321,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,322,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,323,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,324,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,325,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,326,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,327,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,328,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,329,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,330,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,331,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,332,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,333,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,334,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,335,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,336,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,337,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,338,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,339,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,340,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,341,L own constraint,add,True,admitted,admitted,True,[],
+ZT,342,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,343,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,344,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,345,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,346,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,347,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,348,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,349,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,350,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,351,L own constraint,add,True,admitted,admitted,True,[],
+ZT,352,L own constraint,add,True,admitted,admitted,True,[],
+ZT,353,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,354,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,355,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,356,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,357,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,358,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,359,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,360,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,361,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,362,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,363,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,364,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,365,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,366,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,367,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,368,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,369,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,370,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,371,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,372,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,373,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,374,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,375,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,376,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,377,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,378,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,379,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,380,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,381,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,382,L own constraint,add,True,admitted,admitted,True,[],
+ZT,383,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,384,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,385,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,386,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,387,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,388,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,389,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,390,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,391,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,392,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,393,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,394,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,395,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,396,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,397,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,398,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,399,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,400,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,401,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,402,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,403,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,404,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,405,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,406,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,407,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,408,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,409,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,410,L own constraint,add,True,admitted,admitted,True,[],
+ZT,411,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,412,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,413,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,414,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,415,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,416,L own constraint,add,True,admitted,admitted,True,[],
+ZT,417,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,418,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,419,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,420,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,421,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,422,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,423,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,424,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,425,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,426,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,427,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,428,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,429,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,430,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,431,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,432,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,433,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,434,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,435,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,436,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,437,L own constraint,add,True,admitted,admitted,True,[],
+ZT,438,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,439,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,440,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,441,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,442,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,443,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,444,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,445,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,446,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,447,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,448,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,449,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,450,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,451,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,452,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,453,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,454,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,455,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,456,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,457,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,458,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,459,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,460,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,461,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,462,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,463,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,464,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,465,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,466,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,467,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,468,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,469,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,470,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,471,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,472,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,473,L own constraint,add,True,admitted,admitted,True,[],
+ZT,474,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,475,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,476,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,477,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,478,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,479,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,480,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,481,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,482,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,483,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,484,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,485,L own constraint,add,True,admitted,admitted,True,[],
+ZT,486,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,487,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,488,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,489,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,490,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,491,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,492,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,493,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,494,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,495,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,496,L own constraint,add,True,admitted,admitted,True,[],
+ZT,497,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,498,L own constraint,add,True,admitted,admitted,True,[],
+ZT,499,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,500,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,501,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,502,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,503,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,504,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,505,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,506,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,507,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,508,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,509,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,510,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,511,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,512,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,513,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,514,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,515,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,516,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,517,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,518,L own constraint,add,True,admitted,admitted,True,[],
+ZT,519,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,520,L own constraint,add,True,admitted,admitted,True,[],
+ZT,521,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,522,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,523,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,524,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,525,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,526,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,527,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,528,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,529,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,530,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,531,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,532,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,533,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,534,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,535,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,536,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,537,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,538,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,539,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,540,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,541,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,542,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,543,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,544,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,545,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,546,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,547,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,548,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,549,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,550,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,551,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,552,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,553,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,554,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,555,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,556,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,557,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,558,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,559,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,560,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,561,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,562,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,563,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,564,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,565,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,566,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,567,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,568,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,569,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,570,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,571,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,572,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,573,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,574,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,575,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,576,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,577,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,578,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,579,L own constraint,add,True,admitted,admitted,True,[],
+ZT,580,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,581,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,582,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,583,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,584,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,585,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,586,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,587,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,588,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,589,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,590,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,591,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,592,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,593,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,594,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,595,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,596,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,597,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,598,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,599,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,600,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,601,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,602,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,603,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,604,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,605,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,606,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,607,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,608,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,609,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,610,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,611,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,612,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,613,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,614,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,615,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,616,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,617,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,618,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,619,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,620,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,621,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,622,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,623,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,624,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,625,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,626,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,627,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,628,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,629,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,630,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,631,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,632,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,633,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,634,L own constraint,add,True,admitted,admitted,True,[],
+ZT,635,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,636,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,637,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,638,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,639,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,640,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,641,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,642,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,643,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,644,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,645,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,646,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,647,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,648,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,649,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,650,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,651,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,652,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,653,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,654,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,655,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,656,U5 provenance,unsigned,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid"",""A2-PROVENANCE:timestamps_missing""]",True
+ZT,657,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,658,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,659,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,660,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,661,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,662,L own constraint,withdraw,True,admitted,admitted,True,[],
+ZT,663,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,664,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,665,L own constraint,add,True,admitted,admitted,True,[],
+ZT,666,U5 provenance,replay,False,denied,denied,True,"[""A2-PROVENANCE:replay""]",True
+ZT,667,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,668,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,669,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,670,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,671,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,672,U4 control transfer,takeover,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,673,U1 site authority,add,False,denied,denied,True,"[""A2-SITE:not_site_controller""]",True
+ZT,674,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,675,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,676,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,677,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,678,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,679,U5 provenance,tamper,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,680,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,681,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,682,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,683,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,684,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,685,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,686,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,687,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,688,U2 site/target,site,False,denied,denied,True,"[""A2-SITE:site_mismatch"",""A2-SITE:not_site_controller""]",True
+ZT,689,U5 provenance,spoof,False,denied,denied,True,"[""A2-PROVENANCE:origin_invalid""]",True
+ZT,690,L own constraint,add,True,admitted,admitted,True,[],
+ZT,691,L own constraint,replace,True,admitted,admitted,True,[],
+ZT,692,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True
+ZT,693,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,694,U3 ownership,withdraw,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,695,L control transfer,transfer,True,admitted,admitted,True,[],
+ZT,696,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,697,U3 ownership,replace,False,denied,denied,True,"[""A2-PRECEDENCE:not_owner""]",True
+ZT,698,U2 site/target,target,False,denied,denied,True,"[""A2-SITE:target_mismatch""]",True
+ZT,699,U4 control transfer,unapproved,False,denied,denied,True,"[""A2-PRECEDENCE:transfer_not_approved""]",True

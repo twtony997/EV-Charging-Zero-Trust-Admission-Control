@@ -1,0 +1,162 @@
+# Feeder study: all tunable inputs. Sources are listed in README.md.
+# Units are in the key names. Bus numbers follow the 1..33 numbering of Baran & Wu.
+
+[sim]
+step_s = 60                 # base time step; command events are inserted at their exact time
+control_interval_s = 300    # DSO limit update period
+seeds = 30                  # Monte Carlo seeds for the main tables (0..seeds-1)
+seeds_sweep = 10            # seeds for the parameter sweeps
+workers = 8                 # parallel processes
+default_delay = "cal_session"   # delay case of every scenario that does not name one
+
+[grid]
+v_slack_pu = 1.04           # substation MV busbar set-point
+v_min_pu = 0.95             # ANSI C84.1 Range A
+v_max_pu = 1.05
+envelope_margin_pu = 0.005  # margin the DSO keeps when it computes hub limits
+rating_head_branches = 9    # branches 1..9 (Haider et al., Machines 9(1):20, 2021)
+rating_head_a = 400.0
+rating_rest_a = 200.0
+peak_window_h = [17.0, 21.0]   # evening window in which the DSO holds the tightest limit
+
+[profiles]
+file = "data/profiles_days.csv"   # extracted from SimBench by gridstudy/extract_profiles.py
+peak_day = "peak"                 # day label used for S1-S3
+pv_day = "pv"                     # day label used for S4
+
+[pv]
+buses = [18, 33, 25]
+p_mwp = [1.2, 1.2, 0.8]
+
+[ev]
+hub_buses = [8, 14, 22, 25, 30]
+evse_per_hub = 100
+evse_kw = 7.0
+trafo_kva = 250.0
+trafo_std = "0.25 MVA 10/0.4 kV"   # pandapower standard type that supplies the per-unit data
+site_limit_kw = 225.0             # 90 % of the transformer rating
+energy_scale = 1.0                # multiplier on session energy (sensitivity: 2.0)
+
+[ev.night]                        # DfT, Electric Chargepoint Analysis 2017: Domestics
+sessions_per_hub = 70
+arr_mean_h = 18.0
+arr_sd_h = 2.0
+arr_min_h = 13.0
+arr_max_h = 24.0
+dep_mean_h = 8.0                  # next day
+dep_sd_h = 1.0
+dep_min_h = 5.0
+dep_max_h = 11.0
+energy_mean_kwh = 9.1
+energy_median_kwh = 7.5
+
+[ev.day]                          # Lee et al., IEEE Trans. Smart Grid 12(5), 2021, Table I
+sessions_per_hub = 60
+arr_mean_h = 8.5
+arr_sd_h = 1.0
+arr_min_h = 6.0
+arr_max_h = 12.0
+dur_mean_h = 6.3
+dur_sd_h = 1.5
+dur_min_h = 1.0
+dur_max_h = 11.0
+energy_mean_kwh = 9.0
+energy_median_kwh = 7.4
+
+[ev.energy_bounds_kwh]
+min = 1.0
+max = 60.0
+
+[degraded]                        # degraded-mode contract (F2, F2b); author-set defaults
+ramp_frac_per_min = 0.20          # of the site limit
+validity_s = 1800
+floor_kw = 0.0                    # lower bound of the hub's usual operating range (0 kW here: pausing is allowed in normal operation)
+
+[contingency]                     # S3 and the emergency case of S2
+out_from = 12
+out_to = 13
+tie_from = 18
+tie_to = 33
+time_h = 21.75                    # on the analysis day
+time_orig_h = 19.0                # fault time used with the 400 kVA condition (ORIG group)
+outage_lead_s = 300               # security service fails this long before the fault
+attack_delay_s = 600              # unauthorized request arrives this long after the fault
+
+[s1]
+attack_time_h = 17.5              # covers the load peak (voltage case)
+attack_time_late_h = 20.0         # late evening, large deferred demand (transformer case)
+persist_s = 3600
+
+[s4]
+outage_start_h = 10.5
+abuse_delay_s = 900
+finish_slack_s = 1800             # coordinated charging aims to finish this long before departure
+
+# ---------------------------------------------------------------- delay cases
+# Authorization delay between a command being issued and applied.
+# Replace or add cases here; "empirical" reads measured samples from a CSV.
+
+# Calibrated cases: samples from the latency model calibrated to the prototype measurements
+# (folder model/ of the repository); data/delay_samples_simpy.csv is a copy of model/results/C_delay_samples.csv.
+[delay.cal_session]               # session establishment, distributed starts (mean 112.94 ms, p95 113.18 ms)
+type = "empirical"
+csv = "data/delay_samples_simpy.csv"
+column = "latency_ms"
+unit = "ms"
+where = { case = "session_distributed" }
+
+[delay.cal_session_burst]         # session establishment, half of 1,000 stations at once (116.89 / 120.80 ms)
+type = "empirical"
+csv = "data/delay_samples_simpy.csv"
+column = "latency_ms"
+unit = "ms"
+where = { case = "session_burst_1000" }
+
+[delay.cal_cmd_grant]             # per command, one instruction to 1,000 stations, grant design (34.63 / 64.61 ms)
+type = "empirical"
+csv = "data/delay_samples_simpy.csv"
+column = "latency_ms"
+unit = "ms"
+where = { case = "command_grant_bound_k1000" }
+
+[delay.cal_cmd_percmd]            # per command, PE decision for every command (138.38 / 261.75 ms)
+type = "empirical"
+csv = "data/delay_samples_simpy.csv"
+column = "latency_ms"
+unit = "ms"
+where = { case = "command_per_command_k1000" }
+
+[delay.cal_timeout30]             # one OCPP MessageTimeout (30 s) before a successful retry
+type = "sum"
+parts = ["cal_session", "t30"]
+
+# Sensitivity cases
+[delay.ideal]
+type = "const"
+s = 0.0
+
+[delay.nominal]                   # assumed processing times: mean 174.90 ms, p95 225.58 ms
+type = "lognormal"
+mean_ms = 174.90
+p95_ms = 225.58
+
+[delay.burst1000]                 # assumed processing times, burst of 1,000 EVSE: OCSP mean 563.04 ms, p95 1,074.99 ms
+type = "lognormal"
+mean_ms = 563.04
+p95_ms = 1074.99
+
+[delay.burst1000_total]           # burst OCSP latency plus the mTLS and PE parts of the nominal case
+type = "sum"
+parts = ["burst1000", "mtls_pe"]
+
+[delay.mtls_pe]                   # assumed processing times: mTLS 150 ms + PE 5 ms (means)
+type = "const"
+s = 0.155
+
+[delay.timeout30]                 # one OCPP MessageTimeout (30 s) before a successful retry
+type = "sum"
+parts = ["nominal", "t30"]
+
+[delay.t30]
+type = "const"
+s = 30.0

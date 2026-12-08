@@ -1,0 +1,10 @@
+{
+ "steps": {
+  "E4a": 5,
+  "E4b": 9
+ },
+ "as_expected": 14,
+ "total": 14,
+ "denied_without_recompute": 3,
+ "denied": 3
+}

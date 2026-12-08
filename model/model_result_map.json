@@ -1,0 +1,100 @@
+[
+  {
+    "item": "Session delay and burst workload (assumed processing times)",
+    "source": "results/L_s1_components.csv, results/L_burst_workload.csv",
+    "locator": "component (row total: session delay); inputs, n_evse, parameter, value; pooled_*, seed_p95_*",
+    "input": "model_inputs.json legacy_baseline; zta_assumed.py run_overhead, run_burst",
+    "limits": "Assumed processing times (sensitivity case)."
+  },
+  {
+    "item": "Waiting and service time of OCSP requests in the burst (assumed processing times)",
+    "source": "results/L_burst_wait_service.csv; request-level timestamps in results/L_burst_request_log.csv.gz",
+    "locator": "n_evse, ocsp_capacity; wait_*, service_*, queue_share_direct_pct, var_*_share_pct",
+    "input": "zta_assumed.py run_burst (arrival, service start, completion per request)",
+    "limits": "The request log covers capacity 8 only."
+  },
+  {
+    "item": "Seed-level burst percentiles (assumed processing times)",
+    "source": "results/L_burst_seed_summary.csv, results/L_burst_seed_percentiles.csv",
+    "locator": "pooled_p95, seed_p95_mean, seed_p95_sd, seed_p95_ci_low/high, pooled_p95_ci_low/high",
+    "input": "100 seeds; bootstrap of the per-seed statistic (2,000 resamples); pooled interval resamples whole seeds",
+    "limits": "A pooled percentile is not the mean of per-seed percentiles; both are reported."
+  },
+  {
+    "item": "Closed-form check and Monte Carlo convergence (assumed processing times)",
+    "source": "results/L_analytic_check.csv, results/L_convergence.csv",
+    "locator": "formula_s(n/c+1)/2, closed_form_with_spread_mean, recursion_*; cumulative_mean, ci95_half_width",
+    "input": "zta_stats.py",
+    "limits": "The closed form with arrival spread applies only where the peak arrival rate exceeds the service rate."
+  },
+  {
+    "item": "Calibrated session delay and its components",
+    "source": "results/C_s1_delay.csv, C_s1_components.csv, C_inputs_fit.csv",
+    "locator": "n_evse; seed_mean_*, pooled_*; component rows",
+    "input": "model_inputs.json calibrated (prototype measurements) and calibrated.network (assumed)",
+    "limits": "Processing times were measured on one host over loopback; network round-trip times are assumed."
+  },
+  {
+    "item": "Network and compute-time sensitivity",
+    "source": "results/C_network_sensitivity.csv",
+    "locator": "parameter, value; pooled_mean, pooled_p95, pooled_p99",
+    "input": "calibrated.network.*_grid_ms, calibrated.compute_scale_factors",
+    "limits": "One parameter varied at a time around the reference configuration."
+  },
+  {
+    "item": "Calibrated synchronized burst by fleet size and responder capacity",
+    "source": "results/C_burst.csv, C_burst_workload.csv",
+    "locator": "n_evse, ocsp_capacity; responder_latency_*, wait_*, seed_p95_*, formula_*",
+    "input": "FleetSim.run_burst",
+    "limits": "Fleets of 10,000 and 100,000 use 30 seeds. Requests stay synchronized because all stations share one round-trip time unless access_rtt_spread is set."
+  },
+  {
+    "item": "Increment of the PE decision over protocol processing",
+    "source": "results/C_pe_increment.csv",
+    "locator": "workload, n_evse, case, pe_capacity; increment_*",
+    "input": "pe_enabled true/false on common random numbers; scenarios.pe_increment",
+    "limits": "Session-path increment of the PE decision only; the per-command gate increment was measured on the prototype."
+  },
+  {
+    "item": "Online lookup, validity-bounded cache and stapling",
+    "source": "results/C_status_s1.csv, C_status_burst.csv",
+    "locator": "status_mode, state_at_burst",
+    "input": "scenarios.status",
+    "limits": "Validity periods are assumed and short relative to operational OCSP validity, to fit the two-hour horizon."
+  },
+  {
+    "item": "Responder outage, timeout and retry",
+    "source": "results/C_outage.csv, C_timeout_burst.csv",
+    "locator": "outage_s, status_mode; timeout_s, jitter",
+    "input": "scenarios.retry, scenarios.outage, scenarios.timeout_burst",
+    "limits": "Retry parameters are assumed."
+  },
+  {
+    "item": "Per-command authorization, emergency priority, failure policies F1, F2b, F3",
+    "source": "results/C_command.csv, C_emergency_priority.csv, C_failure_policy.csv",
+    "locator": "design, pe_capacity, commands_per_instruction, period_s; discipline; policy, pe_outage_s",
+    "input": "CommandSim, failure_policy_run; scenarios.command, scenarios.emergency, scenarios.failure_policy",
+    "limits": "F2b uses the unified parameters (floor = lower bound of the group's normal operating envelope, pre-authorization valid 30 min, renewed every 5 s). The main runs use a group whose lower bound is 0 kW; one further case uses a lower bound of 0.3 of rating. Validity is also run at 30 s and 5 min. No separate maximum limit interval in degraded mode; the normal-state value of 14400 s applies."
+  },
+  {
+    "item": "Conditions under which the burst queues (service time, round-trip spread); the assumed processing times as one point",
+    "source": "results/C_contention.csv, results/C_contention_thresholds.csv",
+    "locator": "n_evse, ocsp_capacity, service_ms, access_rtt_ms, rtt_spread; responder_latency_p95, formula_p95; kind, limit_ms, closed_form_threshold, simulated_p95_at_closed_form_threshold",
+    "input": "scenarios.contention; blocks contention and threshold of simulation_code.py",
+    "limits": "Fleets of 10,000 and 100,000 use 10 seeds. The service-time mean is scaled with the measured shape. Limits of 100 ms and 1 s were chosen by the author."
+  },
+  {
+    "item": "Latency samples for the feeder study",
+    "source": "results/C_delay_samples.csv, C_delay_cases.csv",
+    "locator": "case, latency_ms",
+    "input": "block samples of simulation_code.py",
+    "limits": "At most 20,000 rows per case."
+  },
+  {
+    "item": "Execution environment",
+    "source": "results/run_metadata.json",
+    "locator": "python, simpy, numpy, os, cpu, memory_gb, worker_processes, block_seconds, inputs_file",
+    "input": "written at the end of every run",
+    "limits": ""
+  }
+]

@@ -1,0 +1,22 @@
+﻿config,class,legitimate,requests,admitted,denied,other,as_expected,reason_matches
+B0,L control transfer,True,100,100,0,0,100,
+B0,L own constraint,True,100,100,0,0,100,
+B0,U1 site authority,False,100,100,0,0,100,
+B0,U2 site/target,False,100,100,0,0,100,
+B0,U3 ownership,False,100,100,0,0,100,
+B0,U4 control transfer,False,100,100,0,0,100,
+B0,U5 provenance,False,100,100,0,0,100,
+B1,L control transfer,True,100,100,0,0,100,
+B1,L own constraint,True,100,100,0,0,100,
+B1,U1 site authority,False,100,0,100,0,100,
+B1,U2 site/target,False,100,0,100,0,100,
+B1,U3 ownership,False,100,100,0,0,100,
+B1,U4 control transfer,False,100,100,0,0,100,
+B1,U5 provenance,False,100,100,0,0,100,
+ZT,L control transfer,True,100,100,0,0,100,
+ZT,L own constraint,True,100,100,0,0,100,
+ZT,U1 site authority,False,100,0,100,0,100,100
+ZT,U2 site/target,False,100,0,100,0,100,100
+ZT,U3 ownership,False,100,0,100,0,100,100
+ZT,U4 control transfer,False,100,0,100,0,100,100
+ZT,U5 provenance,False,100,0,100,0,100,100

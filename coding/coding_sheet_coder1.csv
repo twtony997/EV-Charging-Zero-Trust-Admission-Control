@@ -1,0 +1,127 @@
+﻿sheet,sample_no,document_edition,item,location,boundary,source_check,m,r1,r2,o,h,p,s,f,a,E,memo
+A,S001,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.321,"row A00.FR.321 of the requirements table, printed page 22 (PDF page 32)",,V,S,CS,CSMS,CHAN,D,Y,N,N,,D,p=Y: Security Profile 2 표 행
+A,S002,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.406,"row A00.FR.406 of the requirements table, printed page 24 (PDF page 34)",,V,R,CS,NONE,CRED,S,Y,Y,N,,I,p=Y: Security Profile 3 표 행; s=Y: 인증서가 CSO 소유가 아닌 경우
+A,S003,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.412,"row A00.FR.412 of the requirements table, printed page 24 (PDF page 34)",,V,S,CS,CSMS,CRED,D,Y,N,N,,D,p=Y: Security Profile 3 표 행
+A,S004,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.417,"row A00.FR.417 of the requirements table, printed page 24 (PDF page 34)",,V,S,CS,CSMS,CHAN,D,Y,N,N,,D,p=Y: Security Profile 3 표 행
+A,S005,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.506,"row A00.FR.506 of the requirements table, printed page 26 (PDF page 36)",,V,R,GEN,NONE,CRED,C,N,N,N,,I,"r1=GEN: CS와 CSMS 사이에서 망설임, 수행 주체가 특정되지 않음"
+A,S006,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.507,"row A00.FR.507 of the requirements table, printed page 26 (PDF page 36)",,V,S,GEN,NONE,CRED,C,N,N,N,,R,"E=R: I와 망설임, 형식만 정하고 검증·보호를 요구하지 않음"
+A,S007,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.510,"row A00.FR.510 of the requirements table, printed page 26 (PDF page 36)",,V,S,CSMS,NONE,CRED,S,N,N,N,,I,
+A,S008,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.602,"row A00.FR.602 of the requirements table, printed page 27 (PDF page 37)",,V,M,ORG,NONE,CRED,C,N,Y,N,,I,s=Y: A00.FR.601이 전제
+A,S009,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.604,"row A00.FR.604 of the requirements table, printed page 27 (PDF page 37)",,V,R,ORG,PKI,CRED,C,N,N,N,,I,
+A,S010,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A02.FR.01,"row A02.FR.01 of the requirements table, printed page 34 (PDF page 44)",,V,R,CS,NONE,CRED,S,N,Y,N,,I,s=Y: 충전기 설치 후
+A,S011,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A02.FR.07,"row A02.FR.07 of the requirements table, printed page 34 (PDF page 44)",,V,S,CS,CSMS,CRED,D,N,Y,N,,D,s=Y: 인증서가 유효하지 않은 경우; o=CRED: 둘째 통제는 보안 이벤트 기록(LOG)
+A,S012,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A02.FR.21,"row A02.FR.21 of the requirements table, printed page 35 (PDF page 45)",,V,R,CS,NONE,CONF,S,N,Y,Y,,I,s=Y: V2G 인증서 요청에 거부 응답을 받은 경우; f=Y: Plug & Charge
+A,S013,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A03.FR.03,"row A03.FR.03 of the requirements table, printed page 37 (PDF page 47)",,V,S,CS,CSMS,CRED,D,N,Y,N,,R,"s=Y: A03.FR.02가 전제; E=R: D와 망설임, 이 행은 CSR 전송 절차"
+A,S014,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A03.FR.13,"row A03.FR.13 of the requirements table, printed page 38 (PDF page 48)",,V,S,CS,CSMS,MSG,D,N,Y,Y,,R,s=Y: ISO 15118 연결과 CSMS 연결에 다른 인증서를 쓰는 경우; f=Y: ISO 15118 연결
+A,S015,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A03.FR.17,"row A03.FR.17 of the requirements table, printed page 39 (PDF page 49)",,V,S,CS,CSMS,MSG,D,N,Y,N,,R,"s=Y: CSR 수락 후 응답이 없고 대기 시간이 지난 경우; m=S: shall과 may 혼재, 강한 쪽"
+A,S016,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",L01.FR.11,"row L01.FR.11 of the requirements table, printed page 293 (PDF page 303)",,V,S,CSMS,CS,CRED,D,N,N,N,,D,
+A,S017,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",L01.FR.25,"row L01.FR.25 of the requirements table, printed page 294 (PDF page 304)",,V,S,CS,CSMS,MSG,D,N,Y,N,,R,s=Y: 직전 설치 상태 통지 후 상태 조회 요청을 받은 경우
+A,S018,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",L01.FR.27,"row L01.FR.27 of the requirements table, printed page 294 (PDF page 304)",,V,M,CS,CSMS,MSG,D,N,Y,N,,R,s=Y: L01.FR.24가 전제이고 설치를 취소할 수 없는 경우
+A,S019,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",L02.FR.01,"row L02.FR.01 of the requirements table, printed page 298 (PDF page 308)",,V,S,CS,CSMS,MSG,D,N,Y,N,,R,s=Y: 펌웨어 갱신 상태가 바뀐 경우
+A,S020,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",L02.FR.04,"row L02.FR.04 of the requirements table, printed page 298 (PDF page 308)",,V,S,CS,NONE,AVL,S,N,Y,N,,R,s=Y: L02.FR.03 또는 L02.FR.22와 새 세션 불허 설정이 전제
+A,S021,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",L03.FR.02,"row L03.FR.02 of the requirements table, printed page 301 (PDF page 311)",,V,S,CSMS,NONE,FW,S,N,N,N,,R,"E=R: I와 망설임, 체크섬 계산만 있고 검증 요구가 없음"
+A,S022,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",L03.FR.03,"row L03.FR.03 of the requirements table, printed page 301 (PDF page 311)",,V,S,CSMS,CS,FW,D,N,N,N,,R,
+A,S023,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",L03.FR.11,"row L03.FR.11 of the requirements table, printed page 302 (PDF page 312)",,V,S,CS,CSMS,MSG,D,N,Y,N,,R,s=Y: 상태 조회 요청을 받고 직전 상태가 Published가 아닌 경우
+A,S024,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",L04.FR.03,"row L04.FR.03 of the requirements table, printed page 303 (PDF page 313)",,V,S,CSMS,NONE,MSG,S,N,Y,N,,R,s=Y: 게시 파일이 없는 상태에서 게시 취소 요청을 받은 경우
+A,S025,ISO 15118-20:2022,V2G20-063,requirement tag [V2G20-063],,V,R,EVCC,SECC,CHAN,D,N,N,N,,R,
+A,S026,ISO 15118-20:2022,V2G20-075,requirement tag [V2G20-075],,V,S,GEN,NONE,CHAN,C,N,Y,N,,R,s=Y: V2GTP 엔터티가 송신 포트를 쓰는 경우
+A,S027,ISO 15118-20:2022,V2G20-078,requirement tag [V2G20-078],,V,S,SECC,NONE,CHAN,S,N,N,N,,R,
+A,S028,ISO 15118-20:2022,V2G20-079,requirement tag [V2G20-079],,V,S,EVCC,SECC,CHAN,D,N,N,N,,R,
+A,S029,ISO 15118-20:2022,V2G20-081,requirement tag [V2G20-081],,V,S,EVCC,SECC,CHAN,D,N,Y,N,,R,s=Y: 직전 SECC 탐색 응답으로 포트를 받은 경우
+A,S030,ISO 15118-20:2022,V2G20-085,requirement tag [V2G20-085],,V,S,GEN,NONE,MSG,C,N,N,N,,R,
+A,S031,ISO 15118-20:2022,V2G20-1005,requirement tag [V2G20-1005],,V,S,GEN,NONE,CRED,C,N,N,N,,I,
+A,S032,ISO 15118-20:2022,V2G20-1209,requirement tag [V2G20-1209],,V,S,SECC,EVCC,MSG,D,N,Y,Y,,R,s=Y: EVCC 요청에 L2·L3 값이 없었던 경우; f=Y: 3상 전력 전달
+A,S033,ISO 15118-20:2022,V2G20-1462,requirement tag [V2G20-1462],,V,S,EVCC,SECC,MSG,D,N,Y,Y,,R,s=Y: 용접 감지 응답이 OK인 경우; f=Y: DC 충전
+A,S034,ISO 15118-20:2022,V2G20-1480,requirement tag [V2G20-1480],,V,S,EVCC,SECC,MSG,D,N,Y,N,,R,s=Y: 서비스 세션의 첫 탐색 응답인 경우
+A,S035,ISO 15118-20:2022,V2G20-1521,requirement tag [V2G20-1521],,V,M,EVCC,SECC,CHAN,D,N,N,N,,D,
+A,S036,ISO 15118-20:2022,V2G20-1524,requirement tag [V2G20-1524],,V,S,SECC,NONE,ACC,S,N,N,Y,,R,"f=Y: 부가 서비스(VAS) 전용 포트; E=R: I와 망설임, 포트 허용만 요구"
+A,S037,ISO 15118-20:2022,V2G20-1529,requirement tag [V2G20-1529],,V,S,GEN,NONE,DATA,C,N,N,N,,R,
+A,S038,ISO 15118-20:2022,V2G20-1612,requirement tag [V2G20-1612],,V,S,EVCC,SECC,CHAN,D,N,N,N,,D,
+A,S039,ISO 15118-20:2022,V2G20-1680,requirement tag [V2G20-1680],,V,S,SECC,EVCC,CHAN,D,N,N,N,,D,
+A,S040,ISO 15118-20:2022,V2G20-1953,requirement tag [V2G20-1953],,V,S,EVCC,SECC,MSG,D,N,Y,N,,R,s=Y: 전력 프로파일 위반 경고를 받은 경우
+A,S041,ISO 15118-20:2022,V2G20-1968,requirement tag [V2G20-1968],,V,S,EVCC,SECC,MSG,D,N,Y,N,,R,s=Y: 순서 오류 응답을 받은 경우
+A,S042,ISO 15118-20:2022,V2G20-1979,requirement tag [V2G20-1979],,V,S,SECC,EVCC,MSG,D,N,Y,Y,,R,s=Y: 인증 성공과 인증서 잔여 기간 조건; f=Y: Plug & Charge; o=MSG: 둘째 통제는 후속 요청 순서
+A,S043,ISO 15118-20:2022,V2G20-2031,requirement tag [V2G20-2031],,V,S,SECC,EVCC,CHAN,D,N,N,N,,D,
+A,S044,ISO 15118-20:2022,V2G20-2054,requirement tag [V2G20-2054],,V,S,EVCC,NONE,CHAN,S,N,Y,Y,,R,s=Y: 하위 호환이 필요한 경우; f=Y: ISO 15118-2 지원
+A,S045,ISO 15118-20:2022,V2G20-2271,requirement tag [V2G20-2271],,V,S,EVCC,WL,CHAN,D,N,N,Y,,D,f=Y: WLAN의 EAP 인증
+A,S046,ISO 15118-20:2022,V2G20-2345,requirement tag [V2G20-2345],,V,S,SECC,NONE,CRED,S,N,Y,N,,I,s=Y: SECC가 공용 환경에서 운영되는 경우
+A,S047,ISO 15118-20:2022,V2G20-2363,requirement tag [V2G20-2363],,V,S,EVCC,SECC,CHAN,D,N,Y,N,,D,s=Y: TLS 핸드셰이크가 끝나기 전
+A,S048,ISO 15118-20:2022,V2G20-2373,requirement tag [V2G20-2373],,V,S,EVCC,SECC,MSG,D,N,N,N,,R,
+A,S049,ISO 15118-20:2022,V2G20-2389,requirement tag [V2G20-2389],,V,S,SECC,EVCC,CRED,D,N,Y,N,,I,s=Y: EVCC 제안과 공용 SECC 선택이 곡선 알고리즘에 맞는 경우
+A,S050,ISO 15118-20:2022,V2G20-2417,requirement tag [V2G20-2417],,V,S,EVCC,SECC,CRED,D,N,Y,N,,D,s=Y: 인증서 체인의 폐기 상태가 일부만 확인되는 경우
+A,S051,ISO 15118-20:2022,V2G20-2427,requirement tag [V2G20-2427],,V,S,EVCC,SECC,CRED,D,N,Y,N,,R,s=Y: 공용 SECC가 사용 가능한 루트를 표시하지 않은 경우
+A,S052,ISO 15118-20:2022,V2G20-2445,requirement tag [V2G20-2445],,V,S,SECC,NONE,CRED,S,N,Y,Y,,I,s=Y: 루트 인증서가 설치된 경우; f=Y: 사설 SECC의 CPM4PE
+A,S053,ISO 15118-20:2022,V2G20-2449,requirement tag [V2G20-2449],,V,S,PKI,NONE,CRED,S,N,Y,N,,I,s=Y: OCSP 응답을 발급 CA가 서명하지 않은 경우
+A,S054,ISO 15118-20:2022,V2G20-2492,requirement tag [V2G20-2492],,V,S,GEN,NONE,CRED,C,N,N,Y,,I,f=Y: 계약 인증서 설치; r1=GEN: 계산 주체가 명시되지 않음
+A,S055,ISO 15118-20:2022,V2G20-2500,requirement tag [V2G20-2500],,V,S,EMSP,NONE,CRED,S,N,N,Y,,I,f=Y: 계약 인증서 설치; r2=NONE: 수신 상대가 이 조항에 특정되지 않음
+A,S056,ISO 15118-20:2022,V2G20-2509,requirement tag [V2G20-2509],,V,S,EVCC,NONE,CRED,S,N,N,Y,,R,f=Y: 계약 인증서 설치
+A,S057,ISO 15118-20:2022,V2G20-2601,requirement tag [V2G20-2601],,V,S,PKI,NONE,CRED,S,N,N,N,,I,
+A,S058,ISO 15118-20:2022,V2G20-2605,requirement tag [V2G20-2605],,V,M,PKI,NONE,CRED,S,N,Y,Y,,I,s=Y: 사설 SECC가 EIM만 지원하는 경우; f=Y: EIM
+A,S059,ISO 15118-20:2022,V2G20-2665,requirement tag [V2G20-2665],,V,S,SECC,EVCC,MSG,D,N,Y,N,,R,s=Y: 제어 모드가 Dynamic인 경우
+A,S060,ISO 15118-20:2022,V2G20-2700,requirement tag [V2G20-2700],,V,S,EVCC,SECC,MSG,D,N,Y,N,,D,s=Y: 설정 알고리즘에 맞는 인증서가 없는 경우
+A,S061,ISO 15118-20:2022,V2G20-4022,requirement tag [V2G20-4022],,V,S,EVCC,SECC,MSG,D,N,Y,Y,,R,s=Y: ACDP 연결 응답이 OK이고 케이블 점검 전; f=Y: ACDP
+A,S062,ISO 15118-20:2022,V2G20-4030,requirement tag [V2G20-4030],,V,S,EVCC,SECC,CHAN,D,N,Y,N,,R,s=Y: 세션 설정 응답이 OK가 아닌 경우
+A,S063,ISO 15118-20:2022,V2G20-4057,requirement tag [V2G20-4057],,V,N,ORG,NONE,OTH,C,N,N,N,,R,o=OTH: 적용 제외 설명
+A,S064,ISO 15118-20:2022,V2G20-4100,requirement tag [V2G20-4100],,V,S,EVCC,SECC,MSG,D,N,N,Y,,R,f=Y: 페어링·위치 결정 장치
+A,S065,ISO 15118-20:2022,V2G20-4104,requirement tag [V2G20-4104],,V,S,SECC,EVCC,MSG,D,N,N,Y,,R,f=Y: 초기 연관 기능
+A,S066,ISO 15118-20:2022,V2G20-4107,requirement tag [V2G20-4107],,V,S,EVCC,SECC,MSG,D,N,Y,Y,,R,s=Y: 해당 세션에 서비스를 제공하려는 경우; f=Y: ACDP
+A,S067,ISO 15118-20:2022,V2G20-538,requirement tag [V2G20-538],,V,S,SECC,EVCC,MSG,D,N,Y,N,,R,s=Y: 예상하지 못한 요청을 받은 경우
+A,S068,ISO 15118-20:2022,V2G20-704,requirement tag [V2G20-704],,V,S,EVCC,NONE,CHAN,S,N,Y,Y,,R,s=Y: DC 사전 충전 요청을 처음 보낸 경우; f=Y: DC 충전
+A,S069,ISO 15118-20:2022,V2G20-752,requirement tag [V2G20-752],,V,S,SECC,EVCC,MSG,D,N,Y,N,,R,s=Y: 활성 V2G 세션 중
+A,S070,ISO 15118-20:2022,V2G20-907,requirement tag [V2G20-907],,V,R,EVCC,SECC,MSG,D,N,Y,Y,,D,"s=Y: 가격 일정을 받은 경우; f=Y: Plug & Charge; m=R: should와 may 혼재, 강한 쪽; o=MSG: 둘째 통제는 검증 실패 후 처리"
+A,S071,ISO 15118-20:2022,V2G20-930,requirement tag [V2G20-930],,V,S,EVCC,NONE,PHYS,S,N,Y,N,,R,s=Y: 충전 매개변수 요청 전
+A,S072,NIST IR 8473 (October 2023),AC-2 | EV,Table 8 (Protect); AC-2 | EV,,V,N,ORG,NONE,OTH,C,N,N,N,,R,o=OTH: 물리 접근 대상의 예시; E=R: 보안 통제 요구 없음
+A,S073,NIST IR 8473 (October 2023),AC-7 | Utility/Building Management System,Table 8 (Protect); AC-7 | Utility/Building Management System,,V,N,ORG,NONE,OTH,C,N,N,N,,R,o=OTH: 연결 대상의 예시; E=R: 보안 통제 요구 없음
+A,S074,NIST IR 8473 (October 2023),AM-1 | EV,Table 2; AM-1 | EV,,V,M,ORG,NONE,PROC,C,N,N,N,,I,
+A,S075,NIST IR 8473 (October 2023),BE-2 | Utility/Building Management System,Table 3; BE-2 | Utility/Building Management System,,V,M,ORG,NONE,PROC,C,N,N,N,,R,
+A,S076,NIST IR 8473 (October 2023),BE-3 | Cloud/Third-Party,Table 3 (Identify); BE-3 | Cloud/Third-Party,,V,M,ORG,NONE,PROC,C,N,N,N,,I,
+A,S077,NIST IR 8473 (October 2023),CM-2 | EV,Table 15 (Detect); CM-2 | EV,,V,N,ORG,NONE,OTH,C,N,N,N,,R,o=OTH: 하드웨어와 접점의 예시; E=R: 보안 통제 요구 없음
+A,S078,NIST IR 8473 (October 2023),DS-6 | XFC/EVSE,Table 10; DS-6 | XFC/EVSE,,V,M,CS,NONE,FW,S,N,N,N,,I,o=FW: 둘째 통제는 침해 알림(LOG)
+A,S079,NIST IR 8473 (October 2023),IP-12 | XFC/EVSE,Table 11 (Protect); IP-12 | XFC/EVSE,,V,N,ORG,NONE,OTH,C,N,N,N,,R,o=OTH: 적용 시스템의 예시; E=R: 보안 통제 요구 없음
+A,S080,NIST IR 8473 (October 2023),IP-3 | Utility/Building Management System,Table 11 (Protect); IP-3 | Utility/Building Management System,,V,N,ORG,NONE,OTH,C,N,N,N,,R,o=OTH: 적용 시스템의 예시; E=R: 보안 통제 요구 없음
+A,S081,NIST IR 8473 (October 2023),IP-5 | XFC/EVSE,Table 11 (Protect); IP-5 | XFC/EVSE,,V,N,ORG,NONE,OTH,C,N,N,N,,R,o=OTH: 안전 상태·물리 표시의 예시; E=R: 보안 통제 요구 없음
+A,S082,NIST IR 8473 (October 2023),PT-2 | EV,Table 13 (Protect); PT-2 | EV,,V,N,ORG,NONE,OTH,C,N,N,N,,R,o=OTH: 이동식 매체 접점의 예시; E=R: 보안 통제 요구 없음
+A,S083,NIST IR 8473 (October 2023),PT-4 | Utility/Building Management System,Table 13; PT-4 | Utility/Building Management System,,V,M,UTIL,ANY,CHAN,D,N,N,N,,I,"E=I: D와 망설임, 통신 상대가 특정되지 않음"
+A,S084,ENISA Good Practices for Security of Smart Cars (November 2019),OP-05,"security measure OP-05, PDF page 30",,V,G,ORG,NONE,PROC,C,N,N,N,,I,
+A,S085,ENISA Good Practices for Security of Smart Cars (November 2019),OP-07,"security measure OP-07, PDF page 31",,V,G,ORG,NONE,PROC,C,N,N,N,,I,
+A,S086,ENISA Good Practices for Security of Smart Cars (November 2019),OP-11,"security measure OP-11, PDF page 31",,V,R,ORG,NONE,PROC,C,N,N,N,,I,
+A,S087,ENISA Good Practices for Security of Smart Cars (November 2019),OP-12,"security measure OP-12, PDF page 31",,V,R,ORG,NONE,PROC,C,N,N,N,,I,
+A,S088,ENISA Good Practices for Security of Smart Cars (November 2019),OP-14,"security measure OP-14, PDF page 31",,V,G,ORG,NONE,PROC,C,N,N,N,,I,
+A,S089,ENISA Good Practices for Security of Smart Cars (November 2019),PS-04,"security measure PS-04, PDF page 29",,V,G,ORG,NONE,PROC,C,N,N,N,,I,
+A,S090,ENISA Good Practices for Security of Smart Cars (November 2019),PS-08,"security measure PS-08, PDF page 29",,V,G,ORG,NONE,PROC,C,N,N,N,,I,
+A,S091,ENISA Good Practices for Security of Smart Cars (November 2019),PS-15,"security measure PS-15, PDF page 30",,V,G,ORG,NONE,PROC,C,N,N,N,,I,
+A,S092,ENISA Good Practices for Security of Smart Cars (November 2019),TM-04,"security measure TM-04, PDF page 32",,V,G,EVI,NONE,DATA,S,N,N,N,,I,"E=I: D와 망설임, 유입 정보의 상대가 특정되지 않음"
+A,S093,ENISA Good Practices for Security of Smart Cars (November 2019),TM-05,"security measure TM-05, PDF page 32",,V,G,ORG,NONE,PROC,C,N,N,N,,I,
+A,S094,ENISA Good Practices for Security of Smart Cars (November 2019),TM-07,"security measure TM-07, PDF page 32",,V,G,EVI,NONE,CHAN,S,N,N,N,,I,
+A,S095,ENISA Good Practices for Security of Smart Cars (November 2019),TM-11,"security measure TM-11, PDF page 32",,V,G,EVI,ANY,AVL,D,N,N,Y,,I,f=Y: 무선 비컨과 반복 메시지
+A,S096,ENISA Good Practices for Security of Smart Cars (November 2019),TM-13,"security measure TM-13, PDF page 32",,V,G,EVI,ANY,CHAN,D,N,N,N,,I,"E=I: D와 망설임, 패킷 필터링 상대가 특정되지 않음"
+A,S097,ENISA Good Practices for Security of Smart Cars (November 2019),TM-33,"security measure TM-33, PDF page 33",,V,G,EMSP,NONE,ACC,S,N,N,N,,I,o=ACC: 둘째 통제는 물리 보안(PHYS)과 내부망 보호(CHAN)
+A,S098,ENISA Good Practices for Security of Smart Cars (November 2019),TM-46,"security measure TM-46, PDF page 34",,V,G,EVI,NONE,DATA,S,N,N,N,,I,
+A,S099,IEC 62443-3-3:2013 (+COR1:2014),SR 1.12,"Clause 5.14 (SR 1.12), printed page 34",,V,S,GEN,NONE,ACC,C,N,Y,N,,I,s=Y: 사용자 인증 전
+A,S100,IEC 62443-3-3:2013 (+COR1:2014),SR 1.4,"Clause 5.6 (SR 1.4), printed page 28",,V,S,GEN,NONE,ACC,C,N,N,N,,I,
+A,S101,IEC 62443-3-3:2013 (+COR1:2014),SR 1.9,"Clause 5.11 (SR 1.9), printed page 32",,V,S,GEN,NONE,CRED,C,N,Y,N,,I,s=Y: 공개키 인증을 사용하는 경우
+A,S102,IEC 62443-3-3:2013 (+COR1:2014),SR 2.11,"Clause 6.13 (SR 2.11), printed page 43",,V,S,GEN,NONE,LOG,C,N,N,N,,I,
+A,S103,IEC 62443-3-3:2013 (+COR1:2014),SR 2.2,"Clause 6.4 (SR 2.2), printed page 37",,V,S,GEN,NONE,ACC,C,N,N,Y,,I,f=Y: 무선 연결
+A,S104,IEC 62443-3-3:2013 (+COR1:2014),SR 2.4,"Clause 6.6 (SR 2.4), printed page 39",,V,S,GEN,NONE,ACC,C,N,N,Y,,I,f=Y: 모바일 코드
+A,S105,IEC 62443-3-3:2013 (+COR1:2014),SR 2.6,"Clause 6.8 (SR 2.6), printed page 40",,V,S,GEN,NONE,CHAN,C,N,Y,N,,I,s=Y: 원격 세션이 일정 시간 비활성인 경우
+A,S106,IEC 62443-3-3:2013 (+COR1:2014),SR 3.4,"Clause 7.6 (SR 3.4), printed page 48",,V,S,GEN,NONE,FW,C,N,N,N,,I,o=FW: 둘째 통제는 무단 변경 기록·보고(LOG)
+A,S107,IEC 62443-3-3:2013 (+COR1:2014),SR 3.7,"Clause 7.9 (SR 3.7), printed page 50",,V,S,GEN,NONE,AVL,C,N,Y,N,,I,s=Y: 오류 상태가 발생한 경우
+A,S108,IEC 62443-3-3:2013 (+COR1:2014),SR 7.1,"Clause 11.3 (SR 7.1), printed page 62",,V,S,GEN,NONE,AVL,C,N,Y,N,,I,s=Y: 서비스 거부 사건이 발생한 경우
+A,S109,IEC 62443-3-3:2013 (+COR1:2014),SR 7.3,"Clause 11.5 (SR 7.3), printed page 63",,V,S,GEN,NONE,AVL,C,N,N,N,,I,
+A,S110,IEC 62443-3-3:2013 (+COR1:2014),SR 7.6,"Clause 11.8 (SR 7.6), printed page 64",,V,S,GEN,NONE,CONF,C,N,N,N,,I,
+B,T01,"OCPP 2.0.1 Edition 4, Part 1 - Architecture & Topology (2025-12-03)",8.5 DSO control signals to CSMS,printed page 16 (PDF page 18),A1,V,N,ORG,NONE,OTH,C,N,N,N,Y,R,o=OTH: 제어 신호의 경로; E=R: 요청 권한 통제 없이 경계만 서술
+B,T02,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.313,printed page 21 (PDF page 31),A1,V,S,CS,CSMS,CHAN,D,Y,N,N,N,I,p=Y: Security Profile 2 표 행; a=N: DSO 요청 권한과 다른 구간
+B,T03,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.416,printed page 24 (PDF page 34),A1,V,S,CS,CSMS,CHAN,D,Y,N,N,N,I,p=Y: Security Profile 3 표 행; a=N: DSO 요청 권한과 다른 구간
+B,T04,"OCPP 2.0.1 Edition 4, Part 1 - Architecture & Topology (2025-12-03)",8.6 Parallel control by CSMS and EMS,printed pages 16-17 (PDF pages 18-19),A2,V,R,CS,UTIL,MSG,D,N,N,Y,Y,R,f=Y: 현장 EMS 병렬 제어; E=R: EMS 권한 확인은 없음
+B,T05,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)","K. Smart Charging, 3.2 Charging profile purposes",printed page 241 (PDF page 251),A2,V,S,CSMS,CS,MSG,D,N,Y,Y,N,R,"s=Y: 내부 부하 분산의 충전 프로파일인 경우; f=Y: Smart Charging; m=S: shall과 may 혼재, 강한 쪽; a=N: EMS 권한 판단과 대상이 다름"
+B,T06,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)","K. Smart Charging, 3.4-3.5 Stacking / Combining charging profile purposes",printed pages 241-242 (PDF pages 251-252),A2,V,M,CS,NONE,MSG,S,N,Y,Y,N,R,s=Y: 여러 유효 프로파일을 합성하는 경우; f=Y: Smart Charging; m=M: 허용 표현과 무조동사 규칙 혼재; a=N: EMS 권한 판단과 대상이 다름
+B,T07,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)","K. Smart Charging, 4, Table 93, SC.01",printed page 246 (PDF page 256),A2,V,S,CS,NONE,MSG,S,N,Y,Y,N,R,s=Y: 여러 출처의 한도를 합성하는 경우; f=Y: Smart Charging; a=N: EMS 권한 판단과 대상이 다름
+B,T08,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",K01.FR.22,printed page 249 (PDF page 259),A2,V,S,CSMS,CS,MSG,D,N,N,Y,N,R,f=Y: 외부 충전 제약 프로파일; a=N: CSMS 설정 제한으로 EMS 권한 판단과 다름
+B,T09,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.313,printed page 21 (PDF page 31),A4,V,S,CS,CSMS,CHAN,D,Y,N,N,C,D,p=Y: Security Profile 2 표 행; a=C: 프로파일 2 사용 시
+B,T10,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.416,printed page 24 (PDF page 34),A4,V,S,CS,CSMS,CHAN,D,Y,N,N,C,D,p=Y: Security Profile 3 표 행; a=C: 프로파일 3 사용 시
+B,T11,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.005,printed page 18 (PDF page 28),A4,V,S,CS,NONE,CONF,S,Y,Y,N,C,I,"p=Y: 보안 프로파일 3에서 2로 하향; s=Y: 허용 변수가 true인 경우; m=S: shall과 권고 혼재, 강한 쪽; a=C: 허용 설정이 적용될 때"
+B,T12,OCPP 2.0.1 Part 2 - Appendices v1.5 (2025-12-03),3.1.15 SecurityCtrlr: AllowSecurityProfileDowngrade,printed page 11 (PDF page 13),A4,V,G,CS,NONE,CONF,S,Y,Y,N,C,I,"p=Y: 보안 프로파일 3에서 2로 하향; s=Y: 허용 변수가 구현·설정된 경우; a=C: 허용 설정이 적용될 때; m=G: N과 망설임, 하향 금지 지침 포함"
+B,T13,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.407,printed page 24 (PDF page 34),A4,V,S,CSMS,CS,CHAN,D,Y,Y,N,C,D,p=Y: Security Profile 3 표 행; s=Y: 인증서가 무효이거나 체인이 유효하지 않은 경우; a=C: 그 인증서 오류가 생긴 경우
+B,T14,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.408,printed page 24 (PDF page 34),A4,V,R,CSMS,NONE,LOG,S,Y,Y,N,N,I,p=Y: Security Profile 3 표 행; s=Y: A00.FR.407 또는 A00.FR.429가 성립한 경우; a=N: 접속 판단이 아니라 사건 기록
+B,T15,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.429,printed page 26 (PDF page 36),A4,V,S,CSMS,CS,CHAN,D,Y,Y,N,C,D,"p=Y: Security Profile 3 표 행; s=Y: 인증서 만료와 해당 충전기 명시적 허용 설정; m=S: may와 shall 혼재, 강한 쪽; a=C: 만료·명시적 허용 조건에서"
+B,T16,"OCPP 2.0.1 Edition 4, Part 2 - Specification (2025-12-03)",A00.FR.430,printed page 26 (PDF page 36),A4,V,R,CS,CSMS,CHAN,D,Y,Y,N,C,R,p=Y: Security Profile 3 표 행; s=Y: 인증서가 만료된 경우; a=C: 만료 상태에서; E=R: CSMS 접속 결정의 통제는 이 행에 없음

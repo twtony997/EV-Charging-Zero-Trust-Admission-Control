@@ -1,0 +1,46 @@
+﻿run,id,component,tls_version,cipher,n,median_ms,p95_ms,p99_ms,mean_ms,max_ms
+1,mtls_tls13,"mTLS handshake, new TCP connection (TLS 1.3)",TLSv1.3,TLS_AES_256_GCM_SHA384,300,1.9475,2.22297,2.3297059999999994,1.9844830000000002,2.434
+1,mtls_tls12,"mTLS handshake, new TCP connection (TLS 1.2)",TLSv1.2,ECDHE-ECDSA-AES256-GCM-SHA384,300,2.9175500000000003,3.297905,3.40468,2.960617333333333,3.5012
+1,ocpp_session,OCPP session establishment: TCP + mTLS + WebSocket upgrade,,,100,4.205299999999999,4.74141,5.055384000000001,4.258352,5.2122
+1,boot_notification,BootNotification round trip on a new session,,,100,1.3806500000000002,1.7700149999999994,2.573627000000019,1.4694649999999998,6.3482
+1,ocsp_roundtrip,"OCSP query round trip (HTTP, keep-alive, nonce)",,,1000,0.4512,0.59282,0.6796349999999999,0.4722077,1.237
+1,ocsp_verify_online,"OCSP response verification (online, with nonce)",,,1000,0.14825,0.185915,0.2539739999999999,0.15463719999999997,0.6895
+1,ocsp_verify_staple,Stapled OCSP response verification (no network),,,1000,0.0873,0.12352999999999997,0.20072499999999996,0.0932238,0.392
+1,ocsp_service,OCSP responder service time (build and sign response),,,1001,0.1325,0.1737,0.2104,0.13797272727272727,0.2772
+1,pe_decision,PE decision with grant issuance (inside the PE process),,,26400,0.2711,0.34410499999999994,0.4000009999999999,0.2765207007575758,7.8033
+2,mtls_tls13,"mTLS handshake, new TCP connection (TLS 1.3)",TLSv1.3,TLS_AES_256_GCM_SHA384,300,1.97635,2.26487,2.4247099999999997,2.008697666666667,2.4719
+2,mtls_tls12,"mTLS handshake, new TCP connection (TLS 1.2)",TLSv1.2,ECDHE-ECDSA-AES256-GCM-SHA384,300,2.9614000000000003,3.3180050000000003,3.4640999999999993,3.008479666666666,3.5534
+2,ocpp_session,OCPP session establishment: TCP + mTLS + WebSocket upgrade,,,100,4.3584499999999995,4.826085,4.915053000000005,4.390963,5.7816
+2,boot_notification,BootNotification round trip on a new session,,,100,1.43895,1.7593949999999998,2.322617000000001,1.460818,2.5817
+2,ocsp_roundtrip,"OCSP query round trip (HTTP, keep-alive, nonce)",,,1000,0.46665,0.6272449999999999,0.849408,0.488087,1.1478
+2,ocsp_verify_online,"OCSP response verification (online, with nonce)",,,1000,0.1499,0.19231499999999999,0.27033999999999997,0.15571660000000004,0.3738
+2,ocsp_verify_staple,Stapled OCSP response verification (no network),,,1000,0.0871,0.12472499999999999,0.17390799999999998,0.0926597,0.2686
+2,ocsp_service,OCSP responder service time (build and sign response),,,1001,0.1361,0.1791,0.26,0.142175024975025,0.3193
+2,pe_decision,PE decision with grant issuance (inside the PE process),,,26400,0.26865,0.348,0.4078,0.27316351515151516,7.1476
+3,mtls_tls13,"mTLS handshake, new TCP connection (TLS 1.3)",TLSv1.3,TLS_AES_256_GCM_SHA384,300,1.9346,2.181455,2.300405,1.9634836666666668,2.4094
+3,mtls_tls12,"mTLS handshake, new TCP connection (TLS 1.2)",TLSv1.2,ECDHE-ECDSA-AES256-GCM-SHA384,300,2.9486499999999998,3.30038,3.4207509999999997,2.994387,3.4702
+3,ocpp_session,OCPP session establishment: TCP + mTLS + WebSocket upgrade,,,100,4.1949000000000005,4.687535,5.198425000000001,4.2495069999999995,5.4484
+3,boot_notification,BootNotification round trip on a new session,,,100,1.384,1.68201,2.096762000000001,1.4105240000000001,2.2712
+3,ocsp_roundtrip,"OCSP query round trip (HTTP, keep-alive, nonce)",,,1000,0.44389999999999996,0.5465099999999999,0.613614,0.4558761,1.1519
+3,ocsp_verify_online,"OCSP response verification (online, with nonce)",,,1000,0.14415,0.17322999999999997,0.197011,0.148203,0.437
+3,ocsp_verify_staple,Stapled OCSP response verification (no network),,,1000,0.08715,0.12160499999999991,0.172801,0.09249729999999999,0.3896
+3,ocsp_service,OCSP responder service time (build and sign response),,,1001,0.1296,0.1652,0.1939,0.13406733266733267,0.2564
+3,pe_decision,PE decision with grant issuance (inside the PE process),,,26400,0.2687,0.3425,0.39740099999999984,0.272724321969697,7.1306
+4,mtls_tls13,"mTLS handshake, new TCP connection (TLS 1.3)",TLSv1.3,TLS_AES_256_GCM_SHA384,300,2.1048999999999998,2.3067,2.392877,2.111925333333333,2.4664
+4,mtls_tls12,"mTLS handshake, new TCP connection (TLS 1.2)",TLSv1.2,ECDHE-ECDSA-AES256-GCM-SHA384,300,3.14685,3.421045,3.478301,3.1327366666666663,3.8
+4,ocpp_session,OCPP session establishment: TCP + mTLS + WebSocket upgrade,,,100,4.2623,4.683975,4.902639000000001,4.251264000000001,4.9956
+4,boot_notification,BootNotification round trip on a new session,,,100,1.36345,1.6348799999999999,2.3784550000000007,1.4000430000000004,2.5126
+4,ocsp_roundtrip,"OCSP query round trip (HTTP, keep-alive, nonce)",,,1000,0.46355,0.5880549999999999,0.6598969999999997,0.4771899,1.1142
+4,ocsp_verify_online,"OCSP response verification (online, with nonce)",,,1000,0.15175,0.18330999999999997,0.21886299999999995,0.1550111,0.3572
+4,ocsp_verify_staple,Stapled OCSP response verification (no network),,,1000,0.088,0.10834499999999996,0.15064299999999986,0.0920335,0.2637
+4,ocsp_service,OCSP responder service time (build and sign response),,,1001,0.1353,0.17,0.1994,0.1386978021978022,0.465
+4,pe_decision,PE decision with grant issuance (inside the PE process),,,26400,0.2651,0.3434,0.4052,0.2704153143939394,7.642
+5,mtls_tls13,"mTLS handshake, new TCP connection (TLS 1.3)",TLSv1.3,TLS_AES_256_GCM_SHA384,300,2.09795,2.259365,2.331495,2.1100186666666674,2.6247
+5,mtls_tls12,"mTLS handshake, new TCP connection (TLS 1.2)",TLSv1.2,ECDHE-ECDSA-AES256-GCM-SHA384,300,3.0814500000000002,3.2809700000000004,3.345618,3.082072666666667,3.5721
+5,ocpp_session,OCPP session establishment: TCP + mTLS + WebSocket upgrade,,,100,4.44195,4.8502,5.276670000000002,4.481138,5.7489
+5,boot_notification,BootNotification round trip on a new session,,,100,1.4917,1.7368549999999998,2.3297170000000014,1.5267599999999997,2.5987
+5,ocsp_roundtrip,"OCSP query round trip (HTTP, keep-alive, nonce)",,,1000,0.4778,0.5836549999999999,0.6295,0.4870091,1.1775
+5,ocsp_verify_online,"OCSP response verification (online, with nonce)",,,1000,0.1582,0.182805,0.198307,0.1601514,0.399
+5,ocsp_verify_staple,Stapled OCSP response verification (no network),,,1000,0.0895,0.10751,0.1484,0.0927912,0.2645
+5,ocsp_service,OCSP responder service time (build and sign response),,,1001,0.1395,0.1682,0.1869,0.14204265734265736,0.2677
+5,pe_decision,PE decision with grant issuance (inside the PE process),,,26400,0.2704,0.3543,0.4257019999999997,0.27916629924242425,38.4786

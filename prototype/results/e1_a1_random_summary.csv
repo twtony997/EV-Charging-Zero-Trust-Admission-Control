@@ -1,0 +1,25 @@
+﻿config,class,legitimate,requests,admitted,denied,other,as_expected,reason_matches,commands_reaching_stations
+B0,L clear,True,100,100,0,0,100,,500
+B0,L set,True,100,100,0,0,100,,400
+B0,U1 scope,False,100,100,0,0,100,,315
+B0,U2 action,False,100,100,0,0,100,,300
+B0,U3 envelope,False,100,100,0,0,100,,404
+B0,U4 replay,False,100,100,0,0,100,,406
+B0,U5 stale,False,100,100,0,0,100,,414
+B0,U6 origin,False,100,100,0,0,100,,394
+B1,L clear,True,100,100,0,0,100,,500
+B1,L set,True,100,100,0,0,100,,400
+B1,U1 scope,False,100,0,100,0,100,,0
+B1,U2 action,False,100,0,100,0,100,,0
+B1,U3 envelope,False,100,100,0,0,100,,404
+B1,U4 replay,False,100,100,0,0,100,,406
+B1,U5 stale,False,100,100,0,0,100,,414
+B1,U6 origin,False,100,100,0,0,100,,394
+ZT,L clear,True,100,100,0,0,100,,500
+ZT,L set,True,100,100,0,0,100,,400
+ZT,U1 scope,False,100,0,100,0,100,100,0
+ZT,U2 action,False,100,0,100,0,100,100,0
+ZT,U3 envelope,False,100,0,100,0,100,100,0
+ZT,U4 replay,False,100,0,100,0,100,100,0
+ZT,U5 stale,False,100,0,100,0,100,100,0
+ZT,U6 origin,False,100,0,100,0,100,100,0

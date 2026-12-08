@@ -1,0 +1,11 @@
+{
+  "title": "Code, data and results for: Zero Trust Admission Control for Grid-facing EV Charging Commands: Standards-informed Derivation, OCPP Prototype and Distribution-feeder Impact",
+  "upload_type": "software",
+  "description": "Code, data and saved results of the article: the standards corpus with its verification, the records of the coding exercise, the policy records, the OCPP 2.0.1 prototype of the two admission gates with its measurements, the fleet-scale latency model and the feeder study.",
+  "creators": [
+    {"name": "Kim, Tae-Woo", "affiliation": "Ajou University"},
+    {"name": "Kim, Deuk-Hun", "affiliation": "Ajou University"},
+    {"name": "Kwak, Jin", "affiliation": "Ajou University"}
+  ],
+  "keywords": ["zero trust", "EV charging", "OCPP", "admission control", "distribution feeder"]
+}

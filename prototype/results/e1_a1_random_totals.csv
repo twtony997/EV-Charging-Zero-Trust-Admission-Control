@@ -1,0 +1,4 @@
+﻿config,unauthorized_requests,unauthorized_admitted,unauthorized_denied,legitimate_requests,legitimate_admitted,legitimate_denied
+B0,600,600,0,200,200,0
+B1,600,400,200,200,200,0
+ZT,600,0,600,200,200,0

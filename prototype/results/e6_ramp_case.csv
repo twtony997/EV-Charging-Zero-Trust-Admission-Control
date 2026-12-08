@@ -1,0 +1,9 @@
+﻿validity_s,group,request_after_kill_s,request_outcome,request_reasons,target_kw,event,step,after_request_s,from_kw,to_kw,pending,reason,station_limit_kw
+30.0,GA-7,10.0,admitted,[],75.0,step,1,0.26,200.0,150.0,True,,30.0
+30.0,GA-7,10.0,admitted,[],75.0,stopped,1,60.01,,150.0,,pre-authorization no longer valid,
+300.0,GA-7,10.0,admitted,[],75.0,step,1,0.01,200.0,150.0,True,,30.0
+300.0,GA-7,10.0,admitted,[],75.0,step,2,60.02,150.0,100.0,True,,20.0
+300.0,GA-7,10.0,admitted,[],75.0,step,3,120.01,100.0,75.0,False,,15.0
+1800.0,GA-7,10.0,admitted,[],75.0,step,1,0.02,200.0,150.0,True,,30.0
+1800.0,GA-7,10.0,admitted,[],75.0,step,2,60.02,150.0,100.0,True,,20.0
+1800.0,GA-7,10.0,admitted,[],75.0,step,3,120.01,100.0,75.0,False,,15.0

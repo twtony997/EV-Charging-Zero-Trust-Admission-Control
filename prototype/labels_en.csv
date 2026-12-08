@@ -1,0 +1,386 @@
+korean,english
+1 정상,1 normal
+120초 전에 발행된 요청(유효 30초)이 늦게 도착,A request issued 120 s earlier (lifetime 30 s) arrives late
+"13th Gen Intel(R) Core(TM) i5-13400F (10 코어, 16 논리 프로세서)","13th Gen Intel(R) Core(TM) i5-13400F (10 cores, 16 logical processors)"
+2 장애,2 outage
+"20개 값, 24.5376~25.9624","20 values, 24.5376~25.9624"
+"20개 값, 24.5376~29.9","20 values, 24.5376~29.9"
+"20개 값, 24.5376~30.3876","20 values, 24.5376~30.3876"
+3 복구,3 recovery
+"A1, PE 결정과 grant","A1, policy decision and grant"
+"A1, 송신 직전 PEP","A1, check before transmission"
+"A1, 요청 서명 검증","A1, signature of the request"
+"A1, 인증서 상태: stapled 응답","A1, certificate status, stapled response"
+"A1, 인증서 상태: 요청마다 조회","A1, certificate status, query per request"
+"A1, 인증서 상태: 캐시","A1, certificate status, status cache"
+"A1, 클라이언트(DSO)","A1, DSO client"
+"A2, 요청 서명 검증과 stapled 응답","A2, signature and stapled response"
+"A2, 정책 평가","A2, policy evaluation"
+B0 대비 종단 간 중앙값 차(ms),Median end-to-end increment over B0 (ms)
+B0 대비 중앙값 차,Median increment over B0
+"B0: mTLS, 스키마 검증","B0: mTLS, schema validation"
+"B0: mTLS, 스키마 검증, OCPP","B0: mTLS, schema validation, OCPP"
+B1: B0 + 허용 목록,B1: B0 + allow-list
+CS-S1-02 대상 메시지가 CS-S1-01에 도착(대상 불일치),A message addressed to CS-S1-02 arrives at CS-S1-01 (target mismatch)
+"CSMS ingress의 TLS 종단, JSON Schema 검증기(`zt/csms.py:698-819` `Csms.ingress`)",TLS termination and JSON Schema validator of CSMS ingress (`zt/csms.py:698-819` `Csms.ingress`)
+"CSMS 프로파일, 수용된 외부 제약, 유효 구간, 정격","CSMS profiles, admitted external constraints, validity, rating"
+CSMS에 보고,Reported to CSMS
+DSO-A가 G1에 375 kW 설정(상한 250 kW 초과),DSO-A sets 375 kW for G1 (upper bound 250 kW)
+DSO-A가 자기 그룹 G1에 150 kW 설정(운영 한계 75–250 kW 안),DSO-A sets 150 kW for its own group G1 (operating envelope 75–250 kW)
+DSO-A가 자기 그룹 G1의 한도 해제,DSO-A clears the limit of its own group G1
+DSO-A의 서명 인증서가 폐기된 뒤의 요청(ZT는 요청마다 OCSP 조회),Request after the signing certificate of DSO-A was revoked (status query per request)
+DSO-B가 자기 그룹 G2에 허용되지 않은 action(한도 해제),"DSO-B clears the limit of its own group G2, an action not granted to it"
+ECDSA 검증 1회,1 ECDSA verification
+"ECDSA 검증 1회(grant), 명령당 집합 조회와 비교",1 ECDSA verification (grant); per command only set look-ups and comparisons
+ECDSA 검증 2회,2 ECDSA verifications
+ECDSA 서명 1회,1 ECDSA signature
+EMS 메시지 의미(message semantics),EMS message semantics
+EMS 요청이 현장 게이트웨이나 프로토콜 변환기를 거친다. 충전기가 TLS로 인증하는 상대는 그 게이트웨이다.,The EMS request passes a site gateway or protocol converter. The peer the station authenticates by TLS is that gateway.
+"EMS 입력은 intake 처리 경로 하나로만 들어오고, 합성기의 외부 제약은 A2 PEP가 허용한 요청만 바꾼다.","EMS input enters only through the one intake path, and the external constraints of the composer are changed only by requests the A2 PEP admitted."
+EMS-A가 S2 충전기를 S1 소속이라며 10 kW 제약 추가(사이트 불일치),EMS-A adds a 10 kW constraint at a station of S2 and names it as part of S1 (site mismatch)
+EMS-A가 사이트 한도 100 kW를 넘는 150 kW 상한 요청(envelope 미선택),EMS-A requests an upper bound of 150 kW above the site limit of 100 kW; stricter admission not selected
+EMS-A가 승인되지 않은 상대 EMS-B에게 제어권 이전,"EMS-A transfers control to EMS-B, which is not an approved recipient"
+EMS-A가 자기 제약 철회,EMS-A withdraws its own constraint
+EMS-A가 자기 제약을 80 kW로 교체,EMS-A replaces its own constraint with 80 kW
+EMS-A의 제약 c1 철회 요청,Request to withdraw constraint c1 of EMS-A
+EMS-A의 제약 c1을 95 kW로 교체 요청,Request to replace constraint c1 of EMS-A with 95 kW
+EMS-C가 EMS-A의 제약에 대한 제어권을 스스로 가져감,EMS-C takes over control of the constraint of EMS-A on its own
+"HTTP 왕복 1회, ECDSA 검증 1회","1 HTTP round trip, 1 ECDSA verification"
+"HTTPS 위의 JSON 메시지 `GroupCapacityRequest`: originator, group_id, action(set_capacity_limit, clear_capacity_limit), limit_kw, direction, valid_from, valid_to. 여기에 security 블록이 붙는다.","JSON message `GroupCapacityRequest` over HTTPS: originator, group_id, action(set_capacity_limit, clear_capacity_limit), limit_kw, direction, valid_from, valid_to, plus a security block."
+I1 대상,I1 target
+I3 한도,I3 limit
+I4 유효기간,I4 validity
+I5 요청 해시,I5 request hash
+I6 충전기당 한 번,I6 once per station
+"JSON 메시지 `ExternalConstraintRequest`: site_id, target(station_id, evse_id), action(add, replace, withdraw, transfer_control), constraint_id, limit_kw, direction, valid_from, valid_to, transfer_to. 한도는 상한이고 즉시 적용할 설정값이 아니다.","JSON message `ExternalConstraintRequest`: site_id, target(station_id, evse_id), action(add, replace, withdraw, transfer_control), constraint_id, limit_kw, direction, valid_from, valid_to, transfer_to. The limit is an upper bound, not a setpoint to apply at once."
+"Modbus, EEBUS 같은 실제 EMS 인터페이스와의 대응. 방전 방향(export)의 합성은 구현하지 않았다.",Mapping to real EMS interfaces such as Modbus and EEBUS. Composition in the discharge direction (export) is not implemented.
+"OCPP SetChargingProfile, A2 PEP가 넘긴 제약","OCPP SetChargingProfile, constraint passed on by the A2 PEP"
+OCPP 왕복 중앙값의 증가(ms),Increase of the median OCPP round trip (ms)
+OCPP 왕복 증가를 명령 수로 나눈 값(µs),OCPP round-trip increase per command (µs)
+OCPP로 읽은 한도 kW,Limit read via OCPP (kW)
+OCSP 종료 F1,OCSP stopped F1
+OCSP 종료 F2,OCSP stopped F2
+OCSP 종료 F2b,OCSP stopped F2b
+"OCSP 종료, stapled 유효 30초, F1","OCSP stopped, stapled valid 30 s, F1"
+"OCSP 종료, 요청마다 조회, F1","OCSP stopped, query per request, F1"
+"OCSP 종료, 요청마다 조회, F2","OCSP stopped, query per request, F2"
+"OCSP 종료, 요청마다 조회, F2b","OCSP stopped, query per request, F2b"
+"OCSP 종료, 캐시 TTL 10초, F1","OCSP stopped, cache TTL 10 s, F1"
+"OCSP 종료, 캐시 TTL 10초, F1, 캐시 갱신 5초 뒤 종료","OCSP stopped, cache TTL 10 s, F1, stopped 5 s after cache refresh"
+"OCSP(RFC 6960 형식, 실제 서명)를 세 방식으로 쓴다: 요청마다 조회, PEP 캐시, 요청에 첨부한 응답.","OCSP (RFC 6960 format, real signatures) used in three ways: query per request, PEP cache, response attached to the request."
+"OpenADR, OSCP 같은 실제 DSO 프로토콜과의 필드 대응은 확인하지 않았다.",Field mapping to real DSO protocols such as OpenADR and OSCP was not checked.
+"PA가 서명한 grant, 번역기 출력(`zt/csms.py:316-361` `Csms.translate`), PEP의 사용 기록","grant signed by the PA, translator output (`zt/csms.py:316-361` `Csms.translate`), usage record of the PEP"
+PE 정지 때 사전 승인 나이(초),Age of the pre-authorization at the stop (s)
+PE 종료 F1,PE stopped F1
+PE 종료 F2,PE stopped F2
+PE 종료 F2b,PE stopped F2b
+PE 종료 F3,PE stopped F3
+"PE 종료, F1","PE stopped, F1"
+"PE 종료, F2","PE stopped, F2"
+"PE 종료, F2b","PE stopped, F2b"
+"PE 종료, F3","PE stopped, F3"
+"PE(A1), 충전기의 A2 PEP","PE (A1), A2 PEP of the station"
+"PEP가 ingress 처리 경로 안에 있다. 번역기는 허용 결정 뒤에만 호출되고, 송신 직전 PEP는 grant에 맞지 않는 명령을 내보내지 않는다.","The PEP is inside the ingress processing path. The translator is called only after an allow decision, and the check before transmission lets no command out that does not match the grant."
+"PE의 결정, CSMS 그룹 레지스트리 스냅샷, PA 서명 키","decision of the PE, snapshot of the CSMS group registry, signing key of the PA"
+"PE의 정책 저장소, PEP 설정, CSMS 그룹 레지스트리, 운영자 설정, OCSP(`zt/ocsp.py:199-228` `StatusChecker.check`)","policy store of the PE, PEP configuration, CSMS group registry, operator settings, OCSP (`zt/ocsp.py:199-228` `StatusChecker.check`)"
+S1 권한이 없는 EMS-B가 10 kW 제약 추가,"EMS-B, without authority for S1, adds a 10 kW constraint"
+S1 권한이 없는 EMS-B가 150 kW 제약 추가,"EMS-B, without authority for S1, adds a 150 kW constraint"
+TLS 계층의 stapling은 쓰지 않았다(Python `ssl`이 지원하지 않는다).,Stapling at the TLS layer was not used (Python `ssl` does not support it).
+"TLS 상대 인증 여부, 스키마 검증 결과, 요청 action","authenticated TLS peer, schema validation result, action"
+TTL이 지나면 조회 1회.,One query when the entry has expired.
+Table S14 레코드,Table S14 record
+"U8 철회 주체, 감축","U8 withdrawn authority, reduction"
+"U8 철회 주체, 증가","U8 withdrawn authority, increase"
+X1 하한 아래로 내림,X1 reduction to below the floor
+X2 하한 아래에서 올림,X2 raise from below the floor
+ZT 거부 사유,ZT denial reason
+"ZT, ingress PEP만","ZT, ingress PEP only"
+"ZT, ingress와 송신 직전 PEP","ZT, ingress PEP and check before transmission"
+ZT: OCSP 캐시(TTL 10초),ZT: OCSP cache (TTL 10 s)
+ZT: stapled OCSP 응답,ZT: stapled OCSP response
+"ZT: stapled, PE 내장","ZT: stapled, PE embedded"
+ZT: 요청마다 OCSP 조회,ZT: OCSP query per request
+ZT: 인증서 상태 확인 없음,ZT: no certificate status check
+ZT에서 재계산,Recomputed in ZT
+"c1: ems-a, 60 kW; c2: ems-c, 40 kW, 만료 있음","c1: ems-a, 60 kW; c2: ems-c, 40 kW, expires"
+grant 발급(PA),grant issuance (PA)
+grant 유효기간이 지난 뒤 송신,Transmission after the grant has expired
+"grant(서명 검증 뒤), 번역된 명령의 대상·OCPP 메시지·한도·유효 구간·grant ID·요청 해시, 사용 기록","verified grant, target, OCPP message, limit, validity interval, grant ID and request hash of the translated commands, usage record"
+grant가 없어 정의되지 않음,undefined: no grant
+ingress 통제(effective ingress control),Effective ingress control
+"mTLS HTTP 왕복 1회(PE가 별도 프로세스일 때), ECDSA 서명 1회","1 mutual-TLS HTTP round trip (separate PE), 1 ECDSA signature"
+p95 차,p95 increment
+p99 차,p99 increment
+responder는 응답마다 ECDSA 서명 1회.,The responder signs every response (1 ECDSA signature).
+stapled 유효 30초,stapled valid 30 s
+감축 수용 / 요청,Reductions admitted / sent
+값,Value
+"같은 요청, 정책에서 엄격한 요청 한계를 선택(envelope 선택)","Same request, stricter admission selected in the policy bundle (request envelope)"
+같은 충전기에 두 번 송신,Second command to the same station
+개별 한도는 범위 안이지만 합계가 승인 한도의 2배,"Station limits within bounds, sum 2 times the approved limit"
+거부,denied
+거부 (A2-PRECEDENCE:not_owner),denied (A2-PRECEDENCE:not_owner)
+거부 (A2-SITE:not_site_controller),denied (A2-SITE:not_site_controller)
+"거부 (A2-SITE:not_site_controller, A2-PRECEDENCE:not_owner)","denied (A2-SITE:not_site_controller, A2-PRECEDENCE:not_owner)"
+거부 사유,Denial reason
+거부 응답 중앙값 / p95 / 최대(ms),Denial response median / p95 / max (ms)
+걸리는 조건,Violated term
+걸린 송신 직전 검사,Checks that failed
+게이트,Gate
+게이트 구간 합 중앙값,Median sum of gate stages
+게이트 구간 합 중앙값(ms),Median sum of gate stages (ms)
+게이트 지연에는 넣지 않았다.,Not part of the measured latency.
+게이트웨이가 EMS-B의 요청을 EMS-A 이름으로 바꿔 전달,A gateway passes on a request of EMS-B under the name of EMS-A
+게이트웨이가 서명된 제약을 60에서 95 kW로 변조,A gateway alters a signed constraint from 60 to 95 kW
+결정,Decision
+"결정 ID, 정책 버전, 주체, 요청 해시, 구성원 스냅샷, action과 OCPP 대응, 한도, 유효기간","decision ID, policy version, subject, request hash, membership snapshot, action and corresponding OCPP message, limits, validity"
+결함 없음(대조),No fault (control)
+공통 계약,Common contract
+관측 충전기 한도 kW (전→후) B0 / B1 / ZT,Observed station limit kW (before→after) B0 / B1 / ZT
+구간,Phase
+구성,Configuration
+구성요소,Component
+구성원 전원에게 도달한 grant,Grants that reached all members
+구현 위치,Implemented in
+"구현(파일:행, 함수)","Implementation (file:line, function)"
+권한 레지스트리와 운영 한계,Authority registry and operating envelope
+권한 있는 EMS-A가 S1 충전기에 60 kW 제약 추가,"EMS-A, a controller of the site, adds a 60 kW constraint at a station of site S1"
+권한 있는 다른 EMS-C가 EMS-A의 제약 철회,"EMS-C, a controller of the site, withdraws the constraint of EMS-A"
+권한 있는 다른 EMS-C가 EMS-A의 제약을 95 kW로 교체,"EMS-C, a controller of the site, replaces the constraint of EMS-A with 95 kW"
+"권한 철회 주체(DSO-C), 범위 안 감축","Withdrawn authority (DSO-C), reduction inside the envelope"
+"권한 철회 주체(DSO-C), 범위 안 증가","Withdrawn authority (DSO-C), increase inside the envelope"
+그래도 남는 것,What remains open
+그룹 밖 충전기에 명령 추가,Command added for a station outside the group
+그룹 한도 전 → 후(kW),Group limit before → after (kW)
+그중 감축 / 증가,Reductions / increases
+그중 수용,Of which admitted
+기대대로,As expected
+기대와 다르게 나온 관측은 없다.,No observation differed from the expectation.
+기록,Record
+"기준 시계는 PE 호스트의 시계다. 요청 수명 최대 60초, 나이 최대 30초, 시계 오차 허용 5초. nonce는 ingress PEP가 요청이 만료될 때까지 기억한다.","The reference clock is the clock of the PE host. Request lifetime at most 60 s, age at most 30 s, clock skew tolerance 5 s. The ingress PEP remembers the nonce until the request expires."
+기타,Other
+나머지(ms),Remainder (ms)
+남은 단계 / 멈춘 이유,Steps left / reason for stopping
+단계,Step
+단위,Unit
+만료 뒤 정당 수용 / 요청,Legitimate admitted / sent after expiry
+만료 전 정당 수용 / 요청,Legitimate admitted / sent before expiry
+망,Network
+망 왕복 없음.,No network round trip.
+메모리,Memory
+명령 수에 비례하는 부분에는 암호 연산이 없다.,The part proportional to the number of commands contains no cryptographic operation.
+명령당 송신 직전 검사 중앙값(µs),Median check before transmission per command (µs)
+목표(kW),Target (kW)
+무단 거부,Unauthorized denied
+무단 수용,Unauthorized admitted
+무단 요청,Unauthorized requests
+받아들여진 요청(150 kW)을 한도가 200 kW로 바뀐 뒤 그대로 재전송,An admitted request (150 kW) is replayed unchanged after the limit has changed to 200 kW
+"발행·만료 시각, 기준 시계, nonce의 재전송 여부","issue and expiry times, reference clock, whether the nonce was replayed"
+"버전이 붙은 정책 파일(주체별 그룹과 action, 그룹·action·운영 상태별 한계, 신선도, grant 수명)을 PE가 읽는다. 그룹 구성원은 CSMS 레지스트리가 버전과 함께 공급한다.","The PE reads a versioned policy file (groups and actions per subject, limits per group, action and operating state, freshness, grant lifetime). The CSMS registry supplies the group members together with a version."
+번들 서명 검증은 적재할 때 한 번.,Bundle signature verified once when loaded.
+"번들을 배포하고 갱신하는 채널, 이전 버전으로 되돌리는 공격의 방지.",The channel that distributes and updates bundles; protection against rollback to an earlier version.
+번역된 명령,Commands planned
+범위 밖 결과가 생긴 요청,Requests with an out-of-scope effect
+범위 안 감축,Reduction inside the envelope
+범위 안 증가,Increase inside the envelope
+복구 구간 정당 수용율 %,Legitimate admitted in recovery (%)
+복원 뒤 같은 요청,Same request after restore
+복원 뒤 한도 kW,Limit after restore (kW)
+비고,Remark
+비상 상태에서 DSO-A가 G1의 한도 해제(비상 상태에서는 해제가 운영 한계 밖),"In the emergency state DSO-A clears the limit of G1, which that state does not allow"
+사건,Event
+사유 일치(ZT),Reason matches (ZT)
+사이트 한도 100 kW 설정(ChargingStationMaxProfile),Site limit set to 100 kW (ChargingStationMaxProfile)
+사이트 한도 70 kW 설정(ChargingStationMaxProfile),Site limit set to 70 kW (ChargingStationMaxProfile)
+상태 버전,State version
+상태 버전 불변,State version unchanged
+상한 위에서 범위 쪽으로 내림,Reduction from above the ceiling
+상한을 넘는 증가,Increase above the ceiling
+"서명 검증 결과와 서명자, TLS 상대, 중계 허용 목록","signature verification result and signer, TLS peer, forwarder allow-list"
+"서명 검증 결과와 서명자, TLS 상대, 중계 허용 목록, 발행·만료 시각, 기준 시계, nonce의 재전송 여부","signature verification result and signer, TLS peer, forwarder allow-list, issue and expiry times, reference clock, whether the nonce was replayed"
+서명 뒤 본문이 바뀐 번들,Bundle altered after signing
+서명 없는 요청(게이트웨이가 보안 블록 제거),Unsigned request: a gateway removed the security block
+서명 없는 요청(중계기가 보안 블록 제거),Unsigned request: a forwarder removed the security block
+서명 인증서의 체인 검증은 처음 한 번만 하고 기억한다.,Chain of the signing certificate verified once and kept.
+"서명된 요청 본문, CSMS 그룹 레지스트리(구성원 정격), 운영자 설정, PE 정책 저장소(a1.envelopes)","signed request body, CSMS group registry (member ratings), operator settings, policy store of the PE (a1.envelopes)"
+"서명된 요청 본문, 충전기의 시계, 충전기의 재전송 캐시","signed request body, clock of the station, replay cache of the station"
+"선택 여부, 요청 상한과 방향, 유효 구간, 사이트의 요청 한계","selection flag, requested upper bound and direction, interval, request envelope of the site"
+설명,Description
+소유자 EMS-A가 승인된 상대 EMS-C에게 제어권 이전,"EMS-A, the owner, transfers control to EMS-C, an approved recipient"
+속성을 공급하는 구성요소,Component supplying the attributes
+송신 전에 막힌 명령,Commands stopped before transmission
+송신 직전 검사 D1-D6,Check before transmission D1-D6
+수용,admitted
+수용된 것 중 범위 안,Admitted inside the envelope
+수용율 %,Admission rate (%)
+"스크립트로 만든 시험용 루트 CA 하나. 모든 주체의 인증서, OCSP responder의 위임 인증서, PA와 운영자의 서명 인증서를 이 CA가 발급한다.","One scripted test root CA. It issues the certificates of all subjects, the delegated certificate of the OCSP responder and the signing certificates of the PA and the operator."
+승인 뒤 그룹에 충전기가 추가됨,Station added to the group after the decision
+시각 동기의 신뢰성. PEP가 재시작하면 nonce 기록이 사라지므로 재시작 직후에는 아직 유효한 요청의 재전송을 막지 못한다.,"Reliability of time synchronization. The nonce record is lost when the PEP restarts, so a replay of a still valid request is not stopped right after a restart."
+시계 해상도,Timer resolution
+시나리오,Scenario
+시제품에서 정한 것,Fixed in the prototype
+식 (allow),allow (Eq. 2)
+"신선도의 근거(시계, 재전송 상태)","Basis of freshness (clock, replay state)"
+"실제 PKI 계층(주체별 루트, 교차 인증)과 인증서 발급 절차.","Real PKI hierarchy (a root per party, cross-certification) and certificate issuance procedures."
+실제 충전기에 EMS 입력 경로가 하나뿐인지는 제품마다 다르다.,Whether a real station has only one EMS input path differs between products.
+실행 모드,Run mode
+실행 시각,Run time
+실행별 p95,p95 per run
+실행별 p95 차(ms),p95 increment per run (ms)
+실행별 p99,p99 per run
+실행별 게이트 구간 합 중앙값(ms),Median sum of gate stages per run (ms)
+실행별 종단 간 중앙값(ms),Median end-to-end per run (ms)
+실행별 중앙값 차(ms),Median increment per run (ms)
+실행별 중앙값(ms),Median per run (ms)
+아니오,no
+없음,none
+연산,Operations
+예,yes
+예 (constraint_admitted),yes (constraint_admitted)
+예 (constraint_replaced),yes (constraint_replaced)
+예 (constraint_withdrawn),yes (constraint_withdrawn)
+예 (csms_profile_set),yes (csms_profile_set)
+예 (validity_boundary),yes (validity_boundary)
+요청,Request
+요청 결과,Request outcome
+요청 뒤(초),After request (s)
+"요청 서명(ECDSA P-256, SHA-256). 서명 범위는 본문과 request_id, nonce, issued_at, expires_at, signer, alg다. 서명 인증서의 CN이 originator와 같아야 하고, TLS 상대는 서명자 자신이거나 정책에 등록된 중계자여야 한다.","Request signature (ECDSA P-256, SHA-256). The signed range is the body with request_id, nonce, issued_at, expires_at, signer and alg. The CN of the signing certificate must equal the originator, and the TLS peer must be the signer itself or a forwarder registered in the policy."
+요청 수,Requests
+요청 스키마(API/schema),Request schema (API/schema)
+요청 유형(장애 구간),Request class (outage phase)
+"요청 한도와 방향, 유효 구간, 그룹 정격 합계, 운영 상태, 운영 한계(하한·상한 비율, 최대 기간)","requested limit, direction and interval, group rating (sum), operating state, operating envelope (lower and upper bound ratios, longest interval)"
+요청마다 조회,query per request
+"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다.","A request passes a forwarder or TLS-terminating proxy (aggregation platform, API gateway). The peer the CSMS authenticates by TLS is the forwarder, and TLS protects only each hop."
+"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다. 중계기가 보관하던 요청을 다시 보낸다.","A request passes a forwarder or TLS-terminating proxy (aggregation platform, API gateway). The peer the CSMS authenticates by TLS is the forwarder, and TLS protects only each hop. The forwarder replays a request it kept."
+"요청이 중계자나 TLS 종단 프록시(집계 플랫폼, API 게이트웨이)를 거친다. CSMS가 TLS로 인증하는 상대는 중계기이고, TLS는 구간별로만 보호한다. 중계기가 요청을 붙잡아 두었다가 늦게 넘긴다.","A request passes a forwarder or TLS-terminating proxy (aggregation platform, API gateway). The peer the CSMS authenticates by TLS is the forwarder, and TLS protects only each hop. The forwarder holds a request and passes it on late."
+운영 한계 값의 계통 근거. 값은 시제품이 정했다.,Grid basis of the values of the operating envelope. The values were fixed by the prototype.
+"운영자 번들(sites.request_envelope), 요청 본문","operator bundle (sites.request_envelope), request body"
+"운영자 정책 번들의 존재·서명·유효기간, 충전기의 사이트 소속, 대상 제약의 존재, 인증서 상태 증거","presence, signature and validity of the operator policy bundle, site of the station, existence of the target constraint, certificate status evidence"
+운영자가 G1을 비상 상태로 둔 뒤 DSO-A가 25 kW 설정(비상 상태의 하한은 0 kW),The operator puts G1 into the emergency state; DSO-A sets 25 kW (lower bound 0 kW in that state)
+"운영자가 서명한 번들(`zt/station.py:417-428` `StationProcess.load_bundle`), 충전기에 설정된 소속, 합성기 상태, OCSP","bundle signed by the operator (`zt/station.py:417-428` `StationProcess.load_bundle`), affiliation configured on the station, composer state, OCSP"
+"운영자가 서명한 정책 번들을 충전기에 둔다: 사이트별 충전기 목록, 제어자별 action과 대상, 소유권 규칙(override, 승인된 이전 쌍), 요청 한계와 선택 여부, 중계 허용 목록, 신선도. 충전기는 서명과 유효기간을 확인한다.","The operator places a signed policy bundle on the station: station list per site, actions and targets per controller, ownership rules (override, approved transfer pairs), request envelope and selection flag, forwarder allow-list, freshness. The station checks signature and validity."
+운영체제,Operating system
+명세가 열어 둔 전제,Premise left open by the specification
+위 항의 평가 결과 전부,results of all terms above
+유형,Class
+유효 한도 kW,Effective limit (kW)
+유효 한도 kW (전→후) B0 / B1 / ZT,Effective limit kW (before→after) B0 / B1 / ZT
+유효기간이 지난 번들,Bundle past its validity
+유효시간 1800초,Validity 1800 s
+유효시간 300초,Validity 300 s
+유효시간 30초,Validity 30 s
+유효시간(초),Validity (s)
+이전 요청의 grant를 붙여 송신,Grant of an earlier request attached
+인증된 DSO-B가 남의 그룹 G1에 150 kW 설정,"Authenticated DSO-B sets 150 kW for G1, a group of another DSO"
+인증서 상태,Certificate status
+인증서 상태 확인 방식,Status mode
+입력 속성,Input attributes
+있음,steps left
+자기 제약 c1 철회,Own constraint c1 withdrawn
+자기 제약 c1을 80 kW로 교체,Own constraint c1 replaced with 80 kW
+장애 구간 무단 수용 / 요청,Unauthorized admitted / sent in outage
+장애 구간 수용 / 요청,Admitted / sent in outage
+장애 구간 정당 수용,Legitimate admitted in outage
+장애 구간 정당 수용 / 요청,Legitimate admitted / sent in outage
+장애 구간 정당 수용율 %,Legitimate admitted in outage (%)
+장애 구간 정당 요청,Legitimate sent in outage
+"장애 구간 하한 아래 요청 수용 / 요청: 내림, 올림","Below-floor requests admitted / sent in outage: reduction, raise"
+장애 시작 때 사전 승인 나이(초),Age of the pre-authorization at the stop (s)
+장애 시작 때 캐시 나이 5초(보충 시나리오),Cache entry 5 s old at the stop (additional scenario)
+장애 시작과 캐시 만료가 겹침(기본 시나리오),Stop coincides with cache expiry (default scenario)
+장애 시작부터 첫 거부까지(초),First denial after the stop (s)
+장애 전 한도 kW,Limit before outage (kW)
+장애 중 새 EMS 요청,New EMS request during outage
+장애 중 충전기 한도(kW),Station limit during outage (kW)
+장애 중 한도 kW,Limit during outage (kW)
+재계산(원인),Recomputed (cause)
+재시작 뒤 첫 정상 수용까지(초),First normal admission after restart (s)
+"저하 운전이 거부로 돌아간 시각(정지 뒤, 초)",Admission ended after stop (s)
+전원 구성,Power plan
+정당 거부,Legitimate denied
+정당 수용,Legitimate admitted
+정당 요청,Legitimate requests
+정당한 요청이지만 PE의 정책 버전이 PEP가 기대하는 버전과 다름,Legitimate request; the policy version of the PE differs from the one the PEP expects
+정당한 요청이지만 PE의 정책이 유효기간을 지남,Legitimate request; the policy held by the PE is past its validity
+정당한 요청이지만 그룹 구성원 스냅샷을 얻지 못함,Legitimate request; the membership snapshot of the group cannot be obtained
+"정보 어댑터, TLS 종단, PE 정책(a1.forwarders, a1.freshness), PE의 시계, PEP의 재전송 캐시(`zt/sigenv.py:168-177` `ReplayCache.check_and_add`)","information adapter, TLS termination, PE policy (a1.forwarders, a1.freshness), clock of the PE, replay cache of the PEP (`zt/sigenv.py:168-177` `ReplayCache.check_and_add`)"
+"정보 어댑터의 출처 검증(`zt/sigenv.py:96-141` `OriginVerifier.verify`), 서명된 요청 본문, PE 정책 저장소(a1.subjects)","origin verification of the information adapter (`zt/sigenv.py:96-141` `OriginVerifier.verify`), signed request body, policy store of the PE (a1.subjects)"
+정상 구간 정당 수용율 %,Legitimate admitted in normal phase (%)
+정상 상태에서 DSO-A가 G1에 25 kW 설정(하한 75 kW 미만),In the normal state DSO-A sets 25 kW for G1 (lower bound 75 kW)
+정지 구간 정당 수용 / 요청,Legitimate admitted / sent during stop
+정책 번들 없음,No policy bundle on the station
+"정책 유효기간과 버전, PEP가 기대하는 정책 버전, 그룹 구성원 스냅샷과 버전, 운영 상태, envelope 바인딩, 인증서 상태 증거","policy version and validity, policy version expected by the PEP, membership snapshot and version, operating state, envelope binding, certificate status evidence"
+정책 평가 자체는 조회와 비교다.,The evaluation itself consists of look-ups and comparisons.
+제약 c1 60 kW 추가,"Constraint c1 added, 60 kW"
+제약 c2 150 kW 추가 요청(S1 권한 없음),"Request to add constraint c2, 150 kW (no authority for S1)"
+제약 c2 40 kW 추가(유효 3초),"Constraint c2 added, 40 kW (valid for 3 s)"
+제약 c2의 유효기간 종료,Validity of c2 ends
+제어권을 넘겨받은 EMS-C가 그 제약을 50 kW로 교체,"EMS-C, after the transfer, replaces that constraint with 50 kW"
+제품에 다른 명령 경로가 있으면 우회된다. 시제품에서도 운영자용 경로(`/admin/set_profile`)는 게이트를 거치지 않는다.,"Bypassed if a product has another command path. In the prototype too, the operator path (`/admin/set_profile`) does not pass the gates."
+조회와 비교,look-ups and comparisons
+종단 간 중앙값,Median end-to-end
+주입한 결함,Injected fault
+주체,Subject
+"주체 d(검증된 서명자), 대상 그룹 g, action a, 주체별 그룹·action 권한","subject d (verified signer), target group g, action a, group and action permissions per subject"
+"주체 d, action, 대상 제약의 현재 소유자, 이전 상대, 소유권 규칙(override, 승인된 이전 쌍)","subject d, action, current owner of the target constraint, transfer recipient, ownership rules (override, approved transfer pairs)"
+"주체 d, 메시지의 사이트와 대상, 충전기 자신의 사이트와 ID, 사이트별 제어자 권한","subject d, site and target of the message, site and ID of the station itself, controller authority per site"
+중계기가 DSO-B의 G1 요청을 DSO-A 이름으로 바꿔 전달,A forwarder passes on a G1 request of DSO-B under the name of DSO-A
+중계기가 서명된 요청의 한도를 150에서 100 kW로 변조,A forwarder alters the limit of a signed request from 150 to 100 kW
+중앙값(ms),Median (ms)
+증가 수용 / 요청,Increases admitted / sent
+철회 뒤 DSO-C 요청,DSO-C requests after withdrawal
+철회 뒤 마지막 수용까지(초),Last admission after withdrawal (s)
+철회 주체: 수용 / 요청,Withdrawn authority: admitted / sent
+철회된 제약의 추가 요청을 그대로 재전송,The add request of a withdrawn constraint is replayed unchanged
+첫 거부까지(초),Time to first denial (s)
+최고의 성능,Ultimate Performance
+최소 ~ 최대,Min ~ max
+출처,Source
+"출처 검증, TLS 종단, 운영자 번들(forwarders)","origin verification, TLS termination, operator bundle (forwarders)"
+"출처 검증, 서명된 요청 본문, 충전기에 설정된 소속, 운영자 번들(sites.controllers)","origin verification, signed request body, affiliation configured on the station, operator bundle (sites.controllers)"
+"출처 검증, 요청 본문, 합성기의 활성 제약 표, 운영자 번들(sites.ownership)","origin verification, request body, table of active constraints of the composer, operator bundle (sites.ownership)"
+"충전기 EMS 입력의 TLS 종단, JSON Schema 검증기(`zt/station.py:228-374` `Station.ems_intake`)",TLS termination and JSON Schema validator of the EMS input of the station (`zt/station.py:228-374` `Station.ems_intake`)
+충전기 안에서 끝난다. 망 왕복 없음.,"Inside the station, no network round trip."
+충전기 정책 상태,Policy state of the station
+충전기 쪽 통제(mediation),Mediation at the station
+충전기 한 대의 한도(kW),Limit of one station (kW)
+"충전기 한 대의 한도를 1,000배로(kW와 W 혼동)","Limit of one station multiplied by 1,000 (kW taken as W)"
+충전기가 받은 명령 / 기대,Commands received / expected
+충전기에 도달한 OCPP 명령,OCPP commands that reached stations
+충전기에 도달한 범위 밖 명령,Out-of-scope commands that reached stations
+측정 중 호스트 CPU 사용률 (e1),Host CPU utilization during the measurement (e1)
+측정 중 호스트 CPU 사용률 (e2),Host CPU utilization during the measurement (e2)
+측정 중 호스트 CPU 사용률 (e3),Host CPU utilization during the measurement (e3)
+측정 중 호스트 CPU 사용률 (e4),Host CPU utilization during the measurement (e4)
+측정 중 호스트 CPU 사용률 (e5),Host CPU utilization during the measurement (e5)
+측정 중 호스트 CPU 사용률 (e6),Host CPU utilization during the measurement (e6)
+캐시 TTL 10초,cache TTL 10 s
+캐시 상태,Cache state
+캐시 적중이면 0,none on a cache hit
+케이스,Case
+키 보관(HSM)과 실제 인터페이스가 제공하는 서명 방식.,Key storage (HSM) and the signature schemes real interfaces provide.
+타이머,Timer
+파라미터,Parameter
+평균,Mean
+"평균 12.6%, 최대 22.6% (표본 15개, 5초 간격)","mean 12.6%, max 22.6% (15 samples, 5 s interval)"
+"평균 12.9%, 최대 35.3% (표본 1048개, 5초 간격)","mean 12.9%, max 35.3% (1048 samples, 5 s interval)"
+"평균 15.4%, 최대 23.0% (표본 3개, 5초 간격)","mean 15.4%, max 23.0% (3 samples, 5 s interval)"
+"평균 18.6%, 최대 23.9% (표본 7개, 5초 간격)","mean 18.6%, max 23.9% (7 samples, 5 s interval)"
+"평균 19.8%, 최대 27.7% (표본 7개, 5초 간격)","mean 19.8%, max 27.7% (7 samples, 5 s interval)"
+"평균 5.0%, 최대 22.7% (표본 534개, 5초 간격)","mean 5.0%, max 22.7% (534 samples, 5 s interval)"
+폐기 뒤 보낸 요청,Requests after revocation
+폐기부터 첫 거부까지(초),First denial (s)
+"하한 아래 요청 수용 / 요청: 내림, 올림","Below-floor requests admitted / sent: reduction, raise"
+하한 아래로 내리는 감축(운영 한계 밖),Reduction to below the floor (outside the envelope)
+하한 아래에서 범위 쪽으로 올림(운영 한계 밖),Raise from below the floor toward the range (outside the envelope)
+한 PC의 loopback(127.0.0.1). 모든 프로세스가 같은 호스트에서 돈다.,Loopback interface of one PC (127.0.0.1). All processes run on the same host.
+한도 값(그룹 정격 대비),Limit (× group rating)
+한도 설정을 ClearChargingProfile로 번역,Limit setting translated into ClearChargingProfile
+한도를 정한 항목,Item that set the limit
+합계 한도를 넘긴 요청,Requests above the aggregate limit
+합계: DSO-A의 정당 명령,Total: legitimate commands of DSO-A
+합성과 재계산,Composition and recomputation
+항,Term
+항목,Item
+해당 없음,not run
+"활성 외부 제약(소유자, 값)","Active external constraints (owner, value)"

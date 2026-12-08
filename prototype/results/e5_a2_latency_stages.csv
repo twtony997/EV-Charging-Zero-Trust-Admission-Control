@@ -1,0 +1,5 @@
+﻿profile,configuration,n,parse_schema_median_us,parse_schema_p95_us,b1_acl_median_us,b1_acl_p95_us,origin_verify_median_us,origin_verify_p95_us,cert_status_median_us,cert_status_p95_us,attributes_median_us,attributes_p95_us,pe_evaluate_median_us,pe_evaluate_p95_us,compose_median_us,compose_p95_us,audit_median_us,audit_p95_us
+b0,"B0: mTLS, 스키마 검증",10000,143.0,162.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,112.9,149.10999999999984,26.4,51.1
+b1,B1: B0 + 허용 목록,10000,142.9,162.3,20.0,23.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,95.3,129.30499999999995,27.5,53.2
+zt_none,ZT: 인증서 상태 확인 없음,10000,142.5,161.8,0.0,0.0,141.8,171.2,6.7,9.2,32.8,42.1,59.4,71.9,94.8,119.6,38.5,69.90499999999993
+zt,ZT: stapled OCSP 응답,10000,142.4,161.4,0.0,0.0,142.1,172.4,167.8,203.5,33.4,40.8,60.1,70.4,96.2,120.1,39.8,68.41999999999972

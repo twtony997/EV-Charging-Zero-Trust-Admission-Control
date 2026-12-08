@@ -1,0 +1,7 @@
+﻿k,requests,admitted,commands_received,commands_expected,grants_all_members_addressed,I1_target_in_snapshot,I2_action_matches,I3_limit_within_bound,I4_within_validity,I5_request_hash_matches,I6_once_per_station,e2e_median_ms,cmd_check_median_us_per_command,plan_check_median_us
+1,20,20,20,20,20,20,20,20,20,20,20,4.34455,5.9,8.8
+5,20,20,100,100,20,20,20,20,20,20,20,9.0474,5.8100000000000005,19.75
+10,20,20,200,200,20,20,20,20,20,20,20,14.2423,5.71,34.2
+20,20,20,400,400,20,20,20,20,20,20,20,24.35765,5.76,61.6
+50,20,20,1000,1000,20,20,20,20,20,20,20,53.153800000000004,5.393000000000001,143.8
+100,20,20,2000,2000,20,20,20,20,20,20,20,99.0527,5.4895000000000005,283.3

@@ -1,0 +1,140 @@
+﻿group,sheet,sample_no,item,field,codebook_section,coder_1,coder_2,final_code,resolved_by,reason
+G01,A,S010,A02.FR.01,s,4.6,Y,N,Y,discussion,설치 후라는 특정 시점에서 키 교체 권고가 적용됨
+G01,A,S026,V2G20-075,s,4.6,Y,N,N,discussion,송신 포트 사용은 엔터티의 역할 한정이며 사건·상태 조건이 아님
+G01,A,S029,V2G20-081,s,4.6,Y,N,N,discussion,직전 탐색 응답의 값은 포트 선택 기준이며 적용 조건이 아님
+G01,A,S034,V2G20-1480,s,4.6,Y,N,N,discussion,첫 응답은 참조할 메시지를 지정하며 별도 발동 조건이 아님
+G01,A,S040,V2G20-1953,s,4.6,Y,N,N,discussion,주된 요구는 경고 코드의 의미 해석이며 수신 사건을 조건으로 두지 않음
+G01,A,S047,V2G20-2363,s,4.6,Y,N,Y,discussion,TLS 핸드셰이크 완료 전이라는 상태에서 요청 금지가 적용됨
+G01,A,S069,V2G20-752,s,4.6,Y,N,Y,discussion,활성 V2G 세션 중이라는 상태에 한정됨
+G01,A,S070,V2G20-907,s,4.6,Y,N,Y,discussion,PnC에서 가격 일정을 받은 뒤 서명 검증 권고가 적용됨
+G01,A,S071,V2G20-930,s,4.6,Y,N,Y,discussion,충전 매개변수 요청 전이라는 절차상 시점에 측정해야 함
+G01,A,S099,SR 1.12,s,4.6,Y,N,Y,discussion,사용자 인증 전이라는 시점에 고지 기능이 적용됨
+G01,A,S105,SR 2.6,s,4.6,Y,N,Y,discussion,설정된 비활성 시간이 지난 뒤 자동 종료 기능이 작동함
+G01,A,S107,SR 3.7,s,4.6,Y,N,N,discussion,오류 식별·처리 능력의 상시 요구이며 오류는 통제 대상임
+G01,A,S108,SR 7.1,s,4.6,Y,N,Y,discussion,DoS 사건 중이라는 비정상 상태에서 축소 운영 능력이 적용됨
+G02,A,S025,V2G20-063,r2,4.3,SECC,NONE,SECC,discussion,V2G entity가 양 종단을 뜻하므로 코드북 3절의 순서 규칙 적용
+G02,A,S028,V2G20-079,r2,4.3,SECC,NONE,NONE,discussion,로컬 송신 포트 지원은 EVCC 내부 능력 요구
+G02,A,S034,V2G20-1480,r2,4.3,SECC,NONE,NONE,discussion,수신 파라미터의 선택은 EVCC 내부 해석
+G02,A,S035,V2G20-1521,r2,4.3,SECC,NONE,SECC,discussion,TLS 버전 지원은 EVCC와 SECC 사이 채널 규격
+G02,A,S040,V2G20-1953,r2,4.3,SECC,NONE,NONE,discussion,응답코드 의미를 EVCC 내부에서 해석
+G02,A,S041,V2G20-1968,r2,4.3,SECC,NONE,NONE,discussion,오류 응답 후 반응은 EVCC 내부 절차
+G02,A,S060,V2G20-2700,r2,4.3,SECC,NONE,SECC,discussion,V2G entity가 양 종단을 뜻하므로 코드북 3절 규칙 적용
+G02,A,S061,V2G20-4022,r2,4.3,SECC,NONE,NONE,discussion,CP 상태 변경은 EVCC 측 동작
+G02,A,S062,V2G20-4030,r2,4.3,SECC,NONE,SECC,discussion,종료 대상이 SECC와 맺은 V2G 통신 세션
+G03,A,S006,A00.FR.507,E,4.8,R,I,R,discussion,인증서 인코딩 형식만 정하며 검증·보호를 요구하지 않음
+G03,A,S021,L03.FR.02,E,4.8,R,I,R,discussion,파일 전체 체크섬 계산 범위만 정하고 무결성 검증은 요구하지 않음
+G03,A,S036,V2G20-1524,E,4.8,R,I,R,discussion,VAS 포트 연결 허용을 위한 방화벽 설정으로 접근 권한 판단은 없음
+G03,A,S048,V2G20-2373,E,4.8,R,I,R,discussion,OCSP 요청 필드의 형식만 정함
+G03,A,S056,V2G20-2509,E,4.8,R,I,R,discussion,복호화된 데이터의 개인키 사용 방법을 정하며 검증·보호 동작은 없음
+G03,A,S075,BE-2 | Utility/Building Management System,E,4.8,R,I,R,discussion,내외부 의존성 전달은 일반 운영 관계이며 보안 통제를 요구하지 않음
+G03,A,S077,CM-2 | EV,E,4.8,R,I,I,discussion,선택적으로 제시한 차량 내부 포트의 로깅·경보·모니터링은 보안 탐지 통제
+G03,A,S081,IP-5 | XFC/EVSE,E,4.8,R,I,I,discussion,선택적으로 제시한 충전기 페일세이프와 변조 경보는 장치 보안 통제
+G04,A,S028,V2G20-079,h,4.5,D,S,S,discussion,r2=NONE인 로컬 포트 지원 능력
+G04,A,S034,V2G20-1480,h,4.5,D,S,S,discussion,r2=NONE인 EVCC 내부 파라미터 판단
+G04,A,S040,V2G20-1953,h,4.5,D,S,S,discussion,r2=NONE인 EVCC 내부 코드 해석
+G04,A,S041,V2G20-1968,h,4.5,D,S,S,discussion,r2=NONE인 EVCC 내부 오류 처리
+G04,A,S061,V2G20-4022,h,4.5,D,S,S,discussion,r2=NONE인 EVCC 측 CP 상태 변경
+G04,A,S062,V2G20-4030,h,4.5,D,S,D,discussion,r2=SECC인 직접 V2G 세션 종료
+G04,A,S095,TM-11,h,4.5,D,S,S,discussion,4.5절: `r2=NONE`이면 `h=S` 연동
+G05,A,S021,L03.FR.02,f,4.6,N,Y,Y,discussion,Local Controller의 펌웨어 게시 유스케이스에 한정
+G05,A,S022,L03.FR.03,f,4.6,N,Y,Y,discussion,Local Controller의 펌웨어 게시 유스케이스에 한정
+G05,A,S023,L03.FR.11,f,4.6,N,Y,Y,discussion,Local Controller의 게시 상태 알림 유스케이스에 한정
+G05,A,S024,L04.FR.03,f,4.6,N,Y,Y,discussion,Local Controller의 펌웨어 게시 취소 유스케이스에 한정
+G05,A,S050,V2G20-2417,f,4.6,N,Y,N,discussion,사설 SECC는 배포 환경 구분이며 선택 기능·매체가 아님; 폐기 상태 조건은 s에 반영
+G05,A,S059,V2G20-2665,f,4.6,N,Y,Y,discussion,DC BPT 절에 속한 양방향 전력 전달 기능
+G05,A,S062,V2G20-4030,f,4.6,N,Y,Y,discussion,ACDP 오류 처리 절에 속한 자동연결 기능
+G06,A,S017,L01.FR.25,o,4.4,MSG,FW,MSG,discussion,설치 상태 조회에 대한 상태 통지 메시지가 주된 대상
+G06,A,S018,L01.FR.27,o,4.4,MSG,FW,MSG,discussion,설치 취소 불가 시 거부 응답 메시지가 주된 대상
+G06,A,S019,L02.FR.01,o,4.4,MSG,FW,MSG,discussion,펌웨어 갱신 상태 통지 메시지가 주된 대상
+G06,A,S023,L03.FR.11,o,4.4,MSG,FW,MSG,discussion,게시 상태 조회에 대한 상태 통지 메시지가 주된 대상
+G06,A,S024,L04.FR.03,o,4.4,MSG,FW,MSG,discussion,게시 취소 요청에 대한 NoFirmware 응답 메시지가 주된 대상
+G07,A,S013,A03.FR.03,E,4.8,R,D,R,discussion,6절 5번: CSR 인코딩·전송 형식 규칙이며 검증·보호 요구 없음
+G07,A,S014,A03.FR.13,E,4.8,R,D,R,discussion,6절 5번: 요청 메시지 필드(`certificateType`) 지정 규칙
+G07,A,S015,A03.FR.17,E,4.8,R,D,R,discussion,6절 5번: CSR 대기시간 만료 후 재전송 순서·타이밍 규칙
+G07,A,S042,V2G20-1979,E,4.8,R,D,R,discussion,6절 5번: 인증 성공 후 응답 값·허용 메시지 순서·타이밍만 규정
+G07,A,S051,V2G20-2427,E,4.8,R,D,R,discussion,6절 5번: 루트 미제시 시 보낼 인증서 체인 메시지 구성을 정하며 검증·거부 요구 없음
+G08,A,S072,AC-2 | EV,E,4.8,R,X,R,discussion,2절·4.8절: 코딩 단위는 EV 도메인 칸 하나; 외부 참조 열은 포함하지 않음
+G08,A,S073,AC-7 | Utility/Building Management System,E,4.8,R,X,R,discussion,2절·4.8절: 코딩 단위는 Utility/BMS 도메인 칸 하나; 외부 참조 열은 포함하지 않음
+G08,A,S079,IP-12 | XFC/EVSE,E,4.8,R,X,R,discussion,2절·4.8절: 도메인 칸의 예시 설명만 코딩; 외부 참조 열은 포함하지 않음
+G08,A,S080,IP-3 | Utility/Building Management System,E,4.8,R,X,R,discussion,2절·4.8절: 도메인 칸의 예시 설명만 코딩; 외부 참조 열은 포함하지 않음
+G08,A,S082,PT-2 | EV,E,4.8,R,X,R,discussion,2절·4.8절: EV 도메인 칸의 예시 설명만 코딩; 외부 참조 열은 포함하지 않음
+G09,A,S014,A03.FR.13,o,4.4,MSG,CRED,MSG,discussion,4.4절: 주된 동사가 요청 메시지에 필드를 포함하는 행위
+G09,A,S015,A03.FR.17,o,4.4,MSG,CRED,MSG,discussion,4.4절: 주된 동사가 `SignCertificateRequest` 재전송
+G09,A,S048,V2G20-2373,o,4.4,MSG,CRED,MSG,discussion,4.4절: OCSP 요청 메시지 특정 필드의 빈 시퀀스 인코딩 규칙
+G09,A,S060,V2G20-2700,o,4.4,MSG,CRED,MSG,discussion,4.4절: 주된 동사는 XML 서명 생성 실패 처리이며 서명 대상은 메시지; 인증서 부재는 조건
+G10,A,S005,A00.FR.506,h,4.5,C,S,C,discussion,4.5절: `r1=GEN`이면 항상 `h=C` 적용
+G10,A,S031,V2G20-1005,h,4.5,C,S,C,discussion,4.5절: `r1=GEN`이면 `h=C` 연동
+G10,A,S077,CM-2 | EV,h,4.5,C,S,S,discussion,차량 내부 탐지 기능이며 상대 엔터티가 없음
+G10,A,S081,IP-5 | XFC/EVSE,h,4.5,C,S,S,discussion,충전기 내부 페일세이프 기능이며 상대 엔터티가 없음
+G11,A,S025,V2G20-063,r1,4.3,EVCC,GEN,EVCC,discussion,양 종단에 동일하게 적용되는 V2G entity 요구
+G11,A,S035,V2G20-1521,r1,4.3,EVCC,GEN,EVCC,discussion,TLS 지원이 양 종단에 적용되는 채널 요구
+G11,A,S060,V2G20-2700,r1,4.3,EVCC,GEN,EVCC,discussion,양 종단에 동일하게 적용되는 V2G entity 요구
+G12,A,S025,V2G20-063,h,4.5,D,C,D,discussion,EVCC와 SECC 사이 전송 구간에 적용
+G12,A,S035,V2G20-1521,h,4.5,D,C,D,discussion,EVCC와 SECC 사이 TLS 채널에 적용
+G12,A,S060,V2G20-2700,h,4.5,D,C,D,discussion,EVCC와 SECC가 주고받는 메시지의 서명 통제
+G13,A,S032,V2G20-1209,f,4.6,Y,N,Y,discussion,4.6절: 3상 전력 전달은 특정 전력 전달 기능에 한정
+G13,A,S095,TM-11,f,4.6,Y,N,Y,discussion,4.6절: 무선 주파수 및 비커닝이라는 특정 매체·기능에 적용됨
+G13,A,S104,SR 2.4,f,4.6,Y,N,Y,discussion,4.6절: 모바일 코드 기술이라는 선택 기능·기술에 한정해 적용
+G14,A,S077,CM-2 | EV,m,4.2,N,M,M,discussion,may include로 선택적 탐지 수단을 제시
+G14,A,S081,IP-5 | XFC/EVSE,m,4.2,N,M,M,discussion,may include로 선택적 장치 대응 수단을 제시
+G15,A,S005,A00.FR.506,r1,4.3,GEN,PKI,GEN,discussion,4.3절 규칙 5: 본 행에 주체가 명시되지 않아 추측하지 않고 `GEN` 적용
+G15,A,S031,V2G20-1005,r1,4.3,GEN,PKI,GEN,discussion,4.3절 규칙 5: 발급·검증 주체 미명시로 `GEN` 적용
+G16,A,S036,V2G20-1524,o,4.4,ACC,CONF,CONF,discussion,방화벽 포트 접근 허용을 위한 구성 설정
+G16,A,S097,TM-33,o,4.4,ACC,CONF,ACC,discussion,4.4절 우선순위: 정책·물리·논리·내부망·데이터 중 논리 보안 접근통제(`ACC`)가 표 위쪽
+G17,A,S062,V2G20-4030,o,4.4,CHAN,MSG,CHAN,discussion,4.4절: `r2=SECC`와 함께 보아 V2G 통신 세션 자체를 종료하는 채널 제어
+G17,A,S068,V2G20-704,o,4.4,CHAN,MSG,OTH,third author,"직접 대상은 EVCC 내부의 DC 사전 충전 타이머이며, 메시지 전송은 타이머 시작 조건. 대상: 타이머."
+G18,A,S037,V2G20-1529,o,4.4,DATA,MSG,MSG,discussion,4.4절: 시간값은 일정·메시지 안의 전송 데이터 항목; DATA는 저장 데이터·개인정보
+G18,A,S092,TM-04,o,4.4,DATA,MSG,MSG,discussion,4.4절: 유입 정보의 검증 대상은 전송 데이터 항목; DATA는 저장 데이터·개인정보
+G19,A,S065,V2G20-4104,s,4.6,N,Y,Y,discussion,4.6절: 일치하는 EVID를 수신하지 못한 상태 조건이 명시됨
+G19,A,S074,AM-1 | EV,s,4.6,N,Y,N,discussion,4.6절: 차량 인도 후라는 생애주기 시점 설명이 추가 고려사항 없음 문장에 붙어 있음
+G20,A,S035,V2G20-1521,E,4.8,D,I,D,discussion,특정된 두 종단 사이 TLS 채널의 보안 규격
+G20,A,S060,V2G20-2700,E,4.8,D,I,D,discussion,특정된 두 종단 사이 메시지의 서명 통제
+G21,A,S081,IP-5 | XFC/EVSE,r1,4.3,ORG,CS,CS,discussion,EVSE 자산에 구현되는 기술적 대응 기능
+G22,A,S077,CM-2 | EV,r1,4.3,ORG,EVI,EVI,discussion,차량 내부 포트에 구현되는 기술적 탐지 기능
+G23,A,S095,TM-11,r2,4.3,ANY,NONE,NONE,discussion,4.3절 규칙 5: 무선 주파수·비커닝 빈도 관리 조항에 통신 상대가 특정되지 않음
+G24,A,S024,L04.FR.03,r2,4.3,NONE,CS,CSMS,third author,중앙 CSMS와 Local Controller는 별개 종단이지만 둘 다 CSMS 코드로 분류되므로 응답 상대는 CSMS.
+G25,A,S055,V2G20-2500,r2,4.3,NONE,EVCC,NONE,discussion,4.3절 규칙 5: 이 요구사항은 암호화 수행자만 특정하고 수신 상대를 특정하지 않음
+G26,A,S009,A00.FR.604,r2,4.3,PKI,NONE,PKI,discussion,3절·4.3절: 제3자 인증기관이 조항에 명시된 신뢰 상대
+G27,A,S103,SR 2.2,o,4.4,ACC,CHAN,ACC,discussion,4.4절: 주된 요구에 무선 연결 사용의 승인·제한이 있어 접근 권한이 직접 대상
+G28,A,S104,SR 2.4,o,4.4,ACC,FW,FW,discussion,4.4절: 실행 코드(모바일 코드) 실행 차단·전송 제한은 소프트웨어(`FW`) 통제
+G29,A,S107,SR 3.7,o,4.4,AVL,CONF,AVL,discussion,4.4절: 오류 식별·처리는 효과적 복구를 위한 능력; 구성 설정은 언급되지 않음
+G30,A,S020,L02.FR.04,o,4.4,AVL,FW,AVL,discussion,4.4절: 진행 중 트랜잭션 종료까지 EVSE를 `UNAVAILABLE`로 두는 상태·가용 제어
+G31,A,S044,V2G20-2054,o,4.4,CHAN,CONF,CHAN,discussion,4.4절: 참조된 7.7.3.10은 TLS 하위 호환 연결·암호 스위트 요구
+G32,A,S003,A00.FR.412,o,4.4,CRED,CHAN,CRED,discussion,4.4절: 인증서의 CN 필드 검증은 CRED에 명시된 인증서 필드 통제
+G33,A,S016,L01.FR.11,o,4.4,CRED,FW,CRED,discussion,4.4절 우선순위: 펌웨어 업데이트 요청에 서명 인증서를 포함하는 행위로 `CRED`가 표 위쪽
+G34,A,S098,TM-46,o,4.4,DATA,AVL,OTH,third author,직접 대상은 센서 관측값과 V2X 수신 정보를 결합하는 센서 융합 처리. 대상: 센서 융합.
+G35,A,S106,SR 3.4,o,4.4,FW,DATA,FW,discussion,4.4절 우선순위: 소프트웨어 및 저장 정보 무결성에서 `FW`가 `DATA`보다 표 위쪽
+G36,A,S042,V2G20-1979,o,4.4,MSG,ACC,MSG,discussion,4.4절: 주된 동사가 `AuthorizationRes` 응답 전송 및 다음 메시지 순서 지정
+G37,A,S081,IP-5 | XFC/EVSE,o,4.4,OTH,AVL,AVL,discussion,첫째 통제는 페일세이프; 추가 통제는 변조 경보(LOG)
+G38,A,S077,CM-2 | EV,o,4.4,OTH,LOG,LOG,discussion,로깅·경보·모니터링이 직접 대상
+G39,A,S071,V2G20-930,o,4.4,PHYS,MSG,PHYS,discussion,4.4절: 메시지 전송 전 물리 파일럿 신호(5% PWM 듀티 사이클) 측정
+G40,A,S024,L04.FR.03,h,4.5,S,D,D,third author,서로 다른 두 실제 종단 사이에 NoFirmware 응답을 직접 전송하므로 D.
+G41,A,S055,V2G20-2500,h,4.5,S,M,S,discussion,4.5절: r2=NONE이므로 암호화는 송신자 내부 처리
+G42,A,S049,V2G20-2389,E,4.8,I,D,R,discussion,4.8절 질문 1: OCSP 인증서 체인의 프로파일 형식만 정하며 검증·상태 확인을 요구하지 않음
+G43,B,T09,A00.FR.313,a,4.7,C,Y,C,discussion,Security Profile 2에서만 A4의 TLS 조건에 해당
+G43,B,T10,A00.FR.416,a,4.7,C,Y,C,discussion,Security Profile 3에서만 A4의 TLS 조건에 해당
+G43,B,T11,A00.FR.005,a,4.7,C,Y,C,discussion,하향 허용 변수의 구현·설정 조건에서 A4의 프로파일 판단에 해당
+G43,B,T12,3.1.15 SecurityCtrlr: AllowSecurityProfileDowngrade,a,4.7,C,Y,C,discussion,하향 허용 변수가 구현·설정된 조건에서 A4에 해당
+G43,B,T13,A00.FR.407,a,4.7,C,Y,C,discussion,Profile 3의 인증서·경로 오류 조건에서 A4의 접속 판단에 해당
+G43,B,T15,A00.FR.429,a,4.7,C,Y,C,discussion,Profile 3의 인증서 만료와 명시적 허용 조건에서 A4에 해당
+G43,B,T16,A00.FR.430,a,4.7,C,Y,C,discussion,Profile 3에서 인증서가 만료된 조건에 한해 A4에 해당
+G44,B,T05,"K. Smart Charging, 3.2 Charging profile purposes",s,4.6,Y,N,N,discussion,4.6절: 4가지 충전 프로파일 목적을 정의하는 절 전반으로 특정 상태 조건 아님
+G44,B,T06,"K. Smart Charging, 3.4-3.5 Stacking / Combining charging profile purposes",s,4.6,Y,N,Y,discussion,4.6절: 여러 유효 프로파일이 겹칠 때 스태킹·합성하는 조건 명시
+G44,B,T07,"K. Smart Charging, 4, Table 93, SC.01",s,4.6,Y,N,N,discussion,4.6절: 어느 시점에서나 항상 적용되는 병합 한도 불변식(`At any point in time`)
+G44,B,T11,A00.FR.005,s,4.6,Y,N,Y,discussion,4.6절: `AllowSecurityProfileDowngrade` 변수가 구현·true일 때만 3→2 하향 허용
+G44,B,T12,3.1.15 SecurityCtrlr: AllowSecurityProfileDowngrade,s,4.6,Y,N,Y,discussion,4.6절: 변수가 구현·true로 설정된 경우에만 3→2 하향 허용
+G45,B,T04,8.6 Parallel control by CSMS and EMS,f,4.6,Y,N,Y,discussion,4.6절: 현장 EMS와의 병렬 제어 및 외부 한도 보고라는 선택 기능
+G45,B,T05,"K. Smart Charging, 3.2 Charging profile purposes",f,4.6,Y,N,Y,discussion,4.6절: 스마트 충전(`Smart Charging`) 기능 전용 절
+G45,B,T06,"K. Smart Charging, 3.4-3.5 Stacking / Combining charging profile purposes",f,4.6,Y,N,Y,discussion,4.6절: 스마트 충전(`Smart Charging`) 기능 전용 절
+G45,B,T07,"K. Smart Charging, 4, Table 93, SC.01",f,4.6,Y,N,Y,discussion,4.6절: 스마트 충전(`Smart Charging`) 기능 전용 절
+G45,B,T08,K01.FR.22,f,4.6,Y,N,Y,discussion,4.6절: 스마트 충전 및 외부 제약 프로파일 기능에 적용
+G46,B,T05,"K. Smart Charging, 3.2 Charging profile purposes",E,4.8,R,I,R,discussion,4.8절: 프로파일 목적 구분 및 설정 규칙이며 A2의 EMS 권한 검증 통제 없음
+G46,B,T06,"K. Smart Charging, 3.4-3.5 Stacking / Combining charging profile purposes",E,4.8,R,I,R,discussion,4.8절: 한도 우선순위·최소값 합성 계산 규칙이며 A2 권한 통제 없음
+G46,B,T07,"K. Smart Charging, 4, Table 93, SC.01",E,4.8,R,I,R,discussion,4.8절: Note에 명시된 안전 목적(`safety purposes`) 한도 제한으로 보안 통제 아님
+G46,B,T08,K01.FR.22,E,4.8,R,I,R,discussion,4.8절: CSMS가 특정 목적 필드를 쓰지 말라는 역할·메시지 규칙이며 보안 통제 아님
+G47,B,T11,A00.FR.005,p,4.6,Y,N,Y,discussion,"4.6절: 특정 보안 프로파일 간 전환(3→2, 2/3→1) 조건"
+G47,B,T12,3.1.15 SecurityCtrlr: AllowSecurityProfileDowngrade,p,4.6,Y,N,Y,discussion,"4.6절: 보안 프로파일 3→2, 2/3→1 전환에 관한 변수"
+G48,B,T12,3.1.15 SecurityCtrlr: AllowSecurityProfileDowngrade,m,4.2,G,S,G,discussion,4.2절: shall·must·required가 없고 금지 지침을 무조동사로 서술
+G49,B,T14,A00.FR.408,a,4.7,N,Y,N,discussion,"4.7절: A4는 접속 허용 판단 지점이나, 본 행은 연결 종료 후 CSMS 사건 로깅 권고"
+G50,B,T11,A00.FR.005,E,4.8,I,D,D,discussion,4.8절(시트 B): A4 경계(승인된 보안 프로파일 유지) 자체에 대한 직접 금지·제한 요구
+G51,B,T16,A00.FR.430,E,4.8,R,D,R,discussion,4.8절: 충전기가 연결을 시도하고 수락 판단은 CSMS에 위임하도록 정할 뿐 직접 통제 없음
