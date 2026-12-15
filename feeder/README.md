@@ -11,7 +11,7 @@ Windows PowerShell, from this folder:
 ```
 
 - The script creates a virtual environment at `%USERPROFILE%\venvs\ev-zt-feeder` if it does not exist and installs the versions in `requirements.txt` (Python 3.13 was used).
-- It runs every scenario group (4,600 runs), then writes the tables and figures. Seeds are fixed.
+- It runs every scenario group (6,730 runs), then writes the tables and figures. Seeds are fixed.
 - It writes into `results/` and so replaces the saved files. To keep them, run the two steps below with another output folder.
 - For a quick check use `.\run_all.ps1 -Seeds 2`.
 
@@ -26,11 +26,12 @@ The report writes its figures to `<dir>_figures`. Selected groups can be run wit
 
 ## Saved results
 
-`results/` holds the results reported in the article: 4,600 runs in seven groups (`results/runs.csv`).
+`results/` holds the results reported in the article: 6,730 runs in ten groups (`results/runs.csv`).
 
 - Groups S0 to S4 (3,810 runs) come from one run (`results/run_info.json`: 8 worker processes, 3.8 h). The count of 4,630 runs in that record includes the 400 kVA group of that run, whose rows were replaced.
 - The 400 kVA group (`ORIG`, 790 runs) comes from a separate run of that group alone (`results/run_info_ORIG.json`, 12 min).
 - The 44 scenarios of S3, S4 and `ORIG` that use the degraded mode or the reductions-only rule while the security service is unavailable (760 runs) come from separate runs of those scenarios, whose rows replace those of the two runs above: `results/run_info_rerun_1.json` (all 44 scenarios, 18 min) and `results/run_info_rerun_2.json` (the 20 with an unauthorized request, 8 min). Each record lists the scenarios whose rows it supplies.
+- The groups `EXEC`, `LEFT` and `CEIL` (2,130 runs; Supplement S7.9) come from one run of these three groups (`results/run_info_EXEC_LEFT_CEIL.json`, 23 min). `EXEC` applies the execution rules of the degraded mode to unconditional admission one at a time, `LEFT` varies the validity that the pre-authorization has left when the security service is lost, and `CEIL` varies the ceiling of the envelope.
 
 `results/summary.csv` holds the mean, standard deviation, minimum and maximum of every metric for each scenario; the result tables of Supplement S7 name the row of each result.
 
@@ -45,18 +46,18 @@ The report writes its figures to `<dir>_figures`. Selected groups can be run wit
 | `gridstudy/ev.py` | Charging-session model |
 | `gridstudy/delays.py` | Authorization-delay distributions |
 | `gridstudy/sim.py` | Time-series engine, gates and failure policies |
-| `gridstudy/scenarios.py` | Scenarios S0 to S4 and the 400 kVA group (`ORIG`) |
+| `gridstudy/scenarios.py` | Scenarios S0 to S4, the 400 kVA group (`ORIG`) and the groups `EXEC`, `LEFT` and `CEIL` |
 | `gridstudy/run_all.py` | Parallel runs, CSV output |
 | `gridstudy/report.py` | Tables (`results/tables.md`, `results/tables_compare.md`) and, when run, the study's own figures in `figures/` |
 | `gridstudy/extract_profiles.py` | Extracts the profiles from SimBench (run once; `run_all.ps1` runs it if `data/profiles_days.csv` is missing) |
 | `results/runs.csv` | One row per run: group, scenario, seed and every metric |
 | `results/summary.csv` | Mean, standard deviation, minimum and maximum per scenario |
-| `results/tables.md`, `results/tables_compare.md` | All result tables; the main condition and the 400 kVA condition side by side |
+| `results/tables.md`, `results/tables_compare.md` | Result tables of S0 to S4 and of the 400 kVA group; the main condition and the 400 kVA condition side by side |
 | `results/ts/*.csv` | Time series of seed 0 (used for the figures) |
 | `results/delay_cases.csv` | Mean and percentiles of the delays actually drawn for each delay case |
 | `results/voltage_profiles.csv` | Voltage at each bus for selected scenarios |
 | `results/schedule_peak.csv`, `results/schedule_pv.csv` | Per five-minute slot of the peak-load day and of the high-photovoltaic day: load and photovoltaic multipliers, the common ratio of the hub limits computed by the DSO before and after the contingency, and the power of renewable-following charging |
-| `results/run_info.json`, `results/run_info_ORIG.json`, `results/run_info_rerun_1.json`, `results/run_info_rerun_2.json` | Environment and duration of the runs |
+| `results/run_info.json`, `results/run_info_ORIG.json`, `results/run_info_rerun_1.json`, `results/run_info_rerun_2.json`, `results/run_info_EXEC_LEFT_CEIL.json` | Environment and duration of the runs |
 
 ## Delay inputs
 

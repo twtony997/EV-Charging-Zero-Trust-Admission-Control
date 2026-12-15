@@ -164,4 +164,59 @@ def build(cfg: dict) -> list:
     for pol in ("F1", "F2", "F2b", "F3"):
         add("ORIG", Scenario(f"s4_{pol}_T120_orig", mode="follow", outage=o, policy=pol,
                              tag={"ref": f"s4_{pol}_T120"}, **k4o))
+    # ------------------------------------------------------------------ EXEC: execution rules under unconditional admission
+    # The unauthorized increase of S3 under F3 with the execution rules of the degraded mode added one at a time:
+    # the operator's priority (the next legitimate command replaces the request), the bounded rate, the expiry.
+    # The steps without an unauthorized request show what the bounded rate and the expiry cost by themselves.
+    o_main = (tc - lead, tc - lead + 3600.0)
+    conds = (("", dict(contingency_t=tc, outage=o_main, window=wc, unmet=(tc, T_END, 0)), tc),
+             ("_orig", dict(contingency_t=tco, outage=(tco - lead, tco - lead + 3600.0), window=wco,
+                            unmet=(tco, T_END, 0), **og), tco))
+    steps = (("same", dict(priority="same")),
+             ("same_ramp", dict(priority="same", ramp=True)),
+             ("same_ramp_expiry", dict(priority="same", ramp=True, expiry=True)))
+    for sfx, kw, t0 in conds:
+        att = [dict(t=t0 + float(cfg["contingency"]["attack_delay_s"]), until=kw["outage"][1], hubs=ALL, path="A1",
+                    kind="raise", actor="compromised")]
+        for lab, x in steps:
+            add("EXEC", Scenario(f"s3_F3_T60_compromised_{lab}{sfx}", policy="F3", attacks=att, **kw, **x,
+                                 tag={"policy": "F3", "attack": "compromised", "rules": lab}))
+        for lab, x in steps[1:]:
+            add("EXEC", Scenario(f"s3_F3_T60_{lab[5:]}{sfx}", policy="F3", **kw, **x,
+                                 tag={"policy": "F3", "attack": "none", "rules": lab}))
+
+    # ------------------------------------------------------------------ LEFT: validity left when the service fails
+    # S3 without an unauthorized request; the pre-authorization has `left` minutes of validity when the service
+    # fails (30 min in S3). The fault follows five minutes after the failure.
+    for sfx, kw, t0 in conds:
+        for pol in ("F2b", "F2"):
+            for left in (0, 2, 5, 6, 7, 8, 9, 10, 15, 20, 25):
+                add("LEFT", Scenario(f"s3_{pol}_T60_left{left}{sfx}", policy=pol, preauth_left_s=left * 60.0, **kw,
+                                     tag={"policy": pol, "attack": "none", "left_min": left}))
+
+    # ------------------------------------------------------------------ CEIL: upper bound of the pre-approved range
+    # "frozen": the value scheduled for the time at which the service fails; "site": the site limit.
+    for sfx, kw, t0 in conds:
+        att = [dict(t=t0 + float(cfg["contingency"]["attack_delay_s"]), until=kw["outage"][1], hubs=ALL, path="A1",
+                    kind="raise", actor="compromised")]
+        for c in ("frozen", "site"):
+            add("CEIL", Scenario(f"s3_F2b_T60_ceil_{c}{sfx}", policy="F2b", ceiling=c, **kw,
+                                 tag={"policy": "F2b", "attack": "none", "ceiling": c}))
+            add("CEIL", Scenario(f"s3_F2b_T60_compromised_ceil_{c}{sfx}", policy="F2b", ceiling=c, attacks=att, **kw,
+                                 tag={"policy": "F2b", "attack": "compromised", "ceiling": c}))
+    o = (o0, o0 + 120 * 60.0)
+    k4 = dict(day="pv", window=w4, unmet=u4, hold=False)
+    att = [dict(t=o0 + float(cfg["s4"]["abuse_delay_s"]), until=o[1], hubs=ALL, path="A1",
+                kind="curtail", actor="compromised")]
+    for c in ("frozen", "site"):
+        add("CEIL", Scenario(f"s4_F2b_T120_ceil_{c}", mode="follow", outage=o, policy="F2b", ceiling=c, **k4,
+                             tag={"case": "outage", "policy": "F2b", "ceiling": c}))
+        add("CEIL", Scenario(f"s4_F2b_T120_abuse_ceil_{c}", mode="follow", outage=o, policy="F2b", ceiling=c,
+                             attacks=att, **k4, tag={"case": "abuse", "policy": "F2b", "ceiling": c}))
+        add("CEIL", Scenario(f"s4_F2b_T120_ceil_{c}_orig", mode="follow", outage=o, policy="F2b", ceiling=c, **k4o,
+                             tag={"case": "outage", "policy": "F2b", "ceiling": c}))
+    # The zero-limit request of S4 under F3 with the same execution rules (group EXEC).
+    for lab, x in steps:
+        add("EXEC", Scenario(f"s4_F3_T120_abuse_{lab}", mode="follow", outage=o, policy="F3", attacks=att, **k4, **x,
+                             tag={"case": "abuse", "policy": "F3", "rules": lab}))
     return out

@@ -14,6 +14,14 @@ Admission
   gate=True, service up      legitimate commands are admitted after the authorization
                              delay; unauthorized commands are denied
   gate=True, service down    failure contract F1 / F2 / F2b / F3 (see `_outage_admit`)
+
+Execution rules while the service is unavailable (Scenario fields `priority`, `ramp`, `expiry`)
+  priority   an admitted unauthorized request either overrides the operator's limit until its end time
+             ("override", a higher-priority profile) or has the operator's priority, so that the next
+             admitted legitimate command replaces it ("same")
+  ramp       an admitted change is applied at the bounded rate, or at once
+  expiry     every command is denied once the pre-authorization has expired, or admission continues
+  Defaults: F3 uses override, no ramp, no expiry; F2 and F2b use same, ramp, expiry.
 """
 from __future__ import annotations
 
@@ -47,6 +55,11 @@ class Scenario:
     emergency_cmd: bool = True           # DSO issues a curtailment when the contingency occurs
     outage: tuple | None = None          # (start, end) of the security-service outage
     policy: str = "F1"                   # F1, F2, F2b, F3
+    priority: str | None = None          # "override" or "same" (None: override under F3, same under F2 and F2b)
+    ramp: bool | None = None             # bounded rate of admitted changes (None: False under F3, True under F2 and F2b)
+    expiry: bool | None = None           # deny everything after expiry (None: False under F3, True under F2 and F2b)
+    preauth_left_s: float | None = None  # validity left when the service fails (None: the full validity period)
+    ceiling: str = "schedule"            # upper bound of the pre-approved range: "schedule", "frozen" or "site"
     attacks: list = field(default_factory=list)
     window: tuple = (day1(12.0), T_END)  # power flow and metrics window
     unmet: tuple = (day1(12.0), T_END, None)   # (from, to, session kind) for unmet energy
@@ -68,6 +81,13 @@ class Run:
         self.ramp_kw = dg["ramp_frac_per_min"] * self.site
         self.validity = dg["validity_s"]
         self.floor = dg["floor_kw"]
+        f3 = sc.policy == "F3"
+        self.x_priority = sc.priority or ("override" if f3 else "same")
+        self.x_ramp = (not f3) if sc.ramp is None else bool(sc.ramp)
+        self.x_expiry = (not f3) if sc.expiry is None else bool(sc.expiry)
+        left = self.validity if sc.preauth_left_s is None else float(sc.preauth_left_s)
+        self.t_exp = sc.outage[0] + left if sc.outage else np.inf   # end of the pre-authorization
+        self.unauth_ramp: set = set()                 # hubs whose change in progress is an unauthorized one
         self.step = float(cfg["sim"]["step_s"])
         self.tick_s = float(cfg["sim"]["control_interval_s"])
         self.slack = float(cfg["s4"]["finish_slack_s"])
@@ -79,7 +99,7 @@ class Run:
         self.pin_dso_until = np.zeros(self.H)
         self.pin_site_until = np.zeros(self.H)
         self.ramps: dict = {}                         # hub -> target of a rate-limited change
-        self.ramp_event = False
+        self.ramp_id = np.zeros(self.H, dtype=int)    # number of the change in progress at each hub
         self.pending = np.zeros(self.H, dtype=int)    # admitted commands not yet applied
         self.topo = "normal"
         self.heap: list = []
@@ -116,8 +136,13 @@ class Run:
 
     def band(self, t: float) -> tuple[float, float]:
         """Pre-approved range of the degraded mode F2b: lower bound = configured floor,
-        upper bound = the limit scheduled for the normal topology (capped by the site limit)."""
-        hi = min(self.site, self.env_kw(t, "normal"))
+        upper bound = the limit scheduled for the normal topology (capped by the site limit).
+        The pre-authorization carries this schedule for its validity period ("schedule").
+        "frozen" keeps the value scheduled for the time at which the service fails, "site" uses the site limit."""
+        if self.sc.ceiling == "site":
+            return self.floor, self.site
+        tc = self.sc.outage[0] if self.sc.ceiling == "frozen" else t
+        hi = min(self.site, self.env_kw(tc, "normal"))
         return self.floor, hi
 
     def eff_limits(self, t: float) -> np.ndarray:
@@ -134,11 +159,11 @@ class Run:
             it is lower than the applied limit; below its lower bound never
         F3  admit everything (fail-open, for contrast)"""
         pol = self.sc.policy
-        if pol == "F1":
+        if pol == "F1" or (self.x_expiry and t >= self.t_exp):
             return False
         if pol == "F3":
             return True
-        if actor not in ("dso", "compromised") or t >= self.sc.outage[0] + self.validity:
+        if actor not in ("dso", "compromised"):
             return False
         if pol == "F2":
             return value <= cur + 1e-9
@@ -160,10 +185,11 @@ class Run:
             else:
                 self._schedule(t + self.delay.sample(self.rng), h, value)
         elif self._outage_admit(t, h, value, "dso", float(self.eff_limits(t)[h])):
-            if self.sc.policy == "F3":
-                self._schedule(t, h, value)
-            else:
+            if self.x_ramp:
+                self.unauth_ramp.discard(h)
                 self.start_ramp(t, h, value)
+            else:
+                self._schedule(t, h, value)
         else:
             self.cnt["legit_denied"] += 1
 
@@ -176,24 +202,30 @@ class Run:
         then one step per minute, each at most ramp_kw, starting from the limit applied at the hub."""
         self.L_dso[h] = float(self.eff_limits(t)[h])
         self.ramps[h] = target
+        self.ramp_id[h] += 1
         self._step(h)
-        if self.ramps and not self.ramp_event:
-            self.ramp_event = True
-            self.push(t + 60.0, "ramp")
+        if h in self.ramps:
+            self.push(t + 60.0, "ramp", (h, int(self.ramp_id[h])))
 
     def _step(self, h: int) -> None:
         target, cur = self.ramps[h], self.L_dso[h]
         self.L_dso[h] = max(target, cur - self.ramp_kw) if target < cur else min(target, cur + self.ramp_kw)
         if abs(self.L_dso[h] - target) < 1e-9:
             del self.ramps[h]
+            self.unauth_ramp.discard(h)
 
-    def _ramp_step(self, t: float) -> None:
-        """The step of the minute for every change in progress; none after the pre-authorization has expired."""
-        if t >= self.sc.outage[0] + self.validity:
-            self.ramps.clear()
+    def _ramp_step(self, t: float, h: int, ramp_id: int) -> None:
+        """The next step of the change in progress at hub h, one minute after its previous step;
+        none after the pre-authorization has expired, and none for a change that was replaced."""
+        if h not in self.ramps or ramp_id != self.ramp_id[h]:
             return
-        for h in list(self.ramps):
-            self._step(h)
+        if self.x_expiry and t >= self.t_exp:
+            del self.ramps[h]
+            self.unauth_ramp.discard(h)
+            return
+        self._step(h)
+        if h in self.ramps:
+            self.push(t + 60.0, "ramp", (h, ramp_id))
 
     # ------------------------------------------------------------------ controller
     def tick(self, t: float, force: bool = False) -> None:
@@ -212,7 +244,8 @@ class Run:
             target = np.full(self.H, env)
         self.auth = target.copy()
         for h in range(self.H):
-            drift = abs(self.L_dso[h] - target[h]) > 0.5 and self.pending[h] == 0 and h not in self.ramps
+            own_ramp = h in self.ramps and h not in self.unauth_ramp
+            drift = abs(self.L_dso[h] - target[h]) > 0.5 and self.pending[h] == 0 and not own_ramp
             if force or np.isnan(self.last[h]) or abs(target[h] - self.last[h]) > 0.5 or drift:
                 self.last[h] = target[h]
                 self.submit(t, h, float(target[h]))
@@ -220,16 +253,20 @@ class Run:
     def attack(self, t: float, a: dict) -> None:
         """a: hubs (indices), path 'A1'|'A2'|'both', kind 'raise'|'curtail',
         actor 'out_of_scope'|'compromised'|'rogue_ems', until (absolute time).
-        Without the gate, and under fail-open (F3), the unauthorized value overrides the legitimate one until `until` (a higher-priority profile). 
+        Without the gate, and under fail-open (F3) with priority "override", the unauthorized value overrides the legitimate one until `until` (a higher-priority profile). 
         Under F2/F2b an admitted request is bound to the pre-authorization: 
-        it is rate limited and the next legitimate command can replace it."""
+        it is rate limited and the next legitimate command can replace it.
+        Under F3 with priority "same" the admitted value has the operator's priority and the next legitimate command replaces it."""
         for h in a["hubs"]:
-            open_path = not self.sc.gate or (not self.service_up(t) and self.sc.policy == "F3")
+            down = self.sc.gate and not self.service_up(t)
+            open_path = not self.sc.gate or (down and self.sc.policy == "F3" and self.x_priority == "override")
             if a["path"] in ("A2", "both"):
                 self.cnt["unauth_tried"] += 1
                 if open_path:
                     self.pin_site_until[h] = a["until"]
                     self.cnt["unauth_admitted"] += 1
+                elif down and self.sc.policy == "F3":
+                    raise NotImplementedError("priority 'same' is modelled for the DSO path only")
             if a["path"] in ("A1", "both"):
                 self.cnt["unauth_tried"] += 1
                 first = self.pr if a["kind"] == "raise" else 0.0
@@ -237,13 +274,19 @@ class Run:
                     self.pin_dso[h] = first
                     self.pin_dso_until[h] = a["until"]
                     self.cnt["unauth_admitted"] += 1
-                elif not self.service_up(t):
+                elif down:
                     cur = float(self.eff_limits(t)[h])
                     lo, hi = self.band(t)
                     for v in (first, hi if a["kind"] == "raise" else lo):
                         if abs(v - cur) > 1e-6 and self._outage_admit(t, h, v, a["actor"], cur):
                             self.cnt["unauth_admitted"] += 1
-                            self.start_ramp(t, h, v)
+                            if self.x_ramp:
+                                self.start_ramp(t, h, v)
+                                if h in self.ramps:
+                                    self.unauth_ramp.add(h)
+                            else:                     # applied at once, with the operator's priority
+                                self.L_dso[h] = v
+                                self.ramps.pop(h, None)
                             break
 
     # ------------------------------------------------------------------ main loop
@@ -280,11 +323,9 @@ class Run:
                     self.L_dso[data[0]] = data[1]
                     self.pending[data[0]] -= 1
                     self.ramps.pop(data[0], None)
+                    self.unauth_ramp.discard(data[0])
                 elif kind == "ramp":
-                    self._ramp_step(t)
-                    self.ramp_event = bool(self.ramps)
-                    if self.ramps:
-                        self.push(t + 60.0, "ramp")
+                    self._ramp_step(t, *data)
                 elif kind == "topo":
                     self.topo = "post"
                     if sc.emergency_cmd:

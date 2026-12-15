@@ -37,7 +37,7 @@ Section, table and figure numbers below are those of the article and its Supplem
 | Table 3 | `coding/agreement/agreement_summary.csv` |
 | Tables 4 to 6, Section 6.5 | `prototype/RESULTS.md`, generated from `prototype/results/` |
 | Table 7 | `model/results/C_burst.csv` |
-| Table 8 | `feeder/results/summary.csv`; the last column of each result table of S7 names the rows |
+| Table 8 | `feeder/results/summary.csv`; each result table of S7 names its rows in its last column or in its note |
 | Figure 3 | `model/results/C_burst.csv`, `C_inputs_fit.csv`, `C_status_burst.csv` |
 | Figures 4 and 5 | `feeder/results/summary.csv` and the time series of seed 0 in `feeder/results/ts/` |
 | Figure S1 | `prototype/results/e5_latency_raw.csv.gz`, `e5_latency_summary.csv` |
