@@ -15,13 +15,13 @@ def build(cfg: dict) -> list:
     def add(group, sc, seeds=n):
         out.append((group, sc, seeds))
 
-    # ------------------------------------------------------------------ S0 base operation
+    #  S0 base operation
     add("S0", Scenario("base_peak", record=True, window=(day1(12.0), T_END), tag={"energy": 1}))
     add("S0", Scenario("base_peak_x2", window=(day1(12.0), T_END), overrides=X2, tag={"energy": 2}), ns)
     add("S0", Scenario("base_peak_dyn", record=True, hold=False, window=(day1(12.0), T_END),
                        tag={"energy": 1, "limit": "5min"}), ns)
 
-    # ------------------------------------------------------------------ S1 unauthorized command
+    #  S1 unauthorized command
     ta = day1(cfg["s1"]["attack_time_h"])
     per = float(cfg["s1"]["persist_s"])
 
@@ -53,8 +53,8 @@ def build(cfg: dict) -> list:
         s1(f"s1_both_p{int(p / 60)}", "both", ALL, persist=p, seeds=ns, set="persist", energy=1)
     s1("s1_both_rating300", "both", ALL, seeds=ns, set="rating", energy=1, rating="uniform300")
 
-    # ------------------------------------------------------------------ S2 authorization delay
-    named = ["ideal", "nominal", "burst1000", "burst1000_total", "timeout30"]      # assumed processing times of the latency model
+    #  S2 authorization delay
+    named = ["ideal", "nominal", "burst1000", "burst1000_total", "timeout30"]
     cal = ["cal_session", "cal_session_burst", "cal_cmd_grant", "cal_cmd_percmd", "cal_timeout30"]
     for d in cal + named:
         add("S2a", Scenario(f"s2a_{d}", delay=d, window=(day1(15.0), day1(23.0)),
@@ -71,7 +71,7 @@ def build(cfg: dict) -> list:
         add("S2b", Scenario(f"s2b_c{d:g}", delay=d, contingency_t=tc, window=wc, unmet=(tc, T_END, 0),
                             tag={"delay": d, "set": "sweep"}), ns)
 
-    # ------------------------------------------------------------------ S3 loss of security service
+    #  S3 loss of security service
     lead = float(cfg["contingency"]["outage_lead_s"])
     t_att = tc + float(cfg["contingency"]["attack_delay_s"])
     for e, ov in ((1, None), (2, X2)):
@@ -93,7 +93,7 @@ def build(cfg: dict) -> list:
                                            record=(T == 60 and e == 1 and actor == "compromised"),
                                            tag={"policy": pol, "T_min": T, "attack": actor, "energy": e}), seeds)
 
-    # ------------------------------------------------------------------ S4 PV-following charging
+    #  S4 PV-following charging
     w4 = (day1(5.0), day1(21.0))
     u4 = (day1(5.0), day1(24.0), 1)
     o0 = day1(cfg["s4"]["outage_start_h"])
@@ -130,10 +130,8 @@ def build(cfg: dict) -> list:
                 add("S4", Scenario(f"s4_{pol}_T120_abuse", mode="follow", outage=o, policy=pol, attacks=att, **k4,
                                    tag={"case": "abuse", "policy": pol, "T_min": 120, "energy": e}))
 
-    # ------------------------------------------------------------------ ORIG: the 400 kVA condition
     # 400 kVA hub transformers (site limit 360 kW) and the plain 5-minute DSO limit (result rows *_orig).
-    # Same scenario logic and the same delay of legitimate commands (sim.default_delay) as the main
-    # condition, for side-by-side tables.
+
     T400 = {"ev.trafo_kva": 400.0, "ev.trafo_std": "0.4 MVA 10/0.4 kV", "ev.site_limit_kw": 360.0}
     og = dict(hold=False, overrides=T400)
     add("ORIG", Scenario("base_peak_orig", window=(day1(12.0), T_END), tag={"ref": "base_peak"}, **og), ns)
@@ -164,10 +162,8 @@ def build(cfg: dict) -> list:
     for pol in ("F1", "F2", "F2b", "F3"):
         add("ORIG", Scenario(f"s4_{pol}_T120_orig", mode="follow", outage=o, policy=pol,
                              tag={"ref": f"s4_{pol}_T120"}, **k4o))
-    # ------------------------------------------------------------------ EXEC: execution rules under unconditional admission
-    # The unauthorized increase of S3 under F3 with the execution rules of the degraded mode added one at a time:
-    # the operator's priority (the next legitimate command replaces the request), the bounded rate, the expiry.
-    # The steps without an unauthorized request show what the bounded rate and the expiry cost by themselves.
+    #  EXEC: execution rules under unconditional admission
+    #  The rules of the degraded mode added one after another to unconditional admission (Supplement S7.9).
     o_main = (tc - lead, tc - lead + 3600.0)
     conds = (("", dict(contingency_t=tc, outage=o_main, window=wc, unmet=(tc, T_END, 0)), tc),
              ("_orig", dict(contingency_t=tco, outage=(tco - lead, tco - lead + 3600.0), window=wco,
@@ -185,17 +181,14 @@ def build(cfg: dict) -> list:
             add("EXEC", Scenario(f"s3_F3_T60_{lab[5:]}{sfx}", policy="F3", **kw, **x,
                                  tag={"policy": "F3", "attack": "none", "rules": lab}))
 
-    # ------------------------------------------------------------------ LEFT: validity left when the service fails
-    # S3 without an unauthorized request; the pre-authorization has `left` minutes of validity when the service
-    # fails (30 min in S3). The fault follows five minutes after the failure.
+    # LEFT: validity left when the service fails
     for sfx, kw, t0 in conds:
         for pol in ("F2b", "F2"):
             for left in (0, 2, 5, 6, 7, 8, 9, 10, 15, 20, 25):
                 add("LEFT", Scenario(f"s3_{pol}_T60_left{left}{sfx}", policy=pol, preauth_left_s=left * 60.0, **kw,
                                      tag={"policy": pol, "attack": "none", "left_min": left}))
 
-    # ------------------------------------------------------------------ CEIL: upper bound of the pre-approved range
-    # "frozen": the value scheduled for the time at which the service fails; "site": the site limit.
+    # CEIL: upper bound of the pre-approved range
     for sfx, kw, t0 in conds:
         att = [dict(t=t0 + float(cfg["contingency"]["attack_delay_s"]), until=kw["outage"][1], hubs=ALL, path="A1",
                     kind="raise", actor="compromised")]
@@ -219,4 +212,47 @@ def build(cfg: dict) -> list:
     for lab, x in steps:
         add("EXEC", Scenario(f"s4_F3_T120_abuse_{lab}", mode="follow", outage=o, policy="F3", attacks=att, **k4, **x,
                              tag={"case": "abuse", "policy": "F3", "rules": lab}))
+
+    # SENS: rate step and validity period of the degraded mode
+    # S3 (T = 60 min, both conditions) and S4 (T = 120 min, main condition) in the degraded mode (Supplement S7.10):
+    # the rate step from 5 to 100 % of the site limit per minute and without a rate limit at a validity period of 30 min, 
+    # and the validity period at a step of 20 %. 
+    # Without a request and with the request of S3 (_compromised) or S4 (_abuse); 
+    # _late sends it one update interval before the pre-authorization expires, so no later command replaces it.
+
+    sens = [(r, 30) for r in (5, 10, 20, 50, 100, None)] + [(20, v) for v in (10, 15, 20, 25, 45, 60)]
+    late_s = float(cfg["degraded"]["validity_s"]) - lead - float(cfg["sim"]["control_interval_s"])
+
+    def sens_kw(r, v, base=None):
+        ov = {**(base or {}), "degraded.validity_s": v * 60.0}
+        if r is not None:
+            ov["degraded.ramp_frac_per_min"] = r / 100.0
+        return dict(policy="F2b", ramp=None if r is not None else False, overrides=ov)
+
+    for sfx, kw, t0 in conds:
+        kw0 = {k: v for k, v in kw.items() if k != "overrides"}
+        for r, v in sens:
+            lab = f"sens_r{'none' if r is None else r}_v{v}"
+            tag = {"policy": "F2b", "rate_pct": "none" if r is None else r, "tv_min": v,
+                   "cond": "400kVA" if sfx else "main"}
+            x = {**kw0, **sens_kw(r, v, kw.get("overrides"))}
+            add("SENS", Scenario(lab + sfx, **x, tag={**tag, "attack": "none"}))
+            for a_lab, a_s in (("compromised", float(cfg["contingency"]["attack_delay_s"])), ("late", late_s)):
+                if a_lab == "late" and v != 30:
+                    continue
+                att = [dict(t=t0 + a_s, until=kw["outage"][1], hubs=ALL, path="A1", kind="raise", actor="compromised")]
+                add("SENS", Scenario(f"{lab}_{a_lab}{sfx}", attacks=att, **x, tag={**tag, "attack": a_lab}))
+    att = [dict(t=o0 + float(cfg["s4"]["abuse_delay_s"]), until=o[1], hubs=ALL, path="A1",
+                kind="curtail", actor="compromised")]
+    for r, v in sens:
+        lab = f"sens_pv_r{'none' if r is None else r}_v{v}"
+        tag = {"policy": "F2b", "rate_pct": "none" if r is None else r, "tv_min": v, "cond": "main"}
+        x = {**k4, **sens_kw(r, v)}
+        add("SENS", Scenario(lab, mode="follow", outage=o, **x, tag={**tag, "case": "outage"}))
+        add("SENS", Scenario(lab + "_abuse", mode="follow", outage=o, attacks=att, **x, tag={**tag, "case": "abuse"}))
+        if v == 30:
+            t_late = o0 + float(cfg["degraded"]["validity_s"]) - float(cfg["sim"]["control_interval_s"])
+            att_late = [dict(t=t_late, until=o[1], hubs=ALL, path="A1", kind="curtail", actor="compromised")]
+            add("SENS", Scenario(lab + "_abuse_late", mode="follow", outage=o, attacks=att_late, **x,
+                                 tag={**tag, "case": "abuse_late"}))
     return out
